@@ -1,0 +1,72 @@
+{
+  "version": "hotspot_short_training_v1",
+  "scope": "DiffusionSAC placement-only ablation; shared track6 controller; no learned mobility claim",
+  "reference_config": "experiments/server_20261021/scorer_final_release/fixed_env_config.yaml",
+  "k": 12,
+  "hotspot_speed_m_s": 1,
+  "training_seed": 42,
+  "teacher_seed_start": 736000,
+  "teacher_episodes": 16,
+  "online_seed": 736100,
+  "bc_steps": 600,
+  "total_timesteps": 2400,
+  "train_freq": 4,
+  "gradient_steps": 1,
+  "batch_size": 32,
+  "learning_starts": 160,
+  "buffer_size": 8000,
+  "learning_rate": 0.0001,
+  "categorical_q_coef": 0.01,
+  "categorical_bc_coef": 1,
+  "categorical_entropy_coef": 0.001,
+  "qne_k_samples": 4,
+  "validation_seeds": [
+    733000,
+    733019
+  ],
+  "confirmation_seeds": [
+    734000,
+    734049
+  ],
+  "final_reserved_seeds": [
+    735000,
+    735099
+  ],
+  "checkpoint_steps": [
+    0,
+    1200,
+    2400
+  ],
+  "selection": "safe then completion then reward on validation only; include after-BC step0; freeze selected checkpoint before confirmation",
+  "baselines": [
+    "stationary_r0",
+    "stationary_r4",
+    "track6_r0",
+    "track12_r0",
+    "track6_r4",
+    "track12_r4"
+  ],
+  "criterion": {
+    "completion_margin_pp": 0.5,
+    "max_crash_pct": 5,
+    "reward_at_least_strongest_baseline": true
+  },
+  "teacher": "one-step simulator selection among 8 whole-deployment proposals, training only; costs recorded",
+  "device": "cpu",
+  "torch_threads": 2,
+  "network": [
+    128,
+    128
+  ],
+  "features_dim": 128,
+  "T": 5,
+  "beta_schedule": "cosine",
+  "prediction_type": "sample",
+  "placement_prior_scale": 0,
+  "notes": [
+    "No old K6 weights loaded",
+    "No server or GPU",
+    "Independent training seeds43/44 and final seeds still required for algorithm success",
+    "No physical or reward change beyond already frozen hotspot K12 scene"
+  ]
+}
