@@ -1,12 +1,13 @@
 """Scientific invariants: arrivals, backlog, deadline, crash, truncation."""
 import copy
+import pickle
 import unittest
 from unittest.mock import patch
 import numpy as np
 from core.queued_sfc_env import QueuedSFCEnv, task_record, ledger_hash
 from core.mobile_hotspot_env import HotspotDynamics
 from core.sfc import SFC, VNF
-from scripts.screen_queued_scenario import load_protocol, arrival_reference, run_policy
+from scripts.screen_queued_scenario import load_protocol, arrival_reference, run_policy, policy_action
 from algos.hotspot_shared_motion import geometry_from_config
 from algos.placement_candidates import placement_candidates
 
@@ -125,6 +126,24 @@ class QueuedScenarioTests(unittest.TestCase):
                     self.assertEqual(row['steps'],40)
                     self.assertEqual(row['arrivals_sha256'],ledger_hash(refs[row['seed']]))
                     self.assertEqual(row['completed']+row['timeout']+row['dropped'],row['full_horizon_available'])
+
+    def test_optimized_diagnostic_does_not_mutate_real_state(self):
+        cfg=self.config();cfg['ARRIVAL_PROB']=0.
+        env=self.env(cfg);env.reset(seed=17);self.inject(env,count=2)
+        obs=env._get_obs();before=pickle.dumps(env)
+        action,cost=policy_action(env,obs,'exhaustive_full_state',None)
+        self.assertEqual(cost,5)
+        self.assertEqual(before,pickle.dumps(env))
+        ordinary=copy.deepcopy(env)
+        memo={id(env.config):env.config,id(env.observation_space):env.observation_space,
+              id(env.action_space):env.action_space,id(env.episode_arrivals):[]}
+        optimized=copy.deepcopy(env,memo)
+        self.addCleanup(ordinary.close);self.addCleanup(optimized.close)
+        a=ordinary.step(action);b=optimized.step(action)
+        self.assertEqual(a[1:4],b[1:4])
+        for key in a[0]:np.testing.assert_array_equal(a[0][key],b[0][key])
+        self.assertEqual(set(a[4]),set(b[4]))
+        for key in a[4]:np.testing.assert_equal(a[4][key],b[4][key])
 
     def test_static_and_moving_observations_share_initial_state(self):
         cfg=self.config()

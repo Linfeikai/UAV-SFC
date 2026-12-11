@@ -51,8 +51,9 @@ def policy_action(env, obs, name, follower):
         return observation_heuristic_policy(obs, n_uavs=g.n_uavs, m_candidates=g.m_candidates,
             decision_tasks=g.decision_tasks, max_vnf_len=g.max_vnf_len, grid_res=g.grid_res), 0
     selector = name.startswith(('selector_', 'exhaustive_'))
-    if name == 'exhaustive_full_state':
-        base = smart_heuristic_policy(env)
+    if name in ['exhaustive_full_state', 'exhaustive_track6']:
+        base = (smart_heuristic_policy(env) if name == 'exhaustive_full_state' else
+                controlled_placement_candidates(obs, g, follower)[0])
         valid = np.asarray(obs['placement_context']).reshape(g.decision_tasks, g.max_vnf_len, g.n_uavs+1)[:, :, -1] > .5
         if valid.sum() > 8 or g.n_uavs != 2:
             raise ValueError('Exhaustive diagnostic limited to 2 UAVs and 8 VNFs')
@@ -73,7 +74,10 @@ def policy_action(env, obs, name, follower):
         return proposals[int(name.rsplit('r', 1)[1])], 0
     scores = []
     for action in proposals:
-        branch = copy.deepcopy(env)
+        # These objects are immutable during step; arrival history is audit-only.
+        memo = {id(env.config): env.config, id(env.observation_space): env.observation_space,
+                id(env.action_space): env.action_space, id(env.episode_arrivals): []}
+        branch = copy.deepcopy(env, memo)
         try:
             _, reward, _, _, info = branch.step(action)
             scores.append((reward, int(info.get('completed_count', 0)), -info.get('total_energy_J', 0.)))
@@ -139,6 +143,9 @@ def run_policy(cfg, speed, name, seeds, references):
                     raise AssertionError('Missing/trailing arrival batch')
             row['success_rate_pct'] = 100 * row['completed'] / max(1, row['full_horizon_available'])
             rows.append(row)
+            if name.startswith('exhaustive_'):
+                print('diagnostic episode', name, seed, 'completed', row['completed'],
+                      'of', row['full_horizon_available'], flush=True)
     finally:
         env.close()
     sums = {k: sum(r[k] for r in rows) for k in [
