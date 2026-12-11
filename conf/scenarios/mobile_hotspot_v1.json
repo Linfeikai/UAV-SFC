@@ -1,0 +1,62 @@
+{
+  "version": "heterogeneous_hotspot_v1",
+  "status": "screening_only_no_training",
+  "date": "2026-12-11",
+  "reference_config": "experiments/server_20261021/scorer_final_release/fixed_env_config.yaml",
+  "physical_changes": [],
+  "paired_scenario_overrides": {
+    "K": 12,
+    "M": 12
+  },
+  "dynamics": {
+    "clustered_fraction": 0.8,
+    "cluster_std_m": 60,
+    "center_margin_m": 100,
+    "ue_margin_m": 20,
+    "screen_speed_m_s": [
+      0,
+      0.5,
+      1,
+      1.5
+    ],
+    "motion": "Reflected continuous cluster translation; users move only at slot boundaries before arrivals; no future routes in observations"
+  },
+  "pilot": {
+    "seed_start": 732000,
+    "episodes_per_policy": 6,
+    "policies": [
+      "stationary_r0",
+      "stationary_r1",
+      "stationary_r2",
+      "stationary_r3",
+      "stationary_r4",
+      "stationary_r5",
+      "stationary_r6",
+      "stationary_r7",
+      "track6_r0",
+      "track12_r0",
+      "selector_stationary",
+      "selector_track12"
+    ]
+  },
+  "holdout": {
+    "seed_start": 732100,
+    "episodes_per_policy": 20,
+    "select_before_running": "Choose one nonzero UE speed and strongest feasible recipe/follower from pilot; retain zero-speed and K6 controls; never call simulator selector a learned model."
+  },
+  "metrics": {
+    "completion_denominator": "Full40-slot exogenous arrivals even when a policy crashes early",
+    "paired_workload": "Assert matching per-slot arrival/payload fingerprints across all policies",
+    "report": [
+      "completion",
+      "episode crash rate",
+      "reward",
+      "energy",
+      "latency",
+      "survival",
+      "fleet travel",
+      "paired episode bootstrap interval"
+    ]
+  },
+  "decision_gate": "No GPU or new learning before measuring both movement benefit and remaining gap to a strong mobile heuristic; zero observed crashes in20 episodes is not proof of<=5% future crash risk."
+}
