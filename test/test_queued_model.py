@@ -7,7 +7,9 @@ import unittest
 import numpy as np
 import torch
 from scripts.screen_queued_scenario import load_protocol
-from scripts.train_queued_short import make_model
+from scripts.train_queued_short import make_model, executed_teacher_action
+from core.queued_sfc_env import QueuedSFCEnv
+from core.sfc import SFC, VNF
 from algos.diffusion_sac_agent import DiffusionSACAgent
 
 
@@ -35,6 +37,23 @@ class QueuedModelTests(unittest.TestCase):
         torch.testing.assert_close(a[:,-8:],batch['mobility_bounds'],rtol=0,atol=0)
         self.assertGreater((a[:,:128]-b[:,:128]).abs().max().item(),0.)
 
+    def test_teacher_target_reproduces_executed_capacity_fallback(self):
+        cfg=copy.deepcopy(self.cfg);cfg['ARRIVAL_PROB']=0.;cfg['RECORD_DEPLOYMENT']=True
+        env=QueuedSFCEnv(cfg);self.addCleanup(env.close);env.reset(seed=745101)
+        for i in range(2):
+            env.ues[i].task_buffer.append(SFC(f'test{i}',i,0.,6.,
+                [VNF(j,'Firewall',1000,1000,4e8) for j in range(4)]))
+        env._refresh_candidates();selected=[u for u,_ in env.current_cand_tasks[:2]]
+        action=np.zeros(20,dtype=np.float32)
+        raw=action[4:].reshape(2,4,2);raw[:,:,0]=1.;raw[:,:,1]=-1.
+        clone=copy.deepcopy(env);self.addCleanup(clone.close)
+        _,reward,_,_,info=env.step(action)
+        target,changed=executed_teacher_action(action,selected,info,2,2,4)
+        self.assertGreater(changed,0)
+        _,reward2,_,_,info2=clone.step(target)
+        self.assertEqual(info['detailed_mappings'],info2['detailed_mappings'])
+        self.assertEqual(reward,reward2)
+
     def test_half_second_geometry_matches_execution_and_reload(self):
         model=self.model();env=model.get_env().envs[0].unwrapped
         obs,_=env.reset(seed=745100)
@@ -46,12 +65,14 @@ class QueuedModelTests(unittest.TestCase):
         env.step(action)
         actual=np.array([u.loc for u in env.uavs])/500.
         np.testing.assert_allclose(predicted[0].numpy(),actual,atol=1e-6)
+        torch.manual_seed(98)
         action1,_=model.predict(obs,deterministic=True)
         self.assertTrue(np.isfinite(action1).all())
         with tempfile.TemporaryDirectory() as directory:
             path=Path(directory)/'model.zip';model.save(path)
             loaded=DiffusionSACAgent.load(path,device='cpu')
             self.assertEqual(loaded.actor.mobility_dynamics['dt'],.5)
+            torch.manual_seed(98)
             action2,_=loaded.predict(obs,deterministic=True)
         np.testing.assert_array_equal(action1,action2)
 

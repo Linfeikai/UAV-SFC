@@ -1,6 +1,6 @@
 {
   "version": "queued_short_training_v1",
-  "status": "prepared_not_launched",
+  "status": "approved_after_scenario_selection",
   "launch_gate": "Require positive placement headroom against strongest registered rule on independent scenario-selection seeds; smoke excluded.",
   "scope": "Original joint DiffusionSAC, new 20-dimensional policy, queue-aware observed features, no old weights.",
   "scenario_protocol": "conf/scenarios/small_queued_sfc_v1.json",
@@ -53,5 +53,6 @@
     "track6_r7",
     "full_state",
     "observation_only"
-  ]
+  ],
+  "evidence": "experiments/research_20261211/queue_training_decision.json"
 }

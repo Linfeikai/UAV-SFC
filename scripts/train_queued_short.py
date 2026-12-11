@@ -51,10 +51,23 @@ def make_model(cfg,p):
                 battery_capacity=cfg['BATTERY_CAPACITY'],env_mask=cfg['APPLY_MOBILITY_MASK_IN_ENV'])))
 
 
+def executed_teacher_action(action, selected_ues, info, n, k_tasks, length):
+    if selected_ues and 'detailed_mappings' not in info:
+        raise RuntimeError('Teacher stopped before executed mappings were recorded')
+    target=action.copy();changed=0
+    logits=target[2*n:].reshape(k_tasks,length,n)
+    for k,ue in enumerate(selected_ues):
+        for l,u in enumerate(info.get('detailed_mappings',{}).get(ue,[])):
+            changed+=int(np.argmax(logits[k,l])!=u)
+            logits[k,l,:]=-1.;logits[k,l,u]=1.
+    return target,changed
+
+
 def teacher_data(cfg,p,out):
     env=make_env(cfg,p['speed_m_s'])
+    env.config['RECORD_DEPLOYMENT']=True
     observations,actions,records=[],[],[]
-    branches=0;started=time.perf_counter()
+    branches=0;canonicalized=0;started=time.perf_counter()
     try:
         for seed in range(p['teacher_seed'],p['teacher_seed']+p['teacher_episodes']):
             obs,_=env.reset(seed=seed)
@@ -62,9 +75,15 @@ def teacher_data(cfg,p,out):
             done=False;steps=0
             while not done:
                 action,cost=policy_action(env,obs,p['teacher_policy'],follower)
-                observations.append({k:v.copy() for k,v in obs.items()});actions.append(action.copy())
+                observations.append({k:v.copy() for k,v in obs.items()})
+                selected=[ue for ue,_ in env.current_cand_tasks[:env.K]]
                 branches+=cost
-                obs,_,terminated,truncated,_=env.step(action)
+                obs,_,terminated,truncated,info=env.step(action)
+                # Distill the mapping actually executed after capacity fallback,
+                # not raw scores whose top UAV may have been infeasible.
+                target,changed=executed_teacher_action(action,selected,info,env.N,env.K,env.L)
+                canonicalized+=changed
+                actions.append(target)
                 done=terminated or truncated;steps+=1
             records.append(dict(seed=seed,steps=steps,arrivals_sha256=ledger_hash(env.episode_arrivals)))
             print('teacher',seed,'states',len(actions),flush=True)
@@ -73,9 +92,34 @@ def teacher_data(cfg,p,out):
     actions=np.asarray(actions,dtype=np.float32)
     np.savez_compressed(out/'teacher_dataset.npz',**arrays,actions=actions)
     cost=dict(training_only=True,states=len(actions),counterfactual_env_steps=branches,
-              elapsed_seconds=time.perf_counter()-started,episodes=records)
+              elapsed_seconds=time.perf_counter()-started,executed_mapping_labels=True,
+              labels_changed_by_capacity_fallback=canonicalized,episodes=records)
     save(out/'teacher_cost.json',cost)
     return observations,actions,cost
+
+
+def audit_teacher_fit(model,observations,actions,cfg):
+    valid_count=correct=whole=active_states=0;losses=[];mobility_errors=[]
+    with preserve_training_state(model),torch.no_grad():
+        model.policy.set_training_mode(False);torch.manual_seed(18100000)
+        for start in range(0,len(actions),32):
+            batch={k:torch.as_tensor(np.stack([o[k] for o in observations[start:start+32]]),
+                    device=model.device,dtype=torch.float32) for k in observations[0]}
+            target=torch.as_tensor(actions[start:start+32],device=model.device)
+            valid=batch['placement_context'].reshape(-1,cfg['K'],cfg['MAX_VNF_LEN'],cfg['NUM_UAVS']+1)[...,-1]>.5
+            predicted=model.actor.sample_placement(batch,mobility_action=target[:,:2*cfg['NUM_UAVS']],
+                deterministic=True,straight_through=False)[0]
+            a=predicted.reshape(-1,cfg['K'],cfg['MAX_VNF_LEN'],cfg['NUM_UAVS']).argmax(-1)
+            b=target[:,2*cfg['NUM_UAVS']:].reshape_as(predicted.reshape(-1,cfg['K'],cfg['MAX_VNF_LEN'],cfg['NUM_UAVS'])).argmax(-1)
+            correct+=int(((a==b)&valid).sum());valid_count+=int(valid.sum())
+            active=valid.flatten(1).any(1)
+            whole+=int((((a==b)|~valid).flatten(1).all(1)&active).sum());active_states+=int(active.sum())
+            losses.append(float(model.actor.placement_bc_loss(batch,target)))
+            full=model.actor(batch,deterministic=True)
+            mobility_errors.append(float((full[:,:2*cfg['NUM_UAVS']]-target[:,:2*cfg['NUM_UAVS']]).square().mean()))
+    return dict(training_states_only=True,free_decode_conditioned_on_expert_motion=True,
+        valid_vnf_accuracy=correct/max(1,valid_count),whole_deployment_accuracy=whole/max(1,active_states),
+        teacher_forced_ce=float(np.mean(losses)),sampled_mobility_mse=float(np.mean(mobility_errors)))
 
 
 def evaluate(model,cfg,speed,seeds,refs):
@@ -85,8 +129,10 @@ def evaluate(model,cfg,speed,seeds,refs):
         try:
             for seed in seeds:
                 obs,_=env.reset(seed=seed)
+                # DDIM retains a sampled initial latent even with deterministic=True.
+                torch.manual_seed(18000000 + seed)
                 row=dict(seed=seed,completed=0,timeout=0,dropped=0,crash_failed=0,
-                    full_horizon_available=len(refs[seed]),reward=0.,energy=0.,latency_sum=0.,steps=0)
+                    full_horizon_available=len(refs[seed]),inference_seed=18000000+seed,reward=0.,energy=0.,latency_sum=0.,steps=0)
                 done=False
                 while not done:
                     action,_=model.predict(obs,deterministic=True)
@@ -169,6 +215,8 @@ def main():
             batch_size=32,learning_rate=p['learning_rate'],mobility_dims=2*cfg['NUM_UAVS'],
             mobility_weight=4.,seed=p['training_seed'])
         status['bc_elapsed_seconds']=time.perf_counter()-started-cost['elapsed_seconds']
+        status['teacher_fit_after_bc']=audit_teacher_fit(model,observations,actions,cfg)
+        save(out/'teacher_fit_after_bc.json',status['teacher_fit_after_bc'])
         v_seeds=list(range(p['validation_seeds'][0],p['validation_seeds'][1]+1))
         refs={s:arrival_reference(cfg,s) for s in v_seeds}
         model.set_random_seed(p['online_seed']);previous=0;best=None

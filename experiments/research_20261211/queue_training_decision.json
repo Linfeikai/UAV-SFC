@@ -1,0 +1,41 @@
+{
+  "status": "approved_for_short_training",
+  "scenario": "small_queued_sfc_v1",
+  "variant": "queue_cpu1_bw2",
+  "user_speed_m_s": 0.0,
+  "selection_seeds": [
+    738000,
+    738019
+  ],
+  "not_algorithm_success": true,
+  "strongest_rule": "track6_r0",
+  "strongest_rule_completion_pct": 52.28365384615385,
+  "diagnostic_completion_pct": 58.35336538461539,
+  "comparison": {
+    "baseline": "track6_r0",
+    "completion_gain_pp": 6.06971153846154,
+    "paired_episode_bootstrap95_pp": [
+      4.77911778018389,
+      7.340647231755378
+    ],
+    "mean_episode_reward_gain": 19.93263883526616
+  },
+  "strongest_rule_metrics": {
+    "mean_episode_reward": 125.60206679865307,
+    "energy_j_per_executed_step": 190.83140248919372,
+    "mean_completed_latency_s": 3.6617349984300724,
+    "mean_episode_steps": 40.0,
+    "crash_episode_rate_pct": 0.0
+  },
+  "diagnostic_metrics": {
+    "mean_episode_reward": 145.53470563391923,
+    "energy_j_per_executed_step": 190.93998739768776,
+    "mean_completed_latency_s": 3.5229923396208083,
+    "mean_episode_steps": 40.0,
+    "crash_episode_rate_pct": 0.0
+  },
+  "evidence_sha256": {
+    "queue_scenario_selection_20.json": "c3a8e37a55f4d6ed8a658da4d7974fab6e1a326260671b5c1f03c674163835cf",
+    "queue_matched_motion_selection_20.json": "50128a5b0a7efe0097f1ea5bd7e3f30231b24c13fc9ad65ffaad5ce1e9b2ddd9"
+  }
+}
