@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-11",
+  "stage": "local_scenario_screening_complete_no_training",
+  "scientific_source_commit": "096a1b0b510e677f500dd74be43fb5f5cb57a3aa",
+  "learned_model_evaluated": false,
+  "strongest_practical_mobile_baseline": "track12_r0",
+  "strongest_static_baseline": "stationary_r0",
+  "strongest_practical_mobile_completion_pct": 69.75463194792188,
+  "movement_vs_strongest_static": {
+    "baseline": "stationary_r0",
+    "completion_gain_pp": 1.0766149223835697,
+    "paired_episode_bootstrap95_pp": [
+      0.20726344508079744,
+      1.980137190737412
+    ],
+    "mean_episode_reward_gain": 14.869928530768789
+  },
+  "simulator_headroom_vs_strongest_practical": {
+    "baseline": "track12_r0",
+    "completion_gain_pp": 2.553830746119189,
+    "paired_episode_bootstrap95_pp": [
+      2.170940713373989,
+      2.9608583199818725
+    ],
+    "mean_episode_reward_gain": 39.19757678727876
+  },
+  "simulator_deployment_gain_at_same_fast_motion": {
+    "baseline": "track12_r0",
+    "completion_gain_pp": 2.553830746119189,
+    "paired_episode_bootstrap95_pp": [
+      2.170940713373989,
+      2.9608583199818725
+    ],
+    "mean_episode_reward_gain": 39.19757678727876
+  },
+  "low_energy_simulator_headroom": {
+    "baseline": "track6_r0",
+    "completion_gain_pp": 2.591387080620933,
+    "paired_episode_bootstrap95_pp": [
+      2.2269664683381114,
+      2.9602259205113386
+    ],
+    "mean_episode_reward_gain": 39.93368226435268
+  },
+  "low_energy_simulator_completion_pct": 72.30846269404107,
+  "low_energy_simulator_energy_j_per_step": 814.1740290368157,
+  "user_mobility_interaction": {
+    "track6_r0": {
+      "additional_mobility_gain_from_moving_users_pp": -0.13770655983975963,
+      "descriptive_paired_bootstrap95_pp": [
+        -1.0535579334092753,
+        0.821723982264485
+      ]
+    },
+    "track12_r0": {
+      "additional_mobility_gain_from_moving_users_pp": 0.27541311967951926,
+      "descriptive_paired_bootstrap95_pp": [
+        -0.8243247429067029,
+        1.4732692323926426
+      ]
+    }
+  },
+  "accounting": {
+    "evaluation_episodes": 628,
+    "real_environment_steps": 25120,
+    "counterfactual_environment_steps": 28160,
+    "observed_crash_episodes": 0
+  },
+  "caveats": [
+    "Not evidence that DiffusionSAC can learn this policy.",
+    "Simulation labels are diagnostic, not feasible online baselines or global upper bounds.",
+    "20 held-out episodes per policy do not establish general safety <=5%.",
+    "K6/K12 and static/mobile absolute scores are different environments, not algorithm improvements."
+  ],
+  "worth_short_training": true
+}

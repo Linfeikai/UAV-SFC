@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "status": "frozen_before_holdout",
+  "pilot_file": "hotspot_pilot.json",
+  "selected_speed_m_s": 1,
+  "selection_reason": "Nominal1m/s retained: pilot has >1pp movement benefit against best fixed recipe; do not choose the most favorable speed after holdout.",
+  "best_fixed_recipe_from_pilot": 4,
+  "practical_policies": [
+    "stationary_r0",
+    "stationary_r4",
+    "track6_r0",
+    "track12_r0",
+    "track6_r4",
+    "track12_r4"
+  ],
+  "diagnostic_policy": "selector_track12",
+  "holdout_seed_start": 732100,
+  "holdout_episodes_per_policy": 20,
+  "controls": [
+    "K6_speed0",
+    "K12_speed0",
+    "K12_speed1"
+  ],
+  "warning": "Simulator selector is diagnostic only; no model has been trained."
+}

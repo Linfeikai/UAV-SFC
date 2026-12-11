@@ -1,0 +1,21 @@
+{
+  "experiments/research_20261211/hotspot_pilot.json": "6a8e60dbb74ceedc601994e0317c9c845b191bbc060a3852da774ea44c365258",
+  "experiments/research_20261211/hotspot_holdout_static_k6.json": "31ef460039ed343435dfd7623ee643089cfdd837a33a9bc84493ef7e4f7e01c7",
+  "experiments/research_20261211/hotspot_holdout_static_k12.json": "618187730b88fe69e1f96c8cd77686f764eb8a49f325aded819bf4fe3a4127d5",
+  "experiments/research_20261211/hotspot_holdout_mobile_k12.json": "1f492b9a1270abe76ff7e838000809b7470958d3baaf4e02da50f4d4fb6ca63f",
+  "experiments/research_20261211/hotspot_holdout_slow_selector.json": "b4a4ba1c5f0758e68bfb0bf3b12f1a76d13eb16383fb248a03ffbc6f93b77564",
+  "experiments/research_20261211/hotspot_final_summary.json": "9fa9babb47c7944a7dcd46c889985b1d91ee5070fbd58c4c6a22993a8e09bfee",
+  "experiments/research_20261211/hotspot_holdout_decision.json": "6370db5dd2dd431d053ff526466dd87067db965cbe0ae9ae5c2fd20a2731cb33",
+  "experiments/research_20261211/hotspot_verification.json": "dccba6a12fe9d538a9fe6553d99aabbdf1b09e3f66ea429f8b29e4a91cc9e7e9",
+  "experiments/research_20261211/hotspot_holdout_comparison.png": "3a7a36093112ffb9cc8ace4262c6ee21ec7825417024cb69d90cc69376f70932",
+  "experiments/research_20261211/hotspot_smoke.json": "168a0d936dba365815451f41a9dd4f31f6d046493af9bb7260b4ee7707c25c4b",
+  "experiments/research_20261211/scenario_research_plan.json": "7a9a870d99144e5a4b30785600ad34955d4602f12b9ae80f00fbd766ee7ce033",
+  "core/mobile_hotspot_env.py": "06fc0efef31d1d2ad875570849298ef12aed35627c0d63fa1e500c959baa20f7",
+  "algos/hotspot_controllers.py": "b8111af60ebc885e76c0ce9001353b516154591744988acc527445f5f5e2f67b",
+  "scripts/screen_hotspot_scenario.py": "0125dc38dc3c3145b3ff535b2d8e94e8d1ee33fe31c43b680b7ff701555d8c25",
+  "scripts/report_hotspot_screen.py": "1e99b31a9b9c6f45243f704e6786192c45be67b5b3dd7515bb80b9f82e83b032",
+  "test/test_mobile_hotspot_scenario.py": "c46f4cff631f5840190c8ae02c929f301a99fcc56208531be26c70e53ace7ccd",
+  "conf/scenarios/mobile_hotspot_v1.json": "42b0a6ea280a7bf59bb7e6ccd52fd6fbc62c196addd99e3c0527048c519622af",
+  "docs/mobile_hotspot_screen_2026-12-11.md": "b291617ff9227376128beac26c2905757bb8d8fc7c92ac2a28aa3613f021fce2",
+  "experiments/server_20261021/scorer_final_release/fixed_env_config.yaml": "2d38365544d73b9f65b4c6b027f55d2414e9573e5b1ec1ecdb3989effb5a8fb7"
+}
