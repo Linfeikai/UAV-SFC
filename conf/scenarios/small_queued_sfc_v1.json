@@ -1,0 +1,146 @@
+{
+  "version": "literature_queue_screen_v1",
+  "description": "Literature-informed design, not a paper reproduction.",
+  "env_config": {
+    "NUM_UAVS": 2,
+    "NUM_UES": 8,
+    "MAX_STEPS": 40,
+    "GROUND_WIDTH": 500,
+    "GROUND_HEIGHT": 500,
+    "TIME_SLOT_DURATION": 2,
+    "DT_FLY": 0.5,
+    "SECTOR_CENTER": [
+      [
+        150,
+        250
+      ],
+      [
+        350,
+        250
+      ]
+    ],
+    "ARRIVAL_PROB": 0.25,
+    "BATTERY_CAPACITY": 30000,
+    "DEADLINE_FACTOR": 1.2,
+    "NODE_TYPE_DISTRIBUTION": {
+      "Video": 0.4,
+      "Security": 0.4,
+      "IoT": 0.2
+    },
+    "DATA_SIZE_RANGES": {
+      "Video": [
+        500000,
+        4000000
+      ],
+      "Security": [
+        200000,
+        1000000
+      ],
+      "IoT": [
+        40000,
+        400000
+      ]
+    },
+    "M": 8,
+    "K": 2,
+    "GRID_RES": 3,
+    "MAX_VNF_LEN": 4,
+    "RECORD_DEPLOYMENT": false,
+    "APPLY_MOBILITY_MASK_IN_ENV": false,
+    "USE_HARD_CAP": false,
+    "UAV_TYPES": [
+      "gpu",
+      "general"
+    ],
+    "GPU_VNFS": [
+      "FeatureExtraction",
+      "Encryption",
+      "AnomalyDetection",
+      "ObjectDetection",
+      "IntrusionDetection",
+      "Encoder"
+    ],
+    "NON_GPU_SLOWDOWN": 4,
+    "PLACEMENT_AFFINITY_BIAS": 0,
+    "PLACEMENT_LOAD_BIAS": 0,
+    "PLACEMENT_DISTANCE_BIAS": 0,
+    "EXPOSE_PLACEMENT_CONTEXT": true,
+    "BANDWIDTH_HZ": 500000,
+    "P_UPLINK": 0.2,
+    "NOISE_POWER": 1e-13,
+    "ALPHA0": 0.00001,
+    "UAV_CPU_FREQ": 1000000000,
+    "UAV_MAX_SPEED": 20,
+    "UAV_HEIGHT": 60,
+    "UAV_MIN_SAFE_DISTANCE": 10,
+    "UAV_CHARGING_POWER": 1000,
+    "UAV_P_TX_CROSS": 0.5,
+    "UAV_FULL_LOAD_POWER": 20,
+    "CHG_RADIUS": 150,
+    "CHG_K_SCALE": 0.5,
+    "RWD_TIMEOUT": -0.5,
+    "RWD_DROP": -0.05,
+    "RWD_COLLISION": -0.25,
+    "RWD_SUCCESS": 3,
+    "RWD_LINK_BROKEN": -0.5,
+    "RWD_LATENCY_BONUS": 0.25,
+    "RWD_LOW_BATTERY_DISTANCE": 0,
+    "LOW_BATTERY_SHAPING_THRESHOLD": 0.3,
+    "RWD_CRASH": -50,
+    "W_ENERGY": 0.5,
+    "W_CHARGE": 0.1,
+    "QUEUE_CAPACITY_PER_UE": 4,
+    "PERSIST_WAITING": true,
+    "TASK_PROFILE": {
+      "data_bits_min": 500000,
+      "data_bits_max": 1000000,
+      "cycles_per_initial_bit": 1000,
+      "deadline_s": 6
+    },
+    "SCENARIO_VERSION": "small_queued_sfc_v1"
+  },
+  "pilot_seed_start": 737000,
+  "pilot_episodes": 6,
+  "selection_seed_start": 738000,
+  "selection_episodes": 20,
+  "reserved_final_seeds": [
+    735000,
+    735099
+  ],
+  "queue_semantics": "Unadmitted tasks wait until deadline; admitted execution remains slot-bounded.",
+  "variants": [
+    {
+      "name": "queue_cpu05",
+      "cpu_hz": 500000000,
+      "persist": true
+    },
+    {
+      "name": "queue_cpu1",
+      "cpu_hz": 1000000000,
+      "persist": true
+    },
+    {
+      "name": "queue_cpu2",
+      "cpu_hz": 2000000000,
+      "persist": true
+    },
+    {
+      "name": "drop_cpu1",
+      "cpu_hz": 1000000000,
+      "persist": false
+    }
+  ],
+  "hotspot_speeds_m_s": [
+    0,
+    1
+  ],
+  "policies": [
+    "stationary_r0",
+    "stationary_r4",
+    "track6_r0",
+    "track6_r4",
+    "full_state",
+    "observation_only",
+    "selector_track6"
+  ]
+}
