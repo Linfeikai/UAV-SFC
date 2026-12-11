@@ -1,6 +1,7 @@
 """Matched-arrival small-queue screening; no trained-policy claims."""
 import argparse
 import copy
+import itertools
 import json
 import sys
 import time
@@ -49,8 +50,20 @@ def policy_action(env, obs, name, follower):
     if name == 'observation_only':
         return observation_heuristic_policy(obs, n_uavs=g.n_uavs, m_candidates=g.m_candidates,
             decision_tasks=g.decision_tasks, max_vnf_len=g.max_vnf_len, grid_res=g.grid_res), 0
-    selector = name.startswith('selector_')
-    if name == 'selector_full_state':
+    selector = name.startswith(('selector_', 'exhaustive_'))
+    if name == 'exhaustive_full_state':
+        base = smart_heuristic_policy(env)
+        valid = np.asarray(obs['placement_context']).reshape(g.decision_tasks, g.max_vnf_len, g.n_uavs+1)[:, :, -1] > .5
+        if valid.sum() > 8 or g.n_uavs != 2:
+            raise ValueError('Exhaustive diagnostic limited to 2 UAVs and 8 VNFs')
+        proposals = [base]
+        for mapping in itertools.product(range(g.n_uavs), repeat=int(valid.sum())):
+            logits = np.full((g.decision_tasks, g.max_vnf_len, g.n_uavs), -.8, dtype=np.float32)
+            for (k,l), u in zip(np.argwhere(valid), mapping):
+                logits[k,l,u] = .8
+            proposals.append(np.concatenate([base[:2*g.n_uavs],logits.ravel()]))
+        proposals = np.asarray(proposals, dtype=np.float32)
+    elif name == 'selector_full_state':
         base = smart_heuristic_policy(env)
         proposals = controlled_placement_candidates(obs, g, lambda _: base[:2*g.n_uavs])
         proposals = np.vstack([proposals, base])
@@ -132,7 +145,7 @@ def run_policy(cfg, speed, name, seeds, references):
         'completed','timeout','dropped','crash_failed','expired_waiting','overflow','cutoff',
         'full_horizon_available','reward','energy','latency_sum','steps','queue_sum',
         'demand_cycles','capacity_cycles','selected_tasks','selected_best_case_cpu_s','selected_uplink_s']}
-    return dict(name=name, learned=False, online_simulator_diagnostic=name.startswith('selector_'),
+    return dict(name=name, learned=False, online_simulator_diagnostic=name.startswith(('selector_', 'exhaustive_')),
         success_rate_pct=100*sums['completed']/max(1,sums['full_horizon_available']),
         mean_episode_reward=sums['reward']/len(rows),
         crash_episode_rate_pct=100*sum(r['crashed'] for r in rows)/len(rows),

@@ -170,6 +170,10 @@ class QueuedSFCEnv(MobileHotspotSFCEnv):
             self._waiting = None
             info['crash_failed_count'] = int(info.get('crash_failed_count', 0)) + stashed
             info['failed_count'] = int(info.get('failed_count', 0)) + stashed
+            info['dropped_count'] = int(info.get('dropped_count', 0)) + initial_overflow
+            info['failed_count'] += initial_overflow
+            info['count/crash_fail'] = info['crash_failed_count']
+            info['count/dropped'] = info['dropped_count']
             info['total_available'] = all_on_table
             info.update(queue_expired_count=0, queue_overflow_count=initial_overflow,
                         cutoff_pending_count=0, queue_waiting_count=0)
