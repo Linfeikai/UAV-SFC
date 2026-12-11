@@ -1,0 +1,32 @@
+{
+  "status": "complete_not_met",
+  "run_id": "queue_joint_v1_seed42",
+  "source_commit": "68652145ba225028391291754bd5aabc16cd618c",
+  "model": "checkpoint_2000.zip",
+  "model_sha256": "8534b55da725184a83a79c4a4ca6eba9b7636bddc6364b4d8f4899de14d2c369",
+  "confirmation_seeds": [
+    744000,
+    744049
+  ],
+  "comparison": {
+    "baseline": "track6_r0",
+    "completion_gain_pp": -10.766149223835754,
+    "paired_episode_bootstrap95_pp": [
+      -13.569582158554804,
+      -7.993848665136562
+    ],
+    "mean_episode_reward_gain": -26.426795376888606
+  },
+  "checks": {
+    "completion": false,
+    "crash": true,
+    "reward": false
+  },
+  "do_not_extend_current_run": true,
+  "next_mechanism": "Evaluate coherent whole-SFC/whole-deployment learning in a new isolated version; keep this scene fixed for that comparison.",
+  "no_training_seed_replicates_launched": true,
+  "final_reserved_seeds_unused": [
+    735000,
+    735099
+  ]
+}

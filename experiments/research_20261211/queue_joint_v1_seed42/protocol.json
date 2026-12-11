@@ -1,0 +1,58 @@
+{
+  "version": "queued_short_training_v1",
+  "status": "approved_after_scenario_selection",
+  "launch_gate": "Require positive placement headroom against strongest registered rule on independent scenario-selection seeds; smoke excluded.",
+  "scope": "Original joint DiffusionSAC, new 20-dimensional policy, queue-aware observed features, no old weights.",
+  "scenario_protocol": "conf/scenarios/small_queued_sfc_v1.json",
+  "env_overrides": {
+    "UAV_CPU_FREQ": 1000000000,
+    "BANDWIDTH_HZ": 2000000
+  },
+  "speed_m_s": 0,
+  "training_seed": 42,
+  "teacher_seed": 741000,
+  "teacher_episodes": 12,
+  "teacher_policy": "exhaustive_track6",
+  "online_seed": 742000,
+  "bc_steps": 2000,
+  "warmup": 200,
+  "checkpoints": [
+    0,
+    2000,
+    4000
+  ],
+  "validation_seeds": [
+    743000,
+    743019
+  ],
+  "confirmation_seeds": [
+    744000,
+    744049
+  ],
+  "final_reserved_seeds": [
+    735000,
+    735099
+  ],
+  "learning_rate": 0.0001,
+  "baselines": [
+    "stationary_r0",
+    "stationary_r1",
+    "stationary_r2",
+    "stationary_r3",
+    "stationary_r4",
+    "stationary_r5",
+    "stationary_r6",
+    "stationary_r7",
+    "track6_r0",
+    "track6_r1",
+    "track6_r2",
+    "track6_r3",
+    "track6_r4",
+    "track6_r5",
+    "track6_r6",
+    "track6_r7",
+    "full_state",
+    "observation_only"
+  ],
+  "evidence": "experiments/research_20261211/queue_training_decision.json"
+}

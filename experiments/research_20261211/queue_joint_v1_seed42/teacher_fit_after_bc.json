@@ -1,0 +1,8 @@
+{
+  "training_states_only": true,
+  "free_decode_conditioned_on_expert_motion": true,
+  "valid_vnf_accuracy": 0.8391252246854404,
+  "whole_deployment_accuracy": 0.3010752688172043,
+  "teacher_forced_ce": 0.32132125794887545,
+  "sampled_mobility_mse": 0.07428915351629257
+}

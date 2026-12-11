@@ -1,0 +1,16 @@
+teacher 741000 states 40
+teacher 741001 states 80
+teacher 741002 states 120
+teacher 741003 states 160
+teacher 741004 states 200
+teacher 741005 states 240
+teacher 741006 states 280
+teacher 741007 states 320
+teacher 741008 states 360
+teacher 741009 states 400
+teacher 741010 states 440
+teacher 741011 states 480
+checkpoint 0 completion 34.873690696241525 crash 0.0
+checkpoint 2000 completion 37.15341959334565 crash 0.0
+checkpoint 4000 completion 34.44239063462723 crash 0.0
+COMPLETE False 1066.5166525000022
