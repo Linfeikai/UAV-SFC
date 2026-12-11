@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "source_hashes_unchanged": true,
+  "checkpoint_hashes_and_actual_steps_verified": true,
+  "reloaded_selected_validation_reproduced_exactly": true,
+  "paired_seed_and_denominator_verified": true,
+  "protocol_matches_committed_file": true,
+  "integration_and_scene_tests": 7,
+  "original_regression_tests": 4,
+  "selected_checkpoint_sha256": "aca94548d124877ec3670d83aab3aafa2ac9511aca3472ef75f16b309c659a60"
+}

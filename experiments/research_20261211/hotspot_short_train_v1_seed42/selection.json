@@ -1,0 +1,230 @@
+{
+  "checkpoint": "checkpoint_1200.zip",
+  "sha256": "aca94548d124877ec3670d83aab3aafa2ac9511aca3472ef75f16b309c659a60",
+  "selection": "validation only",
+  "before_confirmation": true,
+  "validation_metrics": {
+    "name": "diffusion_placement_shared_track6",
+    "learned": true,
+    "learned_mobility": false,
+    "online_simulator_diagnostic": false,
+    "inference_uses_simulator": false,
+    "episodes": [
+      {
+        "seed": 733000,
+        "completed": 267,
+        "full_horizon_available": 394,
+        "reward": 822.6557190989711,
+        "energy": 31837.185539009097,
+        "latency_sum": 667.6068014987744,
+        "steps": 40,
+        "crashed": false
+      },
+      {
+        "seed": 733001,
+        "completed": 264,
+        "full_horizon_available": 392,
+        "reward": 810.5682466169609,
+        "energy": 31002.73449991243,
+        "latency_sum": 711.7319112543228,
+        "steps": 40,
+        "crashed": false
+      },
+      {
+        "seed": 733002,
+        "completed": 240,
+        "full_horizon_available": 402,
+        "reward": 729.8925361196223,
+        "energy": 31201.269148205058,
+        "latency_sum": 583.92134004424,
+        "steps": 40,
+        "crashed": false
+      },
+      {
+        "seed": 733003,
+        "completed": 254,
+        "full_horizon_available": 397,
+        "reward": 773.6862162298546,
+        "energy": 31758.61072110835,
+        "latency_sum": 658.4746665702182,
+        "steps": 40,
+        "crashed": false
+      },
+      {
+        "seed": 733004,
+        "completed": 251,
+        "full_horizon_available": 420,
+        "reward": 758.8406972035147,
+        "energy": 32086.376492336676,
+        "latency_sum": 673.8393267196584,
+        "steps": 40,
+        "crashed": false
+      },
+      {
+        "seed": 733005,
+        "completed": 230,
+        "full_horizon_available": 381,
+        "reward": 697.0742964205766,
+        "energy": 31507.36565757318,
+        "latency_sum": 561.4834882454008,
+        "steps": 40,
+        "crashed": false
+      },
+      {
+        "seed": 733006,
+        "completed": 200,
+        "full_horizon_available": 357,
+        "reward": 609.4684809675623,
+        "energy": 30681.254449306576,
+        "latency_sum": 489.7382456747157,
+        "steps": 40,
+        "crashed": false
+      },
+      {
+        "seed": 733007,
+        "completed": 232,
+        "full_horizon_available": 376,
+        "reward": 709.8330654876713,
+        "energy": 31033.109941050647,
+        "latency_sum": 560.165617010354,
+        "steps": 40,
+        "crashed": false
+      },
+      {
+        "seed": 733008,
+        "completed": 233,
+        "full_horizon_available": 387,
+        "reward": 713.1606007394023,
+        "energy": 31819.285883506862,
+        "latency_sum": 556.9878378586225,
+        "steps": 40,
+        "crashed": false
+      },
+      {
+        "seed": 733009,
+        "completed": 238,
+        "full_horizon_available": 396,
+        "reward": 728.5352432495558,
+        "energy": 30935.886089963256,
+        "latency_sum": 584.1210306915818,
+        "steps": 40,
+        "crashed": false
+      },
+      {
+        "seed": 733010,
+        "completed": 235,
+        "full_horizon_available": 404,
+        "reward": 714.492876158185,
+        "energy": 31291.59369058935,
+        "latency_sum": 587.5377636633368,
+        "steps": 40,
+        "crashed": false
+      },
+      {
+        "seed": 733011,
+        "completed": 254,
+        "full_horizon_available": 392,
+        "reward": 779.3224458921419,
+        "energy": 31351.56506485856,
+        "latency_sum": 626.4547150334934,
+        "steps": 40,
+        "crashed": false
+      },
+      {
+        "seed": 733012,
+        "completed": 237,
+        "full_horizon_available": 414,
+        "reward": 718.5439493678427,
+        "energy": 31361.6465473487,
+        "latency_sum": 604.3081812719511,
+        "steps": 40,
+        "crashed": false
+      },
+      {
+        "seed": 733013,
+        "completed": 228,
+        "full_horizon_available": 381,
+        "reward": 690.7860534897278,
+        "energy": 31517.466737063114,
+        "latency_sum": 586.4317879110768,
+        "steps": 40,
+        "crashed": false
+      },
+      {
+        "seed": 733014,
+        "completed": 229,
+        "full_horizon_available": 446,
+        "reward": 693.1709259385733,
+        "energy": 31827.090471170606,
+        "latency_sum": 649.1803302907892,
+        "steps": 40,
+        "crashed": false
+      },
+      {
+        "seed": 733015,
+        "completed": 233,
+        "full_horizon_available": 382,
+        "reward": 711.8974925084827,
+        "energy": 31774.737980288886,
+        "latency_sum": 604.1947435764649,
+        "steps": 40,
+        "crashed": false
+      },
+      {
+        "seed": 733016,
+        "completed": 205,
+        "full_horizon_available": 408,
+        "reward": 613.9835117213358,
+        "energy": 31378.533398659798,
+        "latency_sum": 532.504720802559,
+        "steps": 40,
+        "crashed": false
+      },
+      {
+        "seed": 733017,
+        "completed": 237,
+        "full_horizon_available": 392,
+        "reward": 725.7640556004588,
+        "energy": 31107.710351112044,
+        "latency_sum": 554.6164945305193,
+        "steps": 40,
+        "crashed": false
+      },
+      {
+        "seed": 733018,
+        "completed": 220,
+        "full_horizon_available": 388,
+        "reward": 670.7607017643179,
+        "energy": 30927.544410239385,
+        "latency_sum": 565.5222658499042,
+        "steps": 40,
+        "crashed": false
+      },
+      {
+        "seed": 733019,
+        "completed": 181,
+        "full_horizon_available": 407,
+        "reward": 543.2193066294002,
+        "energy": 30058.73256755062,
+        "latency_sum": 493.3735175881642,
+        "steps": 40,
+        "crashed": false
+      }
+    ],
+    "totals": {
+      "completed": 4668,
+      "full_horizon_available": 7916,
+      "reward": 14215.656421204158,
+      "energy": 626459.6996408533,
+      "latency_sum": 11852.194786086147,
+      "steps": 800
+    },
+    "success_rate_pct": 58.969176351692774,
+    "crash_episode_rate_pct": 0.0,
+    "mean_episode_reward": 710.7828210602079,
+    "mean_episode_steps": 40.0,
+    "energy_j_per_executed_step": 783.0746245510667,
+    "mean_completed_latency_s": 2.5390305882789517,
+    "elapsed_seconds": 15.786077800003113
+  }
+}
