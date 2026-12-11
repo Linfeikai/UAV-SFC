@@ -50,7 +50,12 @@ def policy_action(env, obs, name, follower):
         return observation_heuristic_policy(obs, n_uavs=g.n_uavs, m_candidates=g.m_candidates,
             decision_tasks=g.decision_tasks, max_vnf_len=g.max_vnf_len, grid_res=g.grid_res), 0
     selector = name.startswith('selector_')
-    proposals = controlled_placement_candidates(obs, g, follower)
+    if name == 'selector_full_state':
+        base = smart_heuristic_policy(env)
+        proposals = controlled_placement_candidates(obs, g, lambda _: base[:2*g.n_uavs])
+        proposals = np.vstack([proposals, base])
+    else:
+        proposals = controlled_placement_candidates(obs, g, follower)
     if not selector:
         return proposals[int(name.rsplit('r', 1)[1])], 0
     scores = []
@@ -168,6 +173,7 @@ def main():
     for variant in selected:
         cfg = copy.deepcopy(base)
         cfg.update(UAV_CPU_FREQ=variant['cpu_hz'], PERSIST_WAITING=variant['persist'])
+        cfg.update(copy.deepcopy(variant.get('overrides', {})))
         refs = {s: arrival_reference(cfg, s) for s in seeds}
         for speed in args.speeds:
             case = dict(variant=variant, speed_m_s=speed, policies=[])
