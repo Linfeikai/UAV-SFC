@@ -1,0 +1,73 @@
+{
+  "version": "queued_deployment_diffusion_v1",
+  "status": "approved_for_local_test",
+  "scope": "Whole-deployment conditional DDIM actor, fixed track6 flight. Offline teacher/reward-label pilot, not SAC or learned flight.",
+  "scenario_protocol": "conf/scenarios/small_queued_sfc_v1.json",
+  "env_overrides": {
+    "UAV_CPU_FREQ": 1000000000,
+    "BANDWIDTH_HZ": 2000000
+  },
+  "training_seed": 42,
+  "teacher_model": "experiments/research_20261212/whole_tree_v2_seed42/selected_model.joblib",
+  "teacher_sha256": "4ebaa34614a2eb3325440e302f717f66155d18045a0069500222970963c34d92",
+  "training_data": [
+    "experiments/research_20261212/whole_v1_seed42/training_data.npz",
+    "experiments/research_20261212/whole_tree_v2_seed43_data/training_data.npz",
+    "experiments/research_20261212/whole_tree_v2_seed44_data/training_data.npz"
+  ],
+  "holdout_data": [
+    "experiments/research_20261212/whole_v1_seed42/holdout_data.npz",
+    "experiments/research_20261212/whole_tree_v2_seed43_data/holdout_data.npz",
+    "experiments/research_20261212/whole_tree_v2_seed44_data/holdout_data.npz"
+  ],
+  "teacher_rollout_seeds": [
+    780000,
+    780063
+  ],
+  "validation_seeds": [
+    781000,
+    781019
+  ],
+  "confirmation_seeds": [
+    782000,
+    782049
+  ],
+  "smoke_seeds": [
+    779800,
+    779801
+  ],
+  "checkpoints": [
+    500,
+    1500,
+    3000,
+    6000
+  ],
+  "batch_size": 256,
+  "hidden": 128,
+  "diffusion_steps": 8,
+  "learning_rate": 0.0003,
+  "baselines": [
+    "stationary_r0",
+    "stationary_r1",
+    "stationary_r2",
+    "stationary_r3",
+    "stationary_r4",
+    "stationary_r5",
+    "stationary_r6",
+    "stationary_r7",
+    "track6_r0",
+    "track6_r1",
+    "track6_r2",
+    "track6_r3",
+    "track6_r4",
+    "track6_r5",
+    "track6_r6",
+    "track6_r7",
+    "full_state",
+    "observation_only"
+  ],
+  "training_rule": "Teacher whole mapping. On existing training-only counterfactual labels, replace teacher target with original-reward optimum only if regret exceeds 0.2. No simulator branches at inference.",
+  "selection_rule": "Lowest original-reward regret on training-only episode holdout; checkpoint frozen before validation. Validation gate: completion >= strongest of all 18 rules +0.5pp, crash<=5%, reward >= strongest. Run 50 fresh confirmation episodes only if gate passes. No final testing or replica claim in this pilot.",
+  "fresh_counterfactual_steps": 0,
+  "environment_frozen": true
+}
