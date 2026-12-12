@@ -1,0 +1,46 @@
+{
+  "history": [
+    {
+      "leaves": 15,
+      "iterations": 100,
+      "holdout_reward_regret": 0.1825563609600067,
+      "elapsed_seconds": 1.6227519999993092
+    },
+    {
+      "leaves": 15,
+      "iterations": 300,
+      "holdout_reward_regret": 0.08994676917791367,
+      "elapsed_seconds": 4.115177499999845
+    },
+    {
+      "leaves": 15,
+      "iterations": 600,
+      "holdout_reward_regret": 0.15560147166252136,
+      "elapsed_seconds": 7.422823199998675
+    },
+    {
+      "leaves": 31,
+      "iterations": 100,
+      "holdout_reward_regret": 0.11178860813379288,
+      "elapsed_seconds": 9.445991100001265
+    },
+    {
+      "leaves": 31,
+      "iterations": 300,
+      "holdout_reward_regret": 0.13033738732337952,
+      "elapsed_seconds": 13.334195800001908
+    },
+    {
+      "leaves": 31,
+      "iterations": 600,
+      "holdout_reward_regret": 0.11082752048969269,
+      "elapsed_seconds": 17.600709900001675
+    }
+  ],
+  "r0_holdout_reward_regret": 0.20371529459953308,
+  "selected": {
+    "regret": 0.08994676917791367,
+    "leaves": 15,
+    "iterations": 300
+  }
+}

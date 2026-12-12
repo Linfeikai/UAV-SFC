@@ -1,0 +1,33 @@
+{
+  "archive": "whole_tree_v2_seed42_evidence.zip",
+  "sha256": "90f3267537d852e1fc1b2cde7899bad4ef82ae3357b2a7e8a55a7c1de577412d",
+  "files": {
+    "whole_tree_v2_seed42/best_holdout.joblib": "bafbed8a64ce6275794dc981ea2dc6654571c2ab1d3570b1e533329638ac1335",
+    "whole_tree_v2_seed42/confirmation.json": "63e9c8e3d40a11b39be4d09d9d63a348df7b35e99d30532f4dd23989a8201779",
+    "whole_tree_v2_seed42/data_provenance.json": "5c83926562ec2e2680c088dc41f8de9669e487857fd41e5f2ef6a2a086f56dc4",
+    "whole_tree_v2_seed42/environment.json": "e08068c952fdf6d207a5a202f593a747baeaee5785d9721d44828dcccc019236",
+    "whole_tree_v2_seed42/protocol.json": "cb2f0301c24528e76b18e564213a9da2210c37ff814be547aca1a54989b6a04e",
+    "whole_tree_v2_seed42/runtime.json": "c792f6711d6d122f4b906d8a27ecd18a30511b4d4bb539d09971c9a83bd3dd16",
+    "whole_tree_v2_seed42/selected_model.joblib": "4ebaa34614a2eb3325440e302f717f66155d18045a0069500222970963c34d92",
+    "whole_tree_v2_seed42/selection.json": "975f38cdad8c4115256a2ed05d1ddfdc966b178e4e0a46dee8ca353c399f5346",
+    "whole_tree_v2_seed42/source_manifest.json": "749bfc718c699aed09f4a7dd3390dff445bccf79639e565816d20742f2e3b6eb",
+    "whole_tree_v2_seed42/status.json": "62356dbf352b1fc33520412e24718565b60f3b7d090acd08a1c95b9ec454ad45",
+    "whole_tree_v2_seed42/training_history.json": "c310ce30d412547823eeef16fc2dfc340fa81a40d13e058a92b9defcba753c90",
+    "whole_tree_v2_seed42/validation.json": "8267938b43e47f73cec3ef9e2552e84ac6d28776aee313aaf3f18acb5b79814b",
+    "whole_tree_v2_seed42.stdout.log": "94d8618b9d2f413a421efe280ff4a970ade8a1d1175ff67a47a5bea51dacc582",
+    "whole_tree_v2_seed42.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source/algos/queued_whole_tree.py": "ff3dd2b2cf678b4fa90459454e474441ee76dbde2d48289ebec8c81fc3fc4c8e",
+    "source/scripts/train_queued_tree.py": "57eaff8991c4ccddabe0dfb7d872bcee3a82d998de3359f652247617be08407b",
+    "source/algos/queued_whole_deployment.py": "d1a48a441ad37f1856b044298e6b7eeb6c8a334cdab3307fd6876cb9c19ed432",
+    "source/scripts/train_queued_whole.py": "eeea5eeef8fd2429afcca099cc861f2db8550a8508b135125dd625ce483d8a67",
+    "source/algos/hotspot_controllers.py": "b8111af60ebc885e76c0ce9001353b516154591744988acc527445f5f5e2f67b",
+    "source/algos/placement_candidates.py": "ec673e30aef4971efe88f59907754ddeac459a4ad74662ac127107e664337ee4",
+    "source/core/queued_sfc_env.py": "940d6ba5a025f56b7b949de53dc3cbb41741646ae4898c2a4fa1967118a8138d",
+    "source/core/mobile_hotspot_env.py": "06fc0efef31d1d2ad875570849298ef12aed35627c0d63fa1e500c959baa20f7",
+    "source/core/sfc_env.py": "ee61436bf6244bc702247058a5e92414f57fb306fcb10730a3db9d817c03f380",
+    "source/core/execution.py": "a176b56327feb5572d4d59192878762d83e24b3bc1b5c6225f5208251a60238d",
+    "source/conf/scenarios/small_queued_sfc_v1.json": "b0ff2dcf9b5e4588d2b55588ce6f6be463e9cd58f285335de46b976a0900ead2",
+    "source/conf/scenarios/queued_whole_tree_v2.json": "cb2f0301c24528e76b18e564213a9da2210c37ff814be547aca1a54989b6a04e"
+  },
+  "verified_crc_and_all_hashes": true
+}
