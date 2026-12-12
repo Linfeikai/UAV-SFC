@@ -1,0 +1,55 @@
+{
+  "status": "completed_not_met_do_not_repeat",
+  "scope": "Offline whole-deployment diffusion actor with fixed flight, not SAC",
+  "run_id": "deployment_diffusion_v1_seed42",
+  "source_commit": "13067e6bc76446345e79cc4395376269d95d7711",
+  "selected_checkpoint": "checkpoint_3000.pt",
+  "model_sha256": "9653c46e90333eac893097e22edde27da1ef9488f472569c8a68255d79d850c7",
+  "validation": {
+    "baseline": "track6_r0",
+    "completion_gain_pp": -0.42839657282741683,
+    "paired_episode_bootstrap95_pp": [
+      -1.4519716218445802,
+      0.8120051920674579
+    ],
+    "mean_episode_reward_gain": -0.4985070860688694
+  },
+  "student_metrics": {
+    "success_rate_pct": 47.36842105263158,
+    "mean_episode_reward": 113.15536189653471,
+    "crash_episode_rate_pct": 0.0,
+    "mean_episode_steps": 40.0,
+    "energy_j_per_executed_step": 189.09293166553155,
+    "mean_completed_latency_s": 3.439821163839874,
+    "inference_ms_per_decision": 6.732443875089302
+  },
+  "strongest_rule_metrics": {
+    "name": "track6_r0",
+    "success_rate_pct": 47.796817625459,
+    "mean_episode_reward": 113.65386898260358,
+    "crash_episode_rate_pct": 0.0,
+    "mean_episode_steps": 40.0,
+    "energy_j_per_executed_step": 189.51275009902653,
+    "mean_completed_latency_s": 3.4390161342735985
+  },
+  "teacher_diagnostic_completion": 50.12239902080783,
+  "elapsed_seconds": 128.2254952000003,
+  "training_states": 4480,
+  "new_teacher_rollout_steps": 2560,
+  "new_counterfactual_steps": 0,
+  "all_18_rules_compared": true,
+  "arrivals_and_conservation_verified": true,
+  "environment_equal_to_successful_tree_scene": true,
+  "tests_passed": 16,
+  "confirmation_run": false,
+  "confirmation_seeds_still_unused": [
+    782000,
+    782049
+  ],
+  "validation_seeds_now_used": [
+    781000,
+    781019
+  ],
+  "no_active_experiments": true,
+  "local_cpu_only": true
+}

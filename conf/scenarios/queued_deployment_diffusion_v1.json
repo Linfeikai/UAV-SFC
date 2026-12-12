@@ -1,6 +1,6 @@
 {
   "version": "queued_deployment_diffusion_v1",
-  "status": "approved_for_local_test",
+  "status": "completed_not_met_do_not_repeat",
   "scope": "Whole-deployment conditional DDIM actor, fixed track6 flight. Offline teacher/reward-label pilot, not SAC or learned flight.",
   "scenario_protocol": "conf/scenarios/small_queued_sfc_v1.json",
   "env_overrides": {
@@ -69,5 +69,8 @@
   "training_rule": "Teacher whole mapping. On existing training-only counterfactual labels, replace teacher target with original-reward optimum only if regret exceeds 0.2. No simulator branches at inference.",
   "selection_rule": "Lowest original-reward regret on training-only episode holdout; checkpoint frozen before validation. Validation gate: completion >= strongest of all 18 rules +0.5pp, crash<=5%, reward >= strongest. Run 50 fresh confirmation episodes only if gate passes. No final testing or replica claim in this pilot.",
   "fresh_counterfactual_steps": 0,
-  "environment_frozen": true
+  "environment_frozen": true,
+  "outcome": "experiments/research_20261212/deployment_diffusion_v1_outcome.json",
+  "validation_seed_status": "781000-781019 used; do not retune and call fresh",
+  "confirmation_seed_status": "782000-782049 not generated because validation gate failed"
 }

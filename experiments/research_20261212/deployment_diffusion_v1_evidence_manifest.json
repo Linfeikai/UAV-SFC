@@ -1,0 +1,188 @@
+{
+  "archive": "experiments/research_20261212/deployment_diffusion_v1_evidence.zip",
+  "bytes": 4057859,
+  "sha256": "1bd8f8015a5e7875a14bd084a93301a30cbb109b07415c531016a76fef1c85c5",
+  "files": [
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/checkpoint_1500.pt",
+      "bytes": 516249,
+      "sha256": "bbdb770a9317d876d33299553c3429017fda8c3fafdd0b195038b97790504b3a"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/checkpoint_3000.pt",
+      "bytes": 516249,
+      "sha256": "9653c46e90333eac893097e22edde27da1ef9488f472569c8a68255d79d850c7"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/checkpoint_500.pt",
+      "bytes": 516229,
+      "sha256": "44dcb636ecf6ed236dbca650d1ca77d2372ccdd8682bae24dd125ecc1c52c4d3"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/checkpoint_6000.pt",
+      "bytes": 516249,
+      "sha256": "25c7405a67f13db27ce81bca99899d8758d6202173579247f303b08e8b974a45"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/data_provenance.json",
+      "bytes": 2038,
+      "sha256": "d3fd89b3318495f97aa28a6f4e2e6de0145d2ae8fbe21ab7c30f36ff78adab3a"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/environment.json",
+      "bytes": 1997,
+      "sha256": "e08068c952fdf6d207a5a202f593a747baeaee5785d9721d44828dcccc019236"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/holdout_diagnosis.json",
+      "bytes": 133391,
+      "sha256": "c12ee8277c4f5267e89c35c17dff43cb7709834b237310324d86ea0da06b784a"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/protocol.json",
+      "bytes": 2500,
+      "sha256": "4a795d5d52570bf9e3b50dc77e7db8025809a9cf7e1229b2ace34cf387c850aa"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/scientific_sources/algos/diffusion_policy_actor.py",
+      "bytes": 45190,
+      "sha256": "82f5f8bb1891cbef2687d86cf91693eb29c1b36e265258ee0fde16ebdb3945a6"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/scientific_sources/algos/hotspot_controllers.py",
+      "bytes": 6005,
+      "sha256": "b8111af60ebc885e76c0ce9001353b516154591744988acc527445f5f5e2f67b"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/scientific_sources/algos/placement_candidates.py",
+      "bytes": 6168,
+      "sha256": "ec673e30aef4971efe88f59907754ddeac459a4ad74662ac127107e664337ee4"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/scientific_sources/algos/queued_deployment_diffusion.py",
+      "bytes": 4156,
+      "sha256": "c8fe687520b86540ac9cf191d5afac4d820b39df97fb0afe9899d812d386590b"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/scientific_sources/algos/queued_whole_deployment.py",
+      "bytes": 6742,
+      "sha256": "d1a48a441ad37f1856b044298e6b7eeb6c8a334cdab3307fd6876cb9c19ed432"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/scientific_sources/algos/queued_whole_tree.py",
+      "bytes": 2537,
+      "sha256": "ff3dd2b2cf678b4fa90459454e474441ee76dbde2d48289ebec8c81fc3fc4c8e"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/scientific_sources/conf/scenarios/queued_deployment_diffusion_v1.json",
+      "bytes": 2500,
+      "sha256": "4a795d5d52570bf9e3b50dc77e7db8025809a9cf7e1229b2ace34cf387c850aa"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/scientific_sources/conf/scenarios/small_queued_sfc_v1.json",
+      "bytes": 3120,
+      "sha256": "b0ff2dcf9b5e4588d2b55588ce6f6be463e9cd58f285335de46b976a0900ead2"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/scientific_sources/core/execution.py",
+      "bytes": 4981,
+      "sha256": "a176b56327feb5572d4d59192878762d83e24b3bc1b5c6225f5208251a60238d"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/scientific_sources/core/queued_sfc_env.py",
+      "bytes": 9079,
+      "sha256": "940d6ba5a025f56b7b949de53dc3cbb41741646ae4898c2a4fa1967118a8138d"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/scientific_sources/core/sfc_env.py",
+      "bytes": 70374,
+      "sha256": "ee61436bf6244bc702247058a5e92414f57fb306fcb10730a3db9d817c03f380"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/scientific_sources/scripts/screen_queued_scenario.py",
+      "bytes": 11886,
+      "sha256": "a70a699a4ff11fdbabc53b009b8c93cec03077ae7abff88a7119552b8947583d"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/scientific_sources/scripts/train_queued_deployment_diffusion.py",
+      "bytes": 14757,
+      "sha256": "0e3a8aff0c722ec17e8ae437af71a230ca0191dae113135d77faf543133c0dca"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/scientific_sources/scripts/train_queued_whole.py",
+      "bytes": 16429,
+      "sha256": "eeea5eeef8fd2429afcca099cc861f2db8550a8508b135125dd625ce483d8a67"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/selected_model.pt",
+      "bytes": 516249,
+      "sha256": "9653c46e90333eac893097e22edde27da1ef9488f472569c8a68255d79d850c7"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/selection.json",
+      "bytes": 558,
+      "sha256": "ca29d33492195dcccc3ca811d772f75920283cb2f0b32875c796e827b6253f5f"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/source_manifest.json",
+      "bytes": 1897,
+      "sha256": "10861097a2ecc19eeae5a19f9f22bc452675d886d47ab9b6e2387fe1b814f16d"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/status.json",
+      "bytes": 3247,
+      "sha256": "3d171cc62e83c4ba66c7e4435e36e9415020dcb7e6737762c94a38dd1f5fd37d"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/student_training_data.npz",
+      "bytes": 1053973,
+      "sha256": "51499c4ed4ca69cb50ab726b7b7aad669a61f52d08ac286ee240ac816888f75f"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/teacher_cost.json",
+      "bytes": 6163,
+      "sha256": "b983b1d57b441d125f75df02588d5c3683d132341000b52439459204d7b3b505"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/teacher_demonstrations.npz",
+      "bytes": 605635,
+      "sha256": "efc2eb14c4280c60cde2be9b11b24bd17d1e4e1b573ea12d2840648cdca4fc62"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/training_history.json",
+      "bytes": 2385,
+      "sha256": "c9053df85db6cd5c546b46f72109dd6c32941b01d79126acac605c93a42c9833"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42/validation.json",
+      "bytes": 412276,
+      "sha256": "2ce4504e08a0f85f72b91c06d7a85f860bf9d01a7767792dca39e494b9fce6a0"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42.stdout.log",
+      "bytes": 4560,
+      "sha256": "6687af2b995634f5120b445ccf4258f5465f622fe299c7659ee9d3416fb38756"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_seed42.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/research_20261212/deployment_diffusion_v1_outcome.json",
+      "bytes": 1902,
+      "sha256": "ecabf181d926b2167289ce690756dc67cb5a4573542a77f73a92308479308e37"
+    },
+    {
+      "path": "docs/queued_deployment_diffusion_2026-12-12.md",
+      "bytes": 6015,
+      "sha256": "fcc96485c427c26a7fefb25ad23da31ea42855661fd6540711a256dec5cad2af"
+    },
+    {
+      "path": "conf/scenarios/queued_deployment_diffusion_v1.json",
+      "bytes": 2766,
+      "sha256": "94b18284704092662918361c780acd7dda71f3d0cda0b97b671067884cc63568"
+    }
+  ],
+  "crc_and_all_hashes_verified": true
+}
