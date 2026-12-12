@@ -1,6 +1,6 @@
 {
   "version": "queued_whole_tree_v2",
-  "status": "approved_for_local_test",
+  "status": "completed_met_frozen_do_not_repeat",
   "scope": "Gradient-boosted whole-deployment reward ranker + fixed observed track6 flight; not DiffusionSAC.",
   "scenario_protocol": "conf/scenarios/small_queued_sfc_v1.json",
   "env_overrides": {
@@ -81,5 +81,7 @@
   ],
   "min_samples_leaf": 40,
   "dependency": "scikit-learn==1.6.1",
-  "change_reason": "First neural ranker failed confirmation (+0.36964pp) and its holdout action regret exceeded R0. Test a tabular scorer on action-dependent physical descriptors, reusing training labels only."
+  "change_reason": "First neural ranker failed confirmation (+0.36964pp) and its holdout action regret exceeded R0. Test a tabular scorer on action-dependent physical descriptors, reusing training labels only.",
+  "outcome": "experiments/research_20261212/whole_tree_v2_outcome.json",
+  "final_seed_status": "735000-735099 consumed by frozen final test; never use for tuning"
 }

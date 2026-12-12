@@ -1,0 +1,16 @@
+{
+  "status": "complete",
+  "pid": 31688,
+  "started": "2026-12-12T07:05:32.295682+00:00",
+  "source_commit": "bdd4123fc8b2ae9914087f9d16a9370cf0b3d2f5",
+  "source_sha256": {
+    "scripts/final_queued_tree.py": "eea3c4c0d5a9f079034b534be1936bb2808d88ca1c9bb9ee70bb5470820f76f5",
+    "scripts/train_queued_whole.py": "eeea5eeef8fd2429afcca099cc861f2db8550a8508b135125dd625ce483d8a67",
+    "scripts/screen_queued_scenario.py": "a70a699a4ff11fdbabc53b009b8c93cec03077ae7abff88a7119552b8947583d",
+    "algos/queued_whole_tree.py": "ff3dd2b2cf678b4fa90459454e474441ee76dbde2d48289ebec8c81fc3fc4c8e",
+    "algos/queued_whole_deployment.py": "d1a48a441ad37f1856b044298e6b7eeb6c8a334cdab3307fd6876cb9c19ed432"
+  },
+  "elapsed_seconds": 388.2245019000002,
+  "finished": "2026-12-12T07:12:00.520381+00:00",
+  "all_independent_models_pass": true
+}

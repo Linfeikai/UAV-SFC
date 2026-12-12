@@ -1,0 +1,10 @@
+{
+  "training_data_sha256": "005142473d6eb46565481267bd97cf3e06f3783eca15ed0a4473e495ad97e34b",
+  "holdout_data_sha256": "a76a08c39f95f456f44762d91a0bb1516543febcbbd71566d2d721b3d21d68df",
+  "new_counterfactual_env_steps": 0,
+  "source_training_states": 640,
+  "source_holdout_states": 160,
+  "source_training_candidate_rows": 34062,
+  "source_holdout_candidate_rows": 7961,
+  "reused_labels_not_weights": true
+}

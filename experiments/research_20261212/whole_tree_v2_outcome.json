@@ -1,0 +1,185 @@
+{
+  "status": "met_for_whole_tree_on_frozen_small_queue_scene",
+  "algorithm": "Learned whole-deployment gradient-boosted value scorer with fixed observation-only track6 flight",
+  "original_joint_diffusion_sac_proven": false,
+  "learned_mobility": false,
+  "inference_uses_simulator": false,
+  "primary_training_seed": 42,
+  "independent_new_training_data_replicates": [
+    43,
+    44
+  ],
+  "cohorts": [
+    {
+      "training_seed": 42,
+      "model_sha256": "4ebaa34614a2eb3325440e302f717f66155d18045a0069500222970963c34d92",
+      "confirmation_comparison": {
+        "baseline": "full_state",
+        "completion_gain_pp": 1.6696634985872052,
+        "paired_episode_bootstrap95_pp": [
+          -1.3104991724450994,
+          4.594917415458933
+        ],
+        "mean_episode_reward_gain": 5.683566146813789
+      }
+    },
+    {
+      "training_seed": 43,
+      "model_sha256": "9e9ed2a9f725a483275855f2c5384ad76023b3b1167122d7527136019690a885",
+      "confirmation_comparison": {
+        "baseline": "full_state",
+        "completion_gain_pp": 1.7980991523246814,
+        "paired_episode_bootstrap95_pp": [
+          -1.1447239535772686,
+          4.67021098801579
+        ],
+        "mean_episode_reward_gain": 5.638003198274006
+      }
+    },
+    {
+      "training_seed": 44,
+      "model_sha256": "e491ca2752aa10021a50b430e8d69de26faa7ba506e0c72761fba182f5facbf2",
+      "confirmation_comparison": {
+        "baseline": "full_state",
+        "completion_gain_pp": 1.027485229899817,
+        "paired_episode_bootstrap95_pp": [
+          -1.8234600126812002,
+          3.9010027837307937
+        ],
+        "mean_episode_reward_gain": 3.288049611527626
+      }
+    }
+  ],
+  "final_comparisons": [
+    {
+      "training_seed": "whole_tree_seed42",
+      "comparison": {
+        "baseline": "track6_r0",
+        "completion_gain_pp": 2.340399460850385,
+        "paired_episode_bootstrap95_pp": [
+          1.9001117823149174,
+          2.7992052712781876
+        ],
+        "mean_episode_reward_gain": 7.463218696487587
+      },
+      "checks": {
+        "completion": true,
+        "crash": true,
+        "reward": true
+      },
+      "passes": true
+    },
+    {
+      "training_seed": "whole_tree_seed43",
+      "comparison": {
+        "baseline": "track6_r0",
+        "completion_gain_pp": 1.9360372503369732,
+        "paired_episode_bootstrap95_pp": [
+          1.5014556817726767,
+          2.3783755435700416
+        ],
+        "mean_episode_reward_gain": 5.990187378993113
+      },
+      "checks": {
+        "completion": true,
+        "crash": true,
+        "reward": true
+      },
+      "passes": true
+    },
+    {
+      "training_seed": "whole_tree_seed44",
+      "comparison": {
+        "baseline": "track6_r0",
+        "completion_gain_pp": 1.8870236490626198,
+        "paired_episode_bootstrap95_pp": [
+          1.4289002793500374,
+          2.339983351741301
+        ],
+        "mean_episode_reward_gain": 5.555203472106996
+      },
+      "checks": {
+        "completion": true,
+        "crash": true,
+        "reward": true
+      },
+      "passes": true
+    }
+  ],
+  "final_strongest_rule": "track6_r0",
+  "final_environment_seeds": 100,
+  "rollouts_per_learned_model": 100,
+  "full_horizon_tasks_per_policy": 8161,
+  "all_independent_models_pass": true,
+  "extra_counterfactual_training_steps_total": 130195,
+  "training_costs": [
+    {
+      "training_seed": 42,
+      "phase": "training",
+      "states": 640,
+      "candidate_rows": 35822,
+      "counterfactual_env_steps": 35822,
+      "elapsed_seconds": 68.76063799999974
+    },
+    {
+      "training_seed": 42,
+      "phase": "holdout",
+      "states": 160,
+      "candidate_rows": 8299,
+      "counterfactual_env_steps": 8299,
+      "elapsed_seconds": 17.23486419999972
+    },
+    {
+      "training_seed": 43,
+      "phase": "training",
+      "states": 640,
+      "candidate_rows": 34718,
+      "counterfactual_env_steps": 34718,
+      "elapsed_seconds": 98.95584419999796
+    },
+    {
+      "training_seed": 43,
+      "phase": "holdout",
+      "states": 160,
+      "candidate_rows": 9333,
+      "counterfactual_env_steps": 9333,
+      "elapsed_seconds": 15.678070899997692
+    },
+    {
+      "training_seed": 44,
+      "phase": "training",
+      "states": 640,
+      "candidate_rows": 34062,
+      "counterfactual_env_steps": 34062,
+      "elapsed_seconds": 97.67770790000213
+    },
+    {
+      "training_seed": 44,
+      "phase": "holdout",
+      "states": 160,
+      "candidate_rows": 7961,
+      "counterfactual_env_steps": 7961,
+      "elapsed_seconds": 12.513217800002167
+    }
+  ],
+  "final_reserved_seeds": {
+    "range": [
+      735000,
+      735099
+    ],
+    "status": "consumed_by_frozen_final_evaluation_do_not_use_for_tuning"
+  },
+  "negative_result": "whole_v1_seed42 failed confirmation; do not repeat or relabel as successful",
+  "further_training_scheduled": false,
+  "scope_limit": "Frozen two-UAV/two-selected-chain scene; learned deployment only",
+  "release_archive": "whole_tree_v2_release_evidence.zip",
+  "verification": {
+    "task_conservation_all_2100_final_rollouts": true,
+    "identical_exogenous_arrivals": true,
+    "environment_unchanged": true,
+    "source_hashes_checked": true,
+    "all_model_hashes_checked": true,
+    "selection_precedes_final_seed_generation": true,
+    "three_distinct_training_data_hashes": true
+  }
+}

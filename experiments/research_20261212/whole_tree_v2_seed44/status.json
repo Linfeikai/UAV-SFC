@@ -1,0 +1,41 @@
+{
+  "status": "complete",
+  "run_id": "whole_tree_v2_seed44",
+  "pid": 36676,
+  "source_commit": "bdd4123fc8b2ae9914087f9d16a9370cf0b3d2f5",
+  "source_sha256": {
+    "algos/queued_whole_tree.py": "ff3dd2b2cf678b4fa90459454e474441ee76dbde2d48289ebec8c81fc3fc4c8e",
+    "scripts/train_queued_tree.py": "57eaff8991c4ccddabe0dfb7d872bcee3a82d998de3359f652247617be08407b",
+    "algos/queued_whole_deployment.py": "d1a48a441ad37f1856b044298e6b7eeb6c8a334cdab3307fd6876cb9c19ed432",
+    "scripts/train_queued_whole.py": "eeea5eeef8fd2429afcca099cc861f2db8550a8508b135125dd625ce483d8a67",
+    "algos/hotspot_controllers.py": "b8111af60ebc885e76c0ce9001353b516154591744988acc527445f5f5e2f67b",
+    "algos/placement_candidates.py": "ec673e30aef4971efe88f59907754ddeac459a4ad74662ac127107e664337ee4",
+    "core/queued_sfc_env.py": "940d6ba5a025f56b7b949de53dc3cbb41741646ae4898c2a4fa1967118a8138d",
+    "core/mobile_hotspot_env.py": "06fc0efef31d1d2ad875570849298ef12aed35627c0d63fa1e500c959baa20f7",
+    "core/sfc_env.py": "ee61436bf6244bc702247058a5e92414f57fb306fcb10730a3db9d817c03f380",
+    "core/execution.py": "a176b56327feb5572d4d59192878762d83e24b3bc1b5c6225f5208251a60238d",
+    "conf/scenarios/small_queued_sfc_v1.json": "b0ff2dcf9b5e4588d2b55588ce6f6be463e9cd58f285335de46b976a0900ead2",
+    "conf/scenarios/queued_whole_tree_v2_seed44.json": "7da3a784e3682ca8135a4ed189045be34230401a90ef27a3e60932eda881e9bd"
+  },
+  "training_from_scratch": true,
+  "reused_weights": false,
+  "training_seed": 44,
+  "started": "2026-12-12T07:01:06.544793+00:00",
+  "elapsed_seconds": 185.9176582,
+  "selected_hyperparameters": {
+    "leaves": 15,
+    "iterations": 300
+  },
+  "holdout_reward_regret": 0.14425286650657654,
+  "r0_holdout_reward_regret": 0.17278987169265747,
+  "selection": {
+    "leaves": 15,
+    "iterations": 300,
+    "margin": 0.2,
+    "frozen_before_confirmation": true,
+    "model_sha256": "e491ca2752aa10021a50b430e8d69de26faa7ba506e0c72761fba182f5facbf2",
+    "timestamp": "2026-12-12T07:01:16.196966+00:00"
+  },
+  "passes_this_cohort": true,
+  "finished": "2026-12-12T07:04:12.463136+00:00"
+}

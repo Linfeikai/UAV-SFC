@@ -1,0 +1,8 @@
+{
+  "leaves": 15,
+  "iterations": 300,
+  "margin": 0.2,
+  "frozen_before_confirmation": true,
+  "model_sha256": "9e9ed2a9f725a483275855f2c5384ad76023b3b1167122d7527136019690a885",
+  "timestamp": "2026-12-12T07:01:19.563909+00:00"
+}
