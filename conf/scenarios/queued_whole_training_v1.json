@@ -1,0 +1,80 @@
+{
+  "version": "queued_whole_deployment_v1",
+  "status": "approved_for_local_test",
+  "scope": "Learned whole-deployment value ranker with fixed observation-only track6 flight; not original joint DiffusionSAC.",
+  "scenario_protocol": "conf/scenarios/small_queued_sfc_v1.json",
+  "env_overrides": {
+    "UAV_CPU_FREQ": 1000000000,
+    "BANDWIDTH_HZ": 2000000
+  },
+  "speed_m_s": 0,
+  "training_seed": 42,
+  "teacher_seeds": [
+    746000,
+    746015
+  ],
+  "holdout_seeds": [
+    747000,
+    747003
+  ],
+  "validation_seeds": [
+    748000,
+    748019
+  ],
+  "confirmation_seeds": [
+    749000,
+    749049
+  ],
+  "final_reserved_seeds": [
+    735000,
+    735099
+  ],
+  "smoke_seeds": [
+    759000,
+    759001
+  ],
+  "rollin_cycle": [
+    "oracle",
+    "r0",
+    "oracle",
+    "r6"
+  ],
+  "training_steps": 3000,
+  "checkpoints": [
+    500,
+    1500,
+    3000
+  ],
+  "batch_states": 16,
+  "learning_rate": 0.001,
+  "hidden": 128,
+  "ranking_temperature": 0.5,
+  "validation_margins": [
+    0.0,
+    0.2,
+    0.5
+  ],
+  "baselines": [
+    "stationary_r0",
+    "stationary_r1",
+    "stationary_r2",
+    "stationary_r3",
+    "stationary_r4",
+    "stationary_r5",
+    "stationary_r6",
+    "stationary_r7",
+    "track6_r0",
+    "track6_r1",
+    "track6_r2",
+    "track6_r3",
+    "track6_r4",
+    "track6_r5",
+    "track6_r6",
+    "track6_r7",
+    "full_state",
+    "observation_only"
+  ],
+  "objective": "One-step original environment reward, centered within each state; all unique capacity-decoded actions labeled in training only.",
+  "evidence": "docs/queued_scene_training_2026-12-11.md",
+  "confirmation_gate": "Freeze checkpoint on training-only episode holdout, then margin on validation; save selection before confirmation. Final reserved seeds never used here."
+}
