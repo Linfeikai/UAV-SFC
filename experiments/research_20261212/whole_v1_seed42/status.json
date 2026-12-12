@@ -1,0 +1,193 @@
+{
+  "status": "complete",
+  "run_id": "whole_v1_seed42",
+  "pid": 4788,
+  "smoke": false,
+  "source_commit": "b98602e60db1a43d1196d259d9753544d10974fe",
+  "source_sha256": {
+    "algos/queued_whole_deployment.py": "d1a48a441ad37f1856b044298e6b7eeb6c8a334cdab3307fd6876cb9c19ed432",
+    "scripts/train_queued_whole.py": "eeea5eeef8fd2429afcca099cc861f2db8550a8508b135125dd625ce483d8a67",
+    "algos/hotspot_controllers.py": "b8111af60ebc885e76c0ce9001353b516154591744988acc527445f5f5e2f67b",
+    "algos/placement_candidates.py": "ec673e30aef4971efe88f59907754ddeac459a4ad74662ac127107e664337ee4",
+    "core/queued_sfc_env.py": "940d6ba5a025f56b7b949de53dc3cbb41741646ae4898c2a4fa1967118a8138d",
+    "core/mobile_hotspot_env.py": "06fc0efef31d1d2ad875570849298ef12aed35627c0d63fa1e500c959baa20f7",
+    "core/sfc_env.py": "ee61436bf6244bc702247058a5e92414f57fb306fcb10730a3db9d817c03f380",
+    "core/execution.py": "a176b56327feb5572d4d59192878762d83e24b3bc1b5c6225f5208251a60238d",
+    "conf/scenarios/small_queued_sfc_v1.json": "b0ff2dcf9b5e4588d2b55588ce6f6be463e9cd58f285335de46b976a0900ead2",
+    "conf/scenarios/queued_whole_training_v1.json": "ded486bc266139f8d789929a9b6c8c1de1614bc5bc41823496847d1eeafb3ee0"
+  },
+  "started": "2026-12-12T06:29:13.334235+00:00",
+  "elapsed_seconds": 254.9791193000019,
+  "training_cost": {
+    "phase": "training",
+    "episodes": [
+      {
+        "seed": 746000,
+        "rollin": "oracle",
+        "reward": 154.72641555833079,
+        "arrivals_sha256": "9cccd331e4c72c87187f611c5ceb651dad8ed9773c91ce378bed98f83df1e2c4",
+        "states": 40
+      },
+      {
+        "seed": 746001,
+        "rollin": "r0",
+        "reward": 137.07951635639898,
+        "arrivals_sha256": "cf6e306c2af585e2b4bbe5fdc37b08e5909a03b4c4dc1a82e588ceb95abc3866",
+        "states": 40
+      },
+      {
+        "seed": 746002,
+        "rollin": "oracle",
+        "reward": 109.06543265095034,
+        "arrivals_sha256": "1daacfed1258da573ad802cef4953301c729d151ce4dd9d7350229d03ab6c604",
+        "states": 40
+      },
+      {
+        "seed": 746003,
+        "rollin": "r6",
+        "reward": 84.04321918826722,
+        "arrivals_sha256": "01d1f89760f191cc02281f1811ba18b8ec8504b29dcf19ef9e098dc08bb23b09",
+        "states": 40
+      },
+      {
+        "seed": 746004,
+        "rollin": "oracle",
+        "reward": 163.00788802291467,
+        "arrivals_sha256": "9c4988543b8a67ce80a4443367561778f4b3b08249907c28814cf1acff8eda6c",
+        "states": 40
+      },
+      {
+        "seed": 746005,
+        "rollin": "r0",
+        "reward": 150.72116285977853,
+        "arrivals_sha256": "0768e45a86434a8cd150d51797b1de328f8e76f397a86b2138aa11a32cba4c85",
+        "states": 40
+      },
+      {
+        "seed": 746006,
+        "rollin": "oracle",
+        "reward": 62.78188468544512,
+        "arrivals_sha256": "adc29c0c9a47bef3179004703bf4657b25fffdb701270491d479ecafa1a9f73e",
+        "states": 40
+      },
+      {
+        "seed": 746007,
+        "rollin": "r6",
+        "reward": 88.54330820964087,
+        "arrivals_sha256": "e19f77d25ff05363df3257e5bd466da18a1c8aa3ae095aadc48ab1d5def9510e",
+        "states": 40
+      },
+      {
+        "seed": 746008,
+        "rollin": "oracle",
+        "reward": 171.41150850213936,
+        "arrivals_sha256": "0ccb96cd9761edbed91cfd33a7e7cc477e70a84044bcb37dc7e8cfe35ae384a7",
+        "states": 40
+      },
+      {
+        "seed": 746009,
+        "rollin": "r0",
+        "reward": 52.08580863548965,
+        "arrivals_sha256": "6fa94e5f97ffa7dc0f430510d1121838f14a99e0c62d873102fcfeb4b8412a2b",
+        "states": 40
+      },
+      {
+        "seed": 746010,
+        "rollin": "oracle",
+        "reward": 119.28211786267191,
+        "arrivals_sha256": "9d9346941ce1b27ff1d9a5e89731fc5a4b95bb07f5f7e76e23a778154db239e5",
+        "states": 40
+      },
+      {
+        "seed": 746011,
+        "rollin": "r6",
+        "reward": 93.55148452808312,
+        "arrivals_sha256": "2c52479e1a52a0da3f4d6eafc21fb876c31cb1ee91534639217aa6068afc5c8e",
+        "states": 40
+      },
+      {
+        "seed": 746012,
+        "rollin": "oracle",
+        "reward": 160.02230829233508,
+        "arrivals_sha256": "ec92e7f98c2dbf8667d98739d33a9b57e43947ae5716ab9e0f7bd91e8e552129",
+        "states": 40
+      },
+      {
+        "seed": 746013,
+        "rollin": "r0",
+        "reward": 112.0515562396322,
+        "arrivals_sha256": "4de34167eee996f613a5532ae6f8f85d69d327a7907f73fcc5d4e5f65705a248",
+        "states": 40
+      },
+      {
+        "seed": 746014,
+        "rollin": "oracle",
+        "reward": 94.2538484098899,
+        "arrivals_sha256": "9ab414d5d82de012152e5910028ca9d2810d5599349e3f18b5b820e03b9fcaa0",
+        "states": 40
+      },
+      {
+        "seed": 746015,
+        "rollin": "r6",
+        "reward": 82.56598983528731,
+        "arrivals_sha256": "a3e36545fed962cafb9ee121a14c5e64c93b80e5108eaaffb30fd2eecf8a6c80",
+        "states": 40
+      }
+    ],
+    "states": 640,
+    "candidate_rows": 35822,
+    "counterfactual_env_steps": 35822,
+    "elapsed_seconds": 68.76063799999974,
+    "inference_uses_simulator": false,
+    "labels_use_simulator_training_only": true
+  },
+  "holdout_cost": {
+    "phase": "holdout",
+    "episodes": [
+      {
+        "seed": 747000,
+        "rollin": "oracle",
+        "reward": 121.69110433876392,
+        "arrivals_sha256": "9bd4a0f563fde037980aca1ffc5e3a49dd1e6b265c6d252e40275d07c7deaf25",
+        "states": 40
+      },
+      {
+        "seed": 747001,
+        "rollin": "r0",
+        "reward": 116.47057173344092,
+        "arrivals_sha256": "d9b13cc58255c204a6688b1a2f64fd69991b8ec051bbddce44df03bc71e4a708",
+        "states": 40
+      },
+      {
+        "seed": 747002,
+        "rollin": "oracle",
+        "reward": 101.02324545130985,
+        "arrivals_sha256": "9232cf244e993190b51a71a76f6dfe0632825433cdc809af12ec2a2c719db3aa",
+        "states": 40
+      },
+      {
+        "seed": 747003,
+        "rollin": "r6",
+        "reward": 81.36807124590975,
+        "arrivals_sha256": "09b3e2e95f61a2e691be8c66f4413d753fc55d12f0ad3429a5e2fa0d6e28e4dc",
+        "states": 40
+      }
+    ],
+    "states": 160,
+    "candidate_rows": 8299,
+    "counterfactual_env_steps": 8299,
+    "elapsed_seconds": 17.23486419999972,
+    "inference_uses_simulator": false,
+    "labels_use_simulator_training_only": true
+  },
+  "selected_step": 500,
+  "selection": {
+    "selected_step": 500,
+    "selected_margin": 0.5,
+    "model_sha256": "54e47df8d493667dff1d67b5f7f95a6c994c8484553dba5efdec74738878d67a",
+    "frozen_before_confirmation": true,
+    "timestamp": "2026-12-12T06:31:50.858767+00:00"
+  },
+  "passes_this_cohort": false,
+  "finished": "2026-12-12T06:33:28.315887+00:00"
+}

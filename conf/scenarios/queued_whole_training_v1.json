@@ -1,6 +1,6 @@
 {
   "version": "queued_whole_deployment_v1",
-  "status": "approved_for_local_test",
+  "status": "completed_not_met_do_not_repeat",
   "scope": "Learned whole-deployment value ranker with fixed observation-only track6 flight; not original joint DiffusionSAC.",
   "scenario_protocol": "conf/scenarios/small_queued_sfc_v1.json",
   "env_overrides": {
@@ -76,5 +76,6 @@
   ],
   "objective": "One-step original environment reward, centered within each state; all unique capacity-decoded actions labeled in training only.",
   "evidence": "docs/queued_scene_training_2026-12-11.md",
-  "confirmation_gate": "Freeze checkpoint on training-only episode holdout, then margin on validation; save selection before confirmation. Final reserved seeds never used here."
+  "confirmation_gate": "Freeze checkpoint on training-only episode holdout, then margin on validation; save selection before confirmation. Final reserved seeds never used here.",
+  "outcome": "experiments/research_20261212/whole_v1_seed42/confirmation.json"
 }
