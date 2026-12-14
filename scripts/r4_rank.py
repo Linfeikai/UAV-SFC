@@ -4,7 +4,9 @@ import sys, subprocess, time, concurrent.futures
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from scripts.r4_replicate import OUT as PREV, BASE, read, atomic_json, load_protocol, arrival_reference, run_policy
 
-OUT=PREV.parent/'tri_rank_v1'
+PILOT=PREV.parent/'tri_rank_v1'
+CONFIRM='--confirm' in sys.argv
+OUT=PREV.parent/'tri_rank_confirm_v1' if CONFIRM else PILOT
 
 
 def fit_rank(root, dest, seed, stats, p):
@@ -52,7 +54,17 @@ def worker(job):
     torch.set_num_threads(1); dest=OUT/job;dest.mkdir()
     root=BASE if job=='42' else PREV/job
     assert sha(root/'fit/models.pt')==p['sources'][job]['model_sha256']
-    models,stats=load_fit(root/'fit');rank=fit_rank(root,dest,job,stats,p)
+    models,stats=load_fit(root/'fit')
+    if CONFIRM:
+        import copy,shutil
+        fit=p['frozen_ranks'][job]
+        shutil.copyfile(PILOT/job/'rank.pt',dest/'rank.pt')
+        assert sha(dest/'rank.pt')==fit['sha256']
+        rank=copy.deepcopy(models['critic'])
+        rank.load_state_dict(torch.load(dest/'rank.pt',map_location='cpu',weights_only=True))
+        atomic_json(dest/'fit.json',dict(fit,reused=True))
+    else:
+        rank=fit_rank(root,dest,job,stats,p)
     for method in p['methods']:
         scorer,mode=method.split('_')
         bundle=dict(models,critic=rank) if scorer=='rank' else models
@@ -69,14 +81,19 @@ def launch():
              methods=[a+'_'+b for a in ['base','rank'] for b in ['mlp','diffusion','diverse']],
              decision='Compare rank vs base for each generator; diverse vs diffusion under each scorer; matched MLP. Report every seed. Rule gate +0.5 pp, reward no lower, crashes <=5%. Exploratory; no retuning.',
              source=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip())
+    if CONFIRM:
+        old=read(PILOT/'protocol.json')
+        assert all(p[k]==old[k] for k in p if k not in ('version','source'))
+        p.update(test=[840000,840099],frozen_ranks=read(PILOT/'summary.json')['fits'],
+                 decision='Primary: rank_diffusion vs base_diffusion, positive paired 95% lower bound and no mean reward loss. Secondary: rank_diverse vs rank_diffusion and rank_diffusion vs rank_mlp. Same gate vs strongest rule for each fit.')
     OUT.mkdir();atomic_json(OUT/'protocol.json',p)
     def run(job):
         with (OUT/(job+'.stderr')).open('xb') as err:
-            subprocess.run([sys.executable,'-u',__file__,job],check=True,stderr=err)
+            subprocess.run([sys.executable,'-u',__file__,job]+(['--confirm'] if CONFIRM else []),check=True,stderr=err)
     with concurrent.futures.ThreadPoolExecutor(7) as pool:
         list(pool.map(run,['42','43','44','rule0','rule1','rule2','rule3']))
     atomic_json(OUT/'elapsed.json',dict(seconds=time.perf_counter()-start))
 
 if __name__=='__main__':
-    if len(sys.argv)==1:launch()
+    if not [x for x in sys.argv[1:] if x!='--confirm']:launch()
     else:worker(sys.argv[1])
