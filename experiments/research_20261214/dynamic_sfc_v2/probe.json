@@ -1,0 +1,3549 @@
+{
+  "seconds": 11.686789600003976,
+  "results": {
+    "no_carry": {
+      "stats": {
+        "states": 80,
+        "different_routes": 79,
+        "later_changed": 0,
+        "later_count_changed": 0,
+        "better_than_rule": 17,
+        "extra_ex_post": 19
+      },
+      "rows": [
+        {
+          "seed": 842000,
+          "step": 0,
+          "routes": 3,
+          "returns": [
+            -1.9084664882515652,
+            1.7777588919561342,
+            1.785680097479612
+          ],
+          "completed": [
+            3,
+            4,
+            4
+          ],
+          "later": 12,
+          "later_completed": [
+            0,
+            0,
+            0
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842000,
+          "step": 10,
+          "routes": 3,
+          "returns": [
+            -9.101795768427886,
+            -9.101781840253048,
+            -9.101801607261585
+          ],
+          "completed": [
+            2,
+            2,
+            2
+          ],
+          "later": 14,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842000,
+          "step": 20,
+          "routes": 3,
+          "returns": [
+            3.32484040023691,
+            3.32838324512866,
+            3.3402561983698558
+          ],
+          "completed": [
+            5,
+            5,
+            5
+          ],
+          "later": 15,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842000,
+          "step": 30,
+          "routes": 3,
+          "returns": [
+            -7.19611785623097,
+            -7.19611785623097,
+            -7.19611785623097
+          ],
+          "completed": [
+            2,
+            2,
+            2
+          ],
+          "later": 11,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842000,
+          "step": 40,
+          "routes": 3,
+          "returns": [
+            -1.3457390753791532,
+            2.285746920573942,
+            2.285778982774387
+          ],
+          "completed": [
+            5,
+            6,
+            6
+          ],
+          "later": 20,
+          "later_completed": [
+            3,
+            3,
+            3
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842000,
+          "step": 50,
+          "routes": 3,
+          "returns": [
+            -8.319274112732963,
+            -8.319161357268975,
+            -4.692326296531307
+          ],
+          "completed": [
+            1,
+            1,
+            2
+          ],
+          "later": 9,
+          "later_completed": [
+            0,
+            0,
+            0
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842000,
+          "step": 60,
+          "routes": 3,
+          "returns": [
+            10.04313183245926,
+            10.046527130317614,
+            10.04815545447746
+          ],
+          "completed": [
+            6,
+            6,
+            6
+          ],
+          "later": 13,
+          "later_completed": [
+            4,
+            4,
+            4
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842000,
+          "step": 70,
+          "routes": 3,
+          "returns": [
+            -7.032208478332628,
+            -7.032042879826546,
+            -7.032042879826546
+          ],
+          "completed": [
+            3,
+            3,
+            3
+          ],
+          "later": 16,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842001,
+          "step": 0,
+          "routes": 3,
+          "returns": [
+            -7.122706068384788,
+            -7.122689081857344,
+            -7.122689081857344
+          ],
+          "completed": [
+            2,
+            2,
+            2
+          ],
+          "later": 11,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842001,
+          "step": 10,
+          "routes": 3,
+          "returns": [
+            -0.9195786848006888,
+            -4.617493947421488,
+            -4.617493947421488
+          ],
+          "completed": [
+            3,
+            2,
+            2
+          ],
+          "later": 11,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842001,
+          "step": 20,
+          "routes": 3,
+          "returns": [
+            -1.8363365388410198,
+            -5.482328702798212,
+            -1.8323800743761687
+          ],
+          "completed": [
+            5,
+            4,
+            5
+          ],
+          "later": 20,
+          "later_completed": [
+            3,
+            3,
+            3
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842001,
+          "step": 30,
+          "routes": 3,
+          "returns": [
+            -3.926586317499755,
+            -3.9184974359187077,
+            -3.9094844113683447
+          ],
+          "completed": [
+            3,
+            3,
+            3
+          ],
+          "later": 17,
+          "later_completed": [
+            0,
+            0,
+            0
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842001,
+          "step": 40,
+          "routes": 3,
+          "returns": [
+            -3.9143724312890673,
+            -11.174406479206048,
+            -11.17434314077773
+          ],
+          "completed": [
+            4,
+            2,
+            2
+          ],
+          "later": 20,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842001,
+          "step": 50,
+          "routes": 3,
+          "returns": [
+            -4.558527191552646,
+            -8.19427706592684,
+            -8.19427706592684
+          ],
+          "completed": [
+            3,
+            2,
+            2
+          ],
+          "later": 13,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842001,
+          "step": 60,
+          "routes": 3,
+          "returns": [
+            -7.557366830139381,
+            -3.850535968311144,
+            -3.849106347337046
+          ],
+          "completed": [
+            3,
+            4,
+            4
+          ],
+          "later": 18,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842001,
+          "step": 70,
+          "routes": 3,
+          "returns": [
+            -4.6166852096943884,
+            -4.616570007125327,
+            -4.6166418615496365
+          ],
+          "completed": [
+            2,
+            2,
+            2
+          ],
+          "later": 12,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842002,
+          "step": 0,
+          "routes": 3,
+          "returns": [
+            -5.91455662302984,
+            -5.9144284858791,
+            -5.914491893990489
+          ],
+          "completed": [
+            3,
+            3,
+            3
+          ],
+          "later": 19,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842002,
+          "step": 10,
+          "routes": 3,
+          "returns": [
+            1.1926192003632843,
+            -2.50161688502828,
+            -2.5016106032586074
+          ],
+          "completed": [
+            4,
+            3,
+            3
+          ],
+          "later": 13,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842002,
+          "step": 20,
+          "routes": 3,
+          "returns": [
+            -1.838244727533028,
+            -1.838066588100645,
+            -1.838066588100645
+          ],
+          "completed": [
+            5,
+            5,
+            5
+          ],
+          "later": 20,
+          "later_completed": [
+            3,
+            3,
+            3
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842002,
+          "step": 30,
+          "routes": 3,
+          "returns": [
+            -6.425803012851338,
+            -6.425702892324393,
+            -6.425705397702831
+          ],
+          "completed": [
+            3,
+            3,
+            3
+          ],
+          "later": 18,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842002,
+          "step": 40,
+          "routes": 3,
+          "returns": [
+            2.3363735128843404,
+            -4.938455376313873,
+            -1.3064295779865303
+          ],
+          "completed": [
+            6,
+            4,
+            5
+          ],
+          "later": 19,
+          "later_completed": [
+            3,
+            3,
+            3
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842002,
+          "step": 50,
+          "routes": 3,
+          "returns": [
+            -8.358903705193987,
+            -8.358866884993645,
+            -8.358866955685407
+          ],
+          "completed": [
+            2,
+            2,
+            2
+          ],
+          "later": 17,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842002,
+          "step": 60,
+          "routes": 1,
+          "returns": [
+            -6.624703554381668,
+            -6.624703554381668,
+            -6.624703554381668
+          ],
+          "completed": [
+            2,
+            2,
+            2
+          ],
+          "later": 16,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842002,
+          "step": 70,
+          "routes": 3,
+          "returns": [
+            -12.12789464333959,
+            -12.127924067195236,
+            -12.127869344676814
+          ],
+          "completed": [
+            2,
+            2,
+            2
+          ],
+          "later": 19,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842003,
+          "step": 0,
+          "routes": 3,
+          "returns": [
+            -1.7967689963992122,
+            -1.7967112088263706,
+            -1.796621530311218
+          ],
+          "completed": [
+            4,
+            4,
+            4
+          ],
+          "later": 14,
+          "later_completed": [
+            3,
+            3,
+            3
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842003,
+          "step": 10,
+          "routes": 3,
+          "returns": [
+            -12.317560941628335,
+            -12.31755525176475,
+            -12.317478850354076
+          ],
+          "completed": [
+            2,
+            2,
+            2
+          ],
+          "later": 19,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842003,
+          "step": 20,
+          "routes": 3,
+          "returns": [
+            4.968323792155661,
+            1.3403947854427438,
+            1.3403898351250134
+          ],
+          "completed": [
+            6,
+            5,
+            5
+          ],
+          "later": 18,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842003,
+          "step": 30,
+          "routes": 3,
+          "returns": [
+            2.3310697580045785,
+            2.3311225271978033,
+            2.3311071848696683
+          ],
+          "completed": [
+            5,
+            5,
+            5
+          ],
+          "later": 15,
+          "later_completed": [
+            4,
+            4,
+            4
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842003,
+          "step": 40,
+          "routes": 3,
+          "returns": [
+            -11.759355621611128,
+            -11.759355561508844,
+            -11.759307077075285
+          ],
+          "completed": [
+            2,
+            2,
+            2
+          ],
+          "later": 19,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842003,
+          "step": 50,
+          "routes": 3,
+          "returns": [
+            -4.935690076378969,
+            -4.935609701284427,
+            -4.935690076378969
+          ],
+          "completed": [
+            3,
+            3,
+            3
+          ],
+          "later": 20,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842003,
+          "step": 60,
+          "routes": 3,
+          "returns": [
+            2.4693956774061743,
+            2.4694903673267383,
+            9.729418320049296
+          ],
+          "completed": [
+            6,
+            6,
+            8
+          ],
+          "later": 20,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842003,
+          "step": 70,
+          "routes": 3,
+          "returns": [
+            -2.429502068537826,
+            -6.0556465453196635,
+            1.215921100686371
+          ],
+          "completed": [
+            4,
+            3,
+            5
+          ],
+          "later": 20,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842004,
+          "step": 0,
+          "routes": 3,
+          "returns": [
+            -3.851254428546194,
+            -0.15550335532015946,
+            -3.8510544957583344
+          ],
+          "completed": [
+            4,
+            5,
+            4
+          ],
+          "later": 18,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842004,
+          "step": 10,
+          "routes": 3,
+          "returns": [
+            -13.925990388877949,
+            -17.49413333334315,
+            -17.494147274189373
+          ],
+          "completed": [
+            2,
+            1,
+            1
+          ],
+          "later": 20,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842004,
+          "step": 20,
+          "routes": 3,
+          "returns": [
+            -10.157190102851045,
+            -10.153946921445618,
+            -13.73750320788645
+          ],
+          "completed": [
+            3,
+            3,
+            2
+          ],
+          "later": 20,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842004,
+          "step": 30,
+          "routes": 3,
+          "returns": [
+            -7.92109613552758,
+            -7.921045866672849,
+            -4.345040816117323
+          ],
+          "completed": [
+            4,
+            4,
+            5
+          ],
+          "later": 20,
+          "later_completed": [
+            3,
+            3,
+            3
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842004,
+          "step": 40,
+          "routes": 3,
+          "returns": [
+            9.244005971193976,
+            9.244168223085037,
+            12.94482953594384
+          ],
+          "completed": [
+            7,
+            7,
+            8
+          ],
+          "later": 16,
+          "later_completed": [
+            3,
+            3,
+            3
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842004,
+          "step": 50,
+          "routes": 3,
+          "returns": [
+            -3.979664803071256,
+            -3.9796067675807323,
+            -0.28925611995152467
+          ],
+          "completed": [
+            4,
+            4,
+            5
+          ],
+          "later": 18,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842004,
+          "step": 60,
+          "routes": 3,
+          "returns": [
+            8.183025206530228,
+            8.183076755265734,
+            11.874653275770825
+          ],
+          "completed": [
+            7,
+            7,
+            8
+          ],
+          "later": 18,
+          "later_completed": [
+            5,
+            5,
+            5
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842004,
+          "step": 70,
+          "routes": 3,
+          "returns": [
+            -8.687101191432259,
+            -8.68695662027091,
+            -4.99903128024409
+          ],
+          "completed": [
+            2,
+            2,
+            3
+          ],
+          "later": 14,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842005,
+          "step": 0,
+          "routes": 3,
+          "returns": [
+            0.3865717807560043,
+            0.3865818916579955,
+            0.3865818916579955
+          ],
+          "completed": [
+            2,
+            2,
+            2
+          ],
+          "later": 6,
+          "later_completed": [
+            0,
+            0,
+            0
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842005,
+          "step": 10,
+          "routes": 3,
+          "returns": [
+            -5.413306661411545,
+            -5.413258251603251,
+            -5.413258245372738
+          ],
+          "completed": [
+            3,
+            3,
+            3
+          ],
+          "later": 17,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842005,
+          "step": 20,
+          "routes": 3,
+          "returns": [
+            -2.2404032836636514,
+            -2.241103852835061,
+            -2.235951978726817
+          ],
+          "completed": [
+            4,
+            4,
+            4
+          ],
+          "later": 18,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842005,
+          "step": 30,
+          "routes": 3,
+          "returns": [
+            7.002538776634512,
+            7.002659879142544,
+            7.002653762057809
+          ],
+          "completed": [
+            6,
+            6,
+            6
+          ],
+          "later": 16,
+          "later_completed": [
+            3,
+            3,
+            3
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842005,
+          "step": 40,
+          "routes": 3,
+          "returns": [
+            -8.620864998156366,
+            -4.9252959368402145,
+            -4.919449883176689
+          ],
+          "completed": [
+            2,
+            3,
+            3
+          ],
+          "later": 14,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842005,
+          "step": 50,
+          "routes": 3,
+          "returns": [
+            -12.747819886842226,
+            -12.747791457638701,
+            -12.743599652173819
+          ],
+          "completed": [
+            2,
+            2,
+            2
+          ],
+          "later": 20,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842005,
+          "step": 60,
+          "routes": 3,
+          "returns": [
+            -9.227536758774933,
+            -9.227505906255278,
+            -9.227458874112962
+          ],
+          "completed": [
+            3,
+            3,
+            3
+          ],
+          "later": 20,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842005,
+          "step": 70,
+          "routes": 3,
+          "returns": [
+            -11.127493346406283,
+            -11.127419947130305,
+            -11.127412947750296
+          ],
+          "completed": [
+            2,
+            2,
+            2
+          ],
+          "later": 19,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842006,
+          "step": 0,
+          "routes": 3,
+          "returns": [
+            -12.372028422514425,
+            -12.371973958940547,
+            -12.371973958940547
+          ],
+          "completed": [
+            1,
+            1,
+            1
+          ],
+          "later": 16,
+          "later_completed": [
+            0,
+            0,
+            0
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842006,
+          "step": 10,
+          "routes": 3,
+          "returns": [
+            -11.822146001186148,
+            -15.512459129082373,
+            -15.512459129082373
+          ],
+          "completed": [
+            1,
+            0,
+            0
+          ],
+          "later": 17,
+          "later_completed": [
+            0,
+            0,
+            0
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842006,
+          "step": 20,
+          "routes": 3,
+          "returns": [
+            -8.730916873873168,
+            -8.730794099897786,
+            -8.730794099897786
+          ],
+          "completed": [
+            2,
+            2,
+            2
+          ],
+          "later": 18,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842006,
+          "step": 30,
+          "routes": 3,
+          "returns": [
+            -4.489223707410417,
+            -4.4891531222406424,
+            -4.489144967988293
+          ],
+          "completed": [
+            3,
+            3,
+            3
+          ],
+          "later": 13,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842006,
+          "step": 40,
+          "routes": 3,
+          "returns": [
+            -4.4842722876412235,
+            -8.123795749728929,
+            -4.48078490947239
+          ],
+          "completed": [
+            3,
+            2,
+            3
+          ],
+          "later": 18,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842006,
+          "step": 50,
+          "routes": 3,
+          "returns": [
+            -2.9801927153990757,
+            -10.318443468174245,
+            -10.318443468174245
+          ],
+          "completed": [
+            3,
+            1,
+            1
+          ],
+          "later": 19,
+          "later_completed": [
+            0,
+            0,
+            0
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842006,
+          "step": 60,
+          "routes": 3,
+          "returns": [
+            -1.7907513379387545,
+            -1.7906685978427008,
+            -1.7906685978427008
+          ],
+          "completed": [
+            4,
+            4,
+            4
+          ],
+          "later": 18,
+          "later_completed": [
+            3,
+            3,
+            3
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842006,
+          "step": 70,
+          "routes": 3,
+          "returns": [
+            8.281686531995739,
+            4.587990753907437,
+            -2.8036597336806373
+          ],
+          "completed": [
+            7,
+            6,
+            4
+          ],
+          "later": 17,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842007,
+          "step": 0,
+          "routes": 3,
+          "returns": [
+            -6.631609978171014,
+            -2.9366483948805993,
+            -6.631500523521858
+          ],
+          "completed": [
+            2,
+            3,
+            2
+          ],
+          "later": 16,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842007,
+          "step": 10,
+          "routes": 3,
+          "returns": [
+            -12.810515731810714,
+            -12.810498057503242,
+            -12.810434315963573
+          ],
+          "completed": [
+            1,
+            1,
+            1
+          ],
+          "later": 18,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842007,
+          "step": 20,
+          "routes": 3,
+          "returns": [
+            8.428527132970693,
+            8.428639446248637,
+            8.428639446248637
+          ],
+          "completed": [
+            6,
+            6,
+            6
+          ],
+          "later": 19,
+          "later_completed": [
+            6,
+            6,
+            6
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842007,
+          "step": 30,
+          "routes": 3,
+          "returns": [
+            15.95747987227884,
+            15.957570510399787,
+            15.957600644653752
+          ],
+          "completed": [
+            9,
+            9,
+            9
+          ],
+          "later": 16,
+          "later_completed": [
+            6,
+            6,
+            6
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842007,
+          "step": 40,
+          "routes": 3,
+          "returns": [
+            -1.2799165172525868,
+            -1.2798510654227397,
+            -1.279776304395225
+          ],
+          "completed": [
+            4,
+            4,
+            4
+          ],
+          "later": 16,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842007,
+          "step": 50,
+          "routes": 3,
+          "returns": [
+            -1.870010056930284,
+            -1.8640406340953086,
+            -1.856085438668118
+          ],
+          "completed": [
+            5,
+            5,
+            5
+          ],
+          "later": 20,
+          "later_completed": [
+            3,
+            3,
+            3
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842007,
+          "step": 60,
+          "routes": 3,
+          "returns": [
+            -3.8427632546245114,
+            -3.842714664324925,
+            -3.8427004427309646
+          ],
+          "completed": [
+            4,
+            4,
+            4
+          ],
+          "later": 20,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842007,
+          "step": 70,
+          "routes": 3,
+          "returns": [
+            -3.0429148717371124,
+            0.6549533905837077,
+            4.343319305007518
+          ],
+          "completed": [
+            3,
+            4,
+            5
+          ],
+          "later": 13,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842008,
+          "step": 0,
+          "routes": 3,
+          "returns": [
+            8.107639239450146,
+            8.107639239450146,
+            8.107639239450146
+          ],
+          "completed": [
+            6,
+            6,
+            6
+          ],
+          "later": 15,
+          "later_completed": [
+            3,
+            3,
+            3
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842008,
+          "step": 10,
+          "routes": 3,
+          "returns": [
+            7.082009730051322,
+            7.082058982411578,
+            7.082036865555898
+          ],
+          "completed": [
+            6,
+            6,
+            6
+          ],
+          "later": 10,
+          "later_completed": [
+            4,
+            4,
+            4
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842008,
+          "step": 20,
+          "routes": 3,
+          "returns": [
+            -5.945533234677784,
+            -5.94464758025447,
+            -5.939450539131647
+          ],
+          "completed": [
+            3,
+            3,
+            3
+          ],
+          "later": 19,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842008,
+          "step": 30,
+          "routes": 3,
+          "returns": [
+            1.7009871274235246,
+            1.701043386024863,
+            5.326234215279691
+          ],
+          "completed": [
+            6,
+            6,
+            7
+          ],
+          "later": 20,
+          "later_completed": [
+            3,
+            3,
+            3
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842008,
+          "step": 40,
+          "routes": 3,
+          "returns": [
+            3.9681708246777263,
+            0.27933437146717344,
+            3.9805520488222514
+          ],
+          "completed": [
+            5,
+            4,
+            5
+          ],
+          "later": 17,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842008,
+          "step": 50,
+          "routes": 3,
+          "returns": [
+            -5.489843120955475,
+            -5.489832947560192,
+            -5.489703514779885
+          ],
+          "completed": [
+            3,
+            3,
+            3
+          ],
+          "later": 15,
+          "later_completed": [
+            3,
+            3,
+            3
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842008,
+          "step": 60,
+          "routes": 3,
+          "returns": [
+            16.00969534240437,
+            12.318504656180071,
+            12.322177511559243
+          ],
+          "completed": [
+            9,
+            8,
+            8
+          ],
+          "later": 17,
+          "later_completed": [
+            4,
+            4,
+            4
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842008,
+          "step": 70,
+          "routes": 3,
+          "returns": [
+            3.918539921487355,
+            3.9186287351416498,
+            3.9186287351416498
+          ],
+          "completed": [
+            5,
+            5,
+            5
+          ],
+          "later": 18,
+          "later_completed": [
+            3,
+            3,
+            3
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842009,
+          "step": 0,
+          "routes": 3,
+          "returns": [
+            3.8956621788181245,
+            3.8956871594474096,
+            3.8956871594474096
+          ],
+          "completed": [
+            5,
+            5,
+            5
+          ],
+          "later": 16,
+          "later_completed": [
+            3,
+            3,
+            3
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842009,
+          "step": 10,
+          "routes": 3,
+          "returns": [
+            -14.879969261089009,
+            -18.512536452296548,
+            -14.87283979504933
+          ],
+          "completed": [
+            1,
+            0,
+            1
+          ],
+          "later": 20,
+          "later_completed": [
+            0,
+            0,
+            0
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842009,
+          "step": 20,
+          "routes": 3,
+          "returns": [
+            11.357200649692192,
+            11.352289041887657,
+            7.661569434562727
+          ],
+          "completed": [
+            7,
+            7,
+            6
+          ],
+          "later": 16,
+          "later_completed": [
+            3,
+            3,
+            3
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842009,
+          "step": 30,
+          "routes": 3,
+          "returns": [
+            -10.181522031932579,
+            -10.181434587187749,
+            -6.47362739404975
+          ],
+          "completed": [
+            2,
+            2,
+            3
+          ],
+          "later": 16,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842009,
+          "step": 40,
+          "routes": 3,
+          "returns": [
+            1.4846384971991302,
+            -2.2192167485820713,
+            -2.2192167485820713
+          ],
+          "completed": [
+            5,
+            4,
+            4
+          ],
+          "later": 20,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842009,
+          "step": 50,
+          "routes": 3,
+          "returns": [
+            5.0049158960777325,
+            5.0049158960777325,
+            5.006473615448576
+          ],
+          "completed": [
+            5,
+            5,
+            5
+          ],
+          "later": 11,
+          "later_completed": [
+            2,
+            2,
+            2
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842009,
+          "step": 60,
+          "routes": 3,
+          "returns": [
+            0.2734886478460741,
+            -3.41899459429765,
+            0.272952038926773
+          ],
+          "completed": [
+            4,
+            3,
+            4
+          ],
+          "later": 16,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842009,
+          "step": 70,
+          "routes": 3,
+          "returns": [
+            -8.112882118960144,
+            -8.112789808958336,
+            -8.112757715323433
+          ],
+          "completed": [
+            2,
+            2,
+            2
+          ],
+          "later": 15,
+          "later_completed": [
+            1,
+            1,
+            1
+          ],
+          "later_sets_differ": false
+        }
+      ]
+    },
+    "reference": {
+      "stats": {
+        "states": 80,
+        "different_routes": 79,
+        "later_changed": 44,
+        "later_count_changed": 41,
+        "better_than_rule": 28,
+        "extra_ex_post": 63
+      },
+      "rows": [
+        {
+          "seed": 842000,
+          "step": 0,
+          "routes": 3,
+          "returns": [
+            53.968848488756926,
+            46.679847653850416,
+            46.68776885937389
+          ],
+          "completed": [
+            18,
+            16,
+            16
+          ],
+          "later": 12,
+          "later_completed": [
+            9,
+            9,
+            9
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842000,
+          "step": 10,
+          "routes": 3,
+          "returns": [
+            38.97804133748405,
+            53.33755109911543,
+            53.52854063172611
+          ],
+          "completed": [
+            15,
+            19,
+            19
+          ],
+          "later": 14,
+          "later_completed": [
+            9,
+            10,
+            10
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842000,
+          "step": 20,
+          "routes": 3,
+          "returns": [
+            44.307332956019756,
+            44.33007777665705,
+            44.41852002712325
+          ],
+          "completed": [
+            17,
+            17,
+            17
+          ],
+          "later": 15,
+          "later_completed": [
+            10,
+            10,
+            10
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842000,
+          "step": 30,
+          "routes": 3,
+          "returns": [
+            41.33398590109797,
+            37.797451596151106,
+            41.35920464829967
+          ],
+          "completed": [
+            15,
+            14,
+            15
+          ],
+          "later": 11,
+          "later_completed": [
+            7,
+            7,
+            7
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842000,
+          "step": 40,
+          "routes": 3,
+          "returns": [
+            38.25164851230102,
+            34.70513401508112,
+            31.160658096156702
+          ],
+          "completed": [
+            16,
+            15,
+            14
+          ],
+          "later": 20,
+          "later_completed": [
+            10,
+            10,
+            10
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842000,
+          "step": 50,
+          "routes": 3,
+          "returns": [
+            72.7762447070201,
+            65.83358522649883,
+            69.27779802266053
+          ],
+          "completed": [
+            24,
+            22,
+            23
+          ],
+          "later": 9,
+          "later_completed": [
+            8,
+            8,
+            8
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842000,
+          "step": 60,
+          "routes": 3,
+          "returns": [
+            61.22627330586282,
+            58.12145800498985,
+            54.468881675901464
+          ],
+          "completed": [
+            20,
+            19,
+            18
+          ],
+          "later": 13,
+          "later_completed": [
+            12,
+            12,
+            12
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842000,
+          "step": 70,
+          "routes": 3,
+          "returns": [
+            58.41166100128001,
+            54.999932935586386,
+            58.500253632879684
+          ],
+          "completed": [
+            20,
+            19,
+            20
+          ],
+          "later": 16,
+          "later_completed": [
+            13,
+            13,
+            14
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842001,
+          "step": 0,
+          "routes": 3,
+          "returns": [
+            54.39160744893855,
+            47.05749377699454,
+            47.07472033027566
+          ],
+          "completed": [
+            18,
+            16,
+            16
+          ],
+          "later": 11,
+          "later_completed": [
+            9,
+            9,
+            9
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842001,
+          "step": 10,
+          "routes": 3,
+          "returns": [
+            32.68372215172395,
+            25.393023791093494,
+            29.04485782425786
+          ],
+          "completed": [
+            12,
+            10,
+            11
+          ],
+          "later": 11,
+          "later_completed": [
+            5,
+            5,
+            5
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842001,
+          "step": 20,
+          "routes": 3,
+          "returns": [
+            27.106672331819063,
+            30.616213054591245,
+            34.19198344774894
+          ],
+          "completed": [
+            13,
+            14,
+            15
+          ],
+          "later": 20,
+          "later_completed": [
+            7,
+            8,
+            9
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842001,
+          "step": 30,
+          "routes": 3,
+          "returns": [
+            50.31982552545119,
+            50.420945998728904,
+            50.29908976558714
+          ],
+          "completed": [
+            19,
+            19,
+            19
+          ],
+          "later": 17,
+          "later_completed": [
+            10,
+            10,
+            9
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842001,
+          "step": 40,
+          "routes": 3,
+          "returns": [
+            52.29286279751386,
+            55.95016263581589,
+            56.12095141401752
+          ],
+          "completed": [
+            20,
+            21,
+            21
+          ],
+          "later": 20,
+          "later_completed": [
+            11,
+            11,
+            11
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842001,
+          "step": 50,
+          "routes": 3,
+          "returns": [
+            55.45656860297437,
+            59.02489625943775,
+            52.17967986090804
+          ],
+          "completed": [
+            20,
+            21,
+            19
+          ],
+          "later": 13,
+          "later_completed": [
+            10,
+            11,
+            11
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842001,
+          "step": 60,
+          "routes": 3,
+          "returns": [
+            56.60213173393511,
+            63.434038257570755,
+            63.30406631813297
+          ],
+          "completed": [
+            21,
+            23,
+            23
+          ],
+          "later": 18,
+          "later_completed": [
+            11,
+            11,
+            12
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842001,
+          "step": 70,
+          "routes": 3,
+          "returns": [
+            54.364511552714006,
+            57.555974415204105,
+            47.37055513338228
+          ],
+          "completed": [
+            19,
+            20,
+            17
+          ],
+          "later": 12,
+          "later_completed": [
+            9,
+            11,
+            10
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842002,
+          "step": 0,
+          "routes": 3,
+          "returns": [
+            51.49570675243994,
+            30.22066048524921,
+            44.44305139440449
+          ],
+          "completed": [
+            18,
+            12,
+            16
+          ],
+          "later": 19,
+          "later_completed": [
+            12,
+            11,
+            12
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842002,
+          "step": 10,
+          "routes": 3,
+          "returns": [
+            60.57241457163559,
+            53.65851429312887,
+            46.18206902611882
+          ],
+          "completed": [
+            20,
+            18,
+            16
+          ],
+          "later": 13,
+          "later_completed": [
+            10,
+            10,
+            10
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842002,
+          "step": 20,
+          "routes": 3,
+          "returns": [
+            47.74904787605558,
+            47.737406334451094,
+            47.78256242914718
+          ],
+          "completed": [
+            19,
+            19,
+            19
+          ],
+          "later": 20,
+          "later_completed": [
+            12,
+            13,
+            13
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842002,
+          "step": 30,
+          "routes": 3,
+          "returns": [
+            42.93559519757835,
+            46.6497122305461,
+            57.55921400535984
+          ],
+          "completed": [
+            17,
+            18,
+            21
+          ],
+          "later": 18,
+          "later_completed": [
+            8,
+            9,
+            13
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842002,
+          "step": 40,
+          "routes": 3,
+          "returns": [
+            52.496555461634436,
+            52.39042629444629,
+            42.13098244908337
+          ],
+          "completed": [
+            20,
+            20,
+            17
+          ],
+          "later": 19,
+          "later_completed": [
+            11,
+            11,
+            10
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842002,
+          "step": 50,
+          "routes": 3,
+          "returns": [
+            80.16466908257055,
+            83.7301079893307,
+            83.83126129073767
+          ],
+          "completed": [
+            28,
+            29,
+            29
+          ],
+          "later": 17,
+          "later_completed": [
+            15,
+            15,
+            15
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842002,
+          "step": 60,
+          "routes": 1,
+          "returns": [
+            79.48705176832638,
+            79.48705176832638,
+            79.48705176832638
+          ],
+          "completed": [
+            26,
+            26,
+            26
+          ],
+          "later": 16,
+          "later_completed": [
+            15,
+            15,
+            15
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842002,
+          "step": 70,
+          "routes": 3,
+          "returns": [
+            81.13037670610439,
+            77.62057399336067,
+            77.47562927377894
+          ],
+          "completed": [
+            28,
+            27,
+            27
+          ],
+          "later": 19,
+          "later_completed": [
+            13,
+            13,
+            13
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842003,
+          "step": 0,
+          "routes": 3,
+          "returns": [
+            53.85814665422973,
+            50.11347057149193,
+            50.14528084853518
+          ],
+          "completed": [
+            18,
+            17,
+            17
+          ],
+          "later": 14,
+          "later_completed": [
+            13,
+            13,
+            13
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842003,
+          "step": 10,
+          "routes": 3,
+          "returns": [
+            48.28048785615332,
+            44.797373527544295,
+            44.797373527544295
+          ],
+          "completed": [
+            19,
+            18,
+            18
+          ],
+          "later": 19,
+          "later_completed": [
+            10,
+            10,
+            10
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842003,
+          "step": 20,
+          "routes": 3,
+          "returns": [
+            64.52664338321213,
+            64.07000201170905,
+            67.62940874818811
+          ],
+          "completed": [
+            23,
+            23,
+            24
+          ],
+          "later": 18,
+          "later_completed": [
+            11,
+            11,
+            11
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842003,
+          "step": 30,
+          "routes": 3,
+          "returns": [
+            78.83043915136196,
+            71.79005844934011,
+            64.20730028539968
+          ],
+          "completed": [
+            27,
+            25,
+            23
+          ],
+          "later": 15,
+          "later_completed": [
+            13,
+            13,
+            11
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842003,
+          "step": 40,
+          "routes": 3,
+          "returns": [
+            52.67574958448812,
+            49.28361462611778,
+            56.0367125538557
+          ],
+          "completed": [
+            20,
+            19,
+            21
+          ],
+          "later": 19,
+          "later_completed": [
+            11,
+            11,
+            11
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842003,
+          "step": 50,
+          "routes": 2,
+          "returns": [
+            56.18343323837822,
+            52.51246255749344,
+            56.18343323837822
+          ],
+          "completed": [
+            20,
+            19,
+            20
+          ],
+          "later": 20,
+          "later_completed": [
+            10,
+            10,
+            10
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842003,
+          "step": 60,
+          "routes": 3,
+          "returns": [
+            73.10568204152933,
+            66.03220147877147,
+            73.00692819743664
+          ],
+          "completed": [
+            26,
+            24,
+            26
+          ],
+          "later": 20,
+          "later_completed": [
+            13,
+            13,
+            13
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842003,
+          "step": 70,
+          "routes": 3,
+          "returns": [
+            50.13844733034102,
+            53.72395944557035,
+            50.26418110134135
+          ],
+          "completed": [
+            19,
+            20,
+            19
+          ],
+          "later": 20,
+          "later_completed": [
+            10,
+            12,
+            11
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842004,
+          "step": 0,
+          "routes": 3,
+          "returns": [
+            58.64053207892366,
+            47.86186515601588,
+            44.114889401836386
+          ],
+          "completed": [
+            20,
+            17,
+            16
+          ],
+          "later": 18,
+          "later_completed": [
+            12,
+            11,
+            12
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842004,
+          "step": 10,
+          "routes": 3,
+          "returns": [
+            4.272181468583972,
+            7.7312491073190355,
+            4.235619646106769
+          ],
+          "completed": [
+            8,
+            9,
+            8
+          ],
+          "later": 20,
+          "later_completed": [
+            4,
+            5,
+            5
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842004,
+          "step": 20,
+          "routes": 3,
+          "returns": [
+            36.68218794682941,
+            36.71326994581514,
+            33.14613144302679
+          ],
+          "completed": [
+            16,
+            16,
+            15
+          ],
+          "later": 20,
+          "later_completed": [
+            8,
+            9,
+            9
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842004,
+          "step": 30,
+          "routes": 3,
+          "returns": [
+            3.853410225615746,
+            7.3298850551386225,
+            7.3289362369447595
+          ],
+          "completed": [
+            7,
+            8,
+            8
+          ],
+          "later": 20,
+          "later_completed": [
+            3,
+            4,
+            4
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842004,
+          "step": 40,
+          "routes": 3,
+          "returns": [
+            70.64716675908406,
+            70.63564589274957,
+            70.42832092636732
+          ],
+          "completed": [
+            24,
+            24,
+            24
+          ],
+          "later": 16,
+          "later_completed": [
+            12,
+            12,
+            12
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842004,
+          "step": 50,
+          "routes": 3,
+          "returns": [
+            46.74431574286349,
+            50.307062959278,
+            57.360731758406764
+          ],
+          "completed": [
+            18,
+            19,
+            21
+          ],
+          "later": 18,
+          "later_completed": [
+            10,
+            10,
+            11
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842004,
+          "step": 60,
+          "routes": 3,
+          "returns": [
+            91.94092010445475,
+            81.16358237103762,
+            81.6906032247797
+          ],
+          "completed": [
+            31,
+            28,
+            28
+          ],
+          "later": 18,
+          "later_completed": [
+            17,
+            17,
+            17
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842004,
+          "step": 70,
+          "routes": 3,
+          "returns": [
+            79.6085648219084,
+            75.57983479899205,
+            72.13889420596709
+          ],
+          "completed": [
+            26,
+            25,
+            24
+          ],
+          "later": 14,
+          "later_completed": [
+            14,
+            13,
+            13
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842005,
+          "step": 0,
+          "routes": 3,
+          "returns": [
+            30.68165985807714,
+            27.01885193119789,
+            27.017361647311578
+          ],
+          "completed": [
+            10,
+            9,
+            9
+          ],
+          "later": 6,
+          "later_completed": [
+            6,
+            6,
+            6
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842005,
+          "step": 10,
+          "routes": 3,
+          "returns": [
+            46.719237601685194,
+            43.098888107048644,
+            43.10935998536053
+          ],
+          "completed": [
+            17,
+            16,
+            16
+          ],
+          "later": 17,
+          "later_completed": [
+            8,
+            8,
+            8
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842005,
+          "step": 20,
+          "routes": 3,
+          "returns": [
+            54.55894415479464,
+            47.2696994355045,
+            50.79862833490171
+          ],
+          "completed": [
+            19,
+            17,
+            18
+          ],
+          "later": 18,
+          "later_completed": [
+            13,
+            13,
+            13
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842005,
+          "step": 30,
+          "routes": 3,
+          "returns": [
+            53.51681468876395,
+            64.08230197134748,
+            71.3663373315154
+          ],
+          "completed": [
+            20,
+            23,
+            25
+          ],
+          "later": 16,
+          "later_completed": [
+            10,
+            12,
+            13
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842005,
+          "step": 40,
+          "routes": 3,
+          "returns": [
+            57.86565638640823,
+            50.78542071908287,
+            50.6382866921907
+          ],
+          "completed": [
+            20,
+            18,
+            18
+          ],
+          "later": 14,
+          "later_completed": [
+            7,
+            6,
+            7
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842005,
+          "step": 50,
+          "routes": 3,
+          "returns": [
+            32.65641811718661,
+            25.48749800558419,
+            43.33772947361632
+          ],
+          "completed": [
+            15,
+            13,
+            18
+          ],
+          "later": 20,
+          "later_completed": [
+            8,
+            8,
+            11
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842005,
+          "step": 60,
+          "routes": 3,
+          "returns": [
+            29.935549343257517,
+            30.35376016280863,
+            37.36164734594453
+          ],
+          "completed": [
+            14,
+            14,
+            16
+          ],
+          "later": 20,
+          "later_completed": [
+            6,
+            6,
+            6
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842005,
+          "step": 70,
+          "routes": 3,
+          "returns": [
+            55.01373313990959,
+            58.58555509817206,
+            58.761342437407386
+          ],
+          "completed": [
+            21,
+            22,
+            22
+          ],
+          "later": 19,
+          "later_completed": [
+            10,
+            12,
+            12
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842006,
+          "step": 0,
+          "routes": 3,
+          "returns": [
+            33.01224648523622,
+            29.34678041300125,
+            29.34678041300125
+          ],
+          "completed": [
+            12,
+            11,
+            11
+          ],
+          "later": 16,
+          "later_completed": [
+            10,
+            10,
+            10
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842006,
+          "step": 10,
+          "routes": 3,
+          "returns": [
+            54.85053299249534,
+            44.194038174836386,
+            44.18530368504931
+          ],
+          "completed": [
+            19,
+            16,
+            16
+          ],
+          "later": 17,
+          "later_completed": [
+            11,
+            11,
+            11
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842006,
+          "step": 20,
+          "routes": 3,
+          "returns": [
+            51.63111585406773,
+            51.793056061724656,
+            51.57147035518899
+          ],
+          "completed": [
+            19,
+            19,
+            19
+          ],
+          "later": 18,
+          "later_completed": [
+            11,
+            13,
+            13
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842006,
+          "step": 30,
+          "routes": 3,
+          "returns": [
+            81.70507181764934,
+            67.9108108591046,
+            67.98986609915228
+          ],
+          "completed": [
+            27,
+            23,
+            23
+          ],
+          "later": 13,
+          "later_completed": [
+            12,
+            11,
+            11
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842006,
+          "step": 40,
+          "routes": 3,
+          "returns": [
+            47.207741688758574,
+            50.29681824796031,
+            50.565356802956615
+          ],
+          "completed": [
+            18,
+            19,
+            19
+          ],
+          "later": 18,
+          "later_completed": [
+            10,
+            11,
+            11
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842006,
+          "step": 50,
+          "routes": 3,
+          "returns": [
+            44.06242987184263,
+            47.46818786857291,
+            50.81970084677164
+          ],
+          "completed": [
+            17,
+            18,
+            19
+          ],
+          "later": 19,
+          "later_completed": [
+            10,
+            10,
+            10
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842006,
+          "step": 60,
+          "routes": 3,
+          "returns": [
+            62.15363317126256,
+            58.523584293821955,
+            58.523584293821955
+          ],
+          "completed": [
+            21,
+            20,
+            20
+          ],
+          "later": 18,
+          "later_completed": [
+            12,
+            12,
+            12
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842006,
+          "step": 70,
+          "routes": 3,
+          "returns": [
+            70.53814553525682,
+            60.845253319004186,
+            64.51650179714241
+          ],
+          "completed": [
+            24,
+            21,
+            22
+          ],
+          "later": 17,
+          "later_completed": [
+            12,
+            12,
+            12
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842007,
+          "step": 0,
+          "routes": 3,
+          "returns": [
+            24.624917515626866,
+            28.440445879246433,
+            24.73120545205908
+          ],
+          "completed": [
+            10,
+            11,
+            10
+          ],
+          "later": 16,
+          "later_completed": [
+            7,
+            9,
+            9
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842007,
+          "step": 10,
+          "routes": 3,
+          "returns": [
+            31.915328712336667,
+            28.4842814816277,
+            59.64239394150189
+          ],
+          "completed": [
+            14,
+            13,
+            22
+          ],
+          "later": 18,
+          "later_completed": [
+            10,
+            9,
+            14
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842007,
+          "step": 20,
+          "routes": 3,
+          "returns": [
+            63.235427271646486,
+            63.18727725741757,
+            63.10078310405089
+          ],
+          "completed": [
+            22,
+            22,
+            22
+          ],
+          "later": 19,
+          "later_completed": [
+            15,
+            15,
+            15
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842007,
+          "step": 30,
+          "routes": 3,
+          "returns": [
+            66.92485321402573,
+            56.674994125440335,
+            60.43595355884281
+          ],
+          "completed": [
+            24,
+            21,
+            22
+          ],
+          "later": 16,
+          "later_completed": [
+            12,
+            12,
+            12
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842007,
+          "step": 40,
+          "routes": 3,
+          "returns": [
+            75.1954686234949,
+            64.43176403527548,
+            68.00115371326058
+          ],
+          "completed": [
+            25,
+            22,
+            23
+          ],
+          "later": 16,
+          "later_completed": [
+            13,
+            13,
+            13
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842007,
+          "step": 50,
+          "routes": 3,
+          "returns": [
+            48.0323395195323,
+            51.101309419035054,
+            58.01115195309144
+          ],
+          "completed": [
+            19,
+            20,
+            22
+          ],
+          "later": 20,
+          "later_completed": [
+            7,
+            9,
+            9
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842007,
+          "step": 60,
+          "routes": 3,
+          "returns": [
+            62.18586874052224,
+            61.84864816729455,
+            65.79668380192302
+          ],
+          "completed": [
+            23,
+            23,
+            24
+          ],
+          "later": 20,
+          "later_completed": [
+            13,
+            12,
+            13
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842007,
+          "step": 70,
+          "routes": 3,
+          "returns": [
+            57.901613412011265,
+            50.58203743476665,
+            54.297612977745494
+          ],
+          "completed": [
+            20,
+            18,
+            19
+          ],
+          "later": 13,
+          "later_completed": [
+            9,
+            8,
+            9
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842008,
+          "step": 0,
+          "routes": 3,
+          "returns": [
+            22.62444835313491,
+            22.62444835313491,
+            22.62444835313491
+          ],
+          "completed": [
+            9,
+            9,
+            9
+          ],
+          "later": 15,
+          "later_completed": [
+            8,
+            8,
+            8
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842008,
+          "step": 10,
+          "routes": 3,
+          "returns": [
+            46.382637201007114,
+            42.684138192806245,
+            46.348137484339865
+          ],
+          "completed": [
+            17,
+            16,
+            17
+          ],
+          "later": 10,
+          "later_completed": [
+            6,
+            6,
+            6
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842008,
+          "step": 20,
+          "routes": 3,
+          "returns": [
+            48.157381902796544,
+            48.02318512035797,
+            51.44738916540333
+          ],
+          "completed": [
+            17,
+            17,
+            18
+          ],
+          "later": 19,
+          "later_completed": [
+            13,
+            14,
+            14
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842008,
+          "step": 30,
+          "routes": 3,
+          "returns": [
+            72.87374515881166,
+            73.08137943211071,
+            69.51996332711715
+          ],
+          "completed": [
+            27,
+            27,
+            26
+          ],
+          "later": 20,
+          "later_completed": [
+            11,
+            13,
+            13
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842008,
+          "step": 40,
+          "routes": 3,
+          "returns": [
+            76.96720918621119,
+            73.38240528410871,
+            77.09927742598813
+          ],
+          "completed": [
+            26,
+            25,
+            26
+          ],
+          "later": 17,
+          "later_completed": [
+            12,
+            11,
+            11
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842008,
+          "step": 50,
+          "routes": 3,
+          "returns": [
+            86.23166218786896,
+            78.8920603869372,
+            86.74741465441316
+          ],
+          "completed": [
+            29,
+            27,
+            29
+          ],
+          "later": 15,
+          "later_completed": [
+            14,
+            13,
+            15
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842008,
+          "step": 60,
+          "routes": 3,
+          "returns": [
+            77.07780269991707,
+            69.84859338407651,
+            69.81031139061999
+          ],
+          "completed": [
+            26,
+            24,
+            24
+          ],
+          "later": 17,
+          "later_completed": [
+            13,
+            13,
+            13
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842008,
+          "step": 70,
+          "routes": 3,
+          "returns": [
+            71.88657448308282,
+            71.96403180715683,
+            71.8980156016421
+          ],
+          "completed": [
+            25,
+            25,
+            25
+          ],
+          "later": 18,
+          "later_completed": [
+            14,
+            14,
+            14
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842009,
+          "step": 0,
+          "routes": 3,
+          "returns": [
+            47.71209348257073,
+            44.06182679137399,
+            44.06182679137399
+          ],
+          "completed": [
+            16,
+            15,
+            15
+          ],
+          "later": 16,
+          "later_completed": [
+            12,
+            12,
+            12
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842009,
+          "step": 10,
+          "routes": 3,
+          "returns": [
+            45.937464988019606,
+            49.613261446035104,
+            53.11521667940461
+          ],
+          "completed": [
+            18,
+            19,
+            20
+          ],
+          "later": 20,
+          "later_completed": [
+            8,
+            9,
+            8
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842009,
+          "step": 20,
+          "routes": 3,
+          "returns": [
+            69.74345762062772,
+            69.90065827239486,
+            69.86211602470098
+          ],
+          "completed": [
+            24,
+            24,
+            24
+          ],
+          "later": 16,
+          "later_completed": [
+            12,
+            13,
+            13
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842009,
+          "step": 30,
+          "routes": 3,
+          "returns": [
+            72.51168498056938,
+            58.67721742820219,
+            68.89094613138363
+          ],
+          "completed": [
+            25,
+            21,
+            24
+          ],
+          "later": 16,
+          "later_completed": [
+            12,
+            11,
+            13
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842009,
+          "step": 40,
+          "routes": 3,
+          "returns": [
+            71.55351687095235,
+            64.19477120811231,
+            64.70149682478399
+          ],
+          "completed": [
+            25,
+            23,
+            23
+          ],
+          "later": 20,
+          "later_completed": [
+            15,
+            14,
+            14
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842009,
+          "step": 50,
+          "routes": 3,
+          "returns": [
+            66.73141241990551,
+            63.31431130365094,
+            66.73141241990551
+          ],
+          "completed": [
+            22,
+            21,
+            22
+          ],
+          "later": 11,
+          "later_completed": [
+            9,
+            9,
+            9
+          ],
+          "later_sets_differ": false
+        },
+        {
+          "seed": 842009,
+          "step": 60,
+          "routes": 3,
+          "returns": [
+            67.07797240587593,
+            77.54768309276248,
+            66.53938205394216
+          ],
+          "completed": [
+            23,
+            26,
+            23
+          ],
+          "later": 16,
+          "later_completed": [
+            12,
+            16,
+            14
+          ],
+          "later_sets_differ": true
+        },
+        {
+          "seed": 842009,
+          "step": 70,
+          "routes": 3,
+          "returns": [
+            60.35864893675851,
+            77.43697845660218,
+            80.90396666070015
+          ],
+          "completed": [
+            21,
+            26,
+            27
+          ],
+          "later": 15,
+          "later_completed": [
+            9,
+            13,
+            13
+          ],
+          "later_sets_differ": true
+        }
+      ]
+    }
+  }
+}
