@@ -37,7 +37,7 @@ class ProfileUENode(UENode):
         for _ in range(count):
             bits = int(self.rng.integers(self.task_profile['data_bits_min'],
                                        self.task_profile['data_bits_max'] + 1))
-            structure = SFC_STRUCTURES[self.nodetype]
+            structure = getattr(self, 'structures', SFC_STRUCTURES)[self.nodetype]
             # TOTAL chain work before hardware slowdown, not per-stage cycles/bit.
             stage_cycles = bits * self.task_profile['cycles_per_initial_bit'] / len(structure)
             data = bits

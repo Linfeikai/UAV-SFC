@@ -1,0 +1,227 @@
+{
+  "env_config": {
+    "NUM_UAVS": 5,
+    "NUM_UES": 20,
+    "MAX_STEPS": 80,
+    "GROUND_WIDTH": 500,
+    "GROUND_HEIGHT": 500,
+    "TIME_SLOT_DURATION": 2,
+    "DT_FLY": 0.5,
+    "SECTOR_CENTER": [
+      [
+        125,
+        125
+      ],
+      [
+        375,
+        125
+      ],
+      [
+        250,
+        250
+      ],
+      [
+        125,
+        375
+      ],
+      [
+        375,
+        375
+      ]
+    ],
+    "ARRIVAL_PROB": 0.2,
+    "BATTERY_CAPACITY": 30000,
+    "DEADLINE_FACTOR": 1.6,
+    "NODE_TYPE_DISTRIBUTION": {
+      "Video": 0.4,
+      "Security": 0.4,
+      "IoT": 0.2
+    },
+    "DATA_SIZE_RANGES": {
+      "Video": [
+        500000,
+        4000000
+      ],
+      "Security": [
+        200000,
+        1000000
+      ],
+      "IoT": [
+        40000,
+        400000
+      ]
+    },
+    "M": 20,
+    "K": 5,
+    "GRID_RES": 3,
+    "MAX_VNF_LEN": 5,
+    "RECORD_DEPLOYMENT": false,
+    "APPLY_MOBILITY_MASK_IN_ENV": false,
+    "USE_HARD_CAP": false,
+    "UAV_TYPES": [
+      "gpu",
+      "general",
+      "gpu",
+      "general",
+      "gpu"
+    ],
+    "GPU_VNFS": [
+      "FeatureExtraction",
+      "Encryption",
+      "AnomalyDetection",
+      "ObjectDetection",
+      "IntrusionDetection",
+      "Encoder"
+    ],
+    "NON_GPU_SLOWDOWN": 4,
+    "PLACEMENT_AFFINITY_BIAS": 0,
+    "PLACEMENT_LOAD_BIAS": 0,
+    "PLACEMENT_DISTANCE_BIAS": 0,
+    "EXPOSE_PLACEMENT_CONTEXT": true,
+    "BANDWIDTH_HZ": 2000000,
+    "P_UPLINK": 0.2,
+    "NOISE_POWER": 1e-13,
+    "ALPHA0": 1e-05,
+    "UAV_CPU_FREQ": 1000000000,
+    "UAV_MAX_SPEED": 20,
+    "UAV_HEIGHT": 60,
+    "UAV_MIN_SAFE_DISTANCE": 10,
+    "UAV_CHARGING_POWER": 1000,
+    "UAV_P_TX_CROSS": 0.5,
+    "UAV_FULL_LOAD_POWER": 20,
+    "CHG_RADIUS": 150,
+    "CHG_K_SCALE": 0.5,
+    "RWD_TIMEOUT": -0.5,
+    "RWD_DROP": -0.05,
+    "RWD_COLLISION": -0.25,
+    "RWD_SUCCESS": 3,
+    "RWD_LINK_BROKEN": -0.5,
+    "RWD_LATENCY_BONUS": 0.25,
+    "RWD_LOW_BATTERY_DISTANCE": 0,
+    "LOW_BATTERY_SHAPING_THRESHOLD": 0.3,
+    "RWD_CRASH": -50,
+    "W_ENERGY": 0.5,
+    "W_CHARGE": 0.1,
+    "QUEUE_CAPACITY_PER_UE": 4,
+    "PERSIST_WAITING": true,
+    "TASK_PROFILE": {
+      "data_bits_min": 500000,
+      "data_bits_max": 1500000,
+      "cycles_per_initial_bit": 3000,
+      "deadline_s": 8
+    },
+    "SCENARIO_VERSION": "dynamic_sfc_v2",
+    "UAV_CPU_FREQS": [
+      2000000000.0,
+      1000000000.0,
+      3000000000.0,
+      1500000000.0,
+      2500000000.0
+    ],
+    "HOTSPOT_SPEED": 2.0,
+    "CARRY": true,
+    "HARD_SUPPORT": true,
+    "CHAINS": {
+      "Video": [
+        "Decoder",
+        "ObjectDetection",
+        "Encoder",
+        "Encryption",
+        "LogAnalyzer"
+      ],
+      "Security": [
+        "Firewall",
+        "Encryption",
+        "IntrusionDetection",
+        "LogAnalyzer"
+      ],
+      "IoT": [
+        "DataFilter",
+        "FeatureExtraction",
+        "AnomalyDetection"
+      ]
+    },
+    "SUPPORT": [
+      [
+        "Decoder",
+        "ObjectDetection",
+        "Encoder",
+        "Firewall",
+        "Encryption"
+      ],
+      [
+        "Firewall",
+        "LogAnalyzer",
+        "DataFilter",
+        "Decoder",
+        "IntrusionDetection"
+      ],
+      [
+        "ObjectDetection",
+        "FeatureExtraction",
+        "AnomalyDetection",
+        "IntrusionDetection",
+        "Encryption"
+      ],
+      [
+        "DataFilter",
+        "LogAnalyzer",
+        "Encoder",
+        "FeatureExtraction",
+        "Firewall"
+      ],
+      [
+        "Decoder",
+        "Encoder",
+        "IntrusionDetection",
+        "AnomalyDetection",
+        "LogAnalyzer"
+      ]
+    ]
+  },
+  "seeds": [
+    841000,
+    841009
+  ],
+  "rules": [
+    "nearest",
+    "fast",
+    "balance",
+    "sticky",
+    "track_balance",
+    "track_sticky"
+  ],
+  "variants": {
+    "reference": {},
+    "light": {
+      "ARRIVAL_PROB": 0.1
+    },
+    "heavy": {
+      "ARRIVAL_PROB": 0.3
+    },
+    "bw5": {
+      "BANDWIDTH_HZ": 5000000
+    },
+    "bw10": {
+      "BANDWIDTH_HZ": 10000000
+    },
+    "static": {
+      "HOTSPOT_SPEED": 0
+    },
+    "unrestricted": {
+      "HARD_SUPPORT": false
+    },
+    "no_carry": {
+      "CARRY": false
+    },
+    "fast_cpu": {
+      "UAV_CPU_FREQS": [
+        3000000000.0,
+        2000000000.0,
+        5000000000.0,
+        2500000000.0,
+        4000000000.0
+      ]
+    }
+  }
+}
