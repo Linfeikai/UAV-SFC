@@ -1,6 +1,6 @@
 {
   "version": "tri_r4_v1",
-  "status": "open",
+  "status": "closed_met_pilot_not_independent_replicas",
   "env_config": {
     "NUM_UAVS": 3,
     "NUM_UES": 12,
@@ -158,5 +158,10 @@
     834000,
     834099
   ],
-  "anchor": 4
+  "anchor": 4,
+  "test_status": "used",
+  "confirmation_status": "used",
+  "code_commit": "ea33608bfc29ec24d943a193ab99f6b7d475c62d",
+  "evidence_archive": "experiments/research_20261214/tri_r4_v1.zip",
+  "evidence_sha256": "8b7ba4e8e2597176f48ba4d4237c0ff4cfcae07ba0d6917739bcaf63e53656d8"
 }
