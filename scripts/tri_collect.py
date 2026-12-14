@@ -10,7 +10,7 @@ from algos.hotspot_shared_motion import geometry_from_config
 from algos.tri_edits import candidates
 
 
-def collect():
+def collect(PROTO=PROTO,OUT=OUT):
     p,c=load_protocol(PROTO);assert p['status']=='open' and PROTO.read_bytes()==(OUT/'protocol.json').read_bytes()
     dest=OUT/'data';dest.mkdir(exist_ok=False);start=time.perf_counter()
     c['RECORD_DEPLOYMENT']=True;env=QueuedSFCEnv(c);g=geometry_from_config(c)
@@ -19,7 +19,7 @@ def collect():
         for seed in range(p['train'][0],p['train'][1]+1):
             obs,_=env.reset(seed=seed);f=HotspotFollower(g,speed_limit=6.)
             while True:
-                a,e,x,cond=candidates(obs,g,f(obs)); count=e.sum(1)
+                a,e,x,cond=candidates(obs,g,f(obs),p.get('anchor',0)); count=e.sum(1)
                 single=rng.permutation(np.flatnonzero(count==1))[:8]
                 pool=np.setdiff1d(np.arange(1,len(a)),single)
                 ids=np.r_[0,single,rng.permutation(pool)[:p['labels_per_state']-len(single)]]

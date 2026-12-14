@@ -13,7 +13,7 @@ from algos.tri_policy import nets,inputs,normalize,schedule,TriPolicy
 def sha(f):return hashlib.sha256(f.read_bytes()).hexdigest()
 
 
-def train(p,dest):
+def train(p,dest,OUT=OUT):
     path=OUT/'data/labels.npz'
     with np.load(path) as data:x,e,c,y,o=[data[k] for k in ['x','e','c','y','o']]
     base=np.repeat(o[:-1],np.diff(o));x=inputs(x,x[base]);delta=torch.from_numpy(y-y[base])

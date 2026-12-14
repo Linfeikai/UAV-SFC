@@ -17,9 +17,9 @@ def decode(preferred,context):
     return m
 
 
-def candidates(obs,g,motion):
+def candidates(obs,g,motion,anchor=0):
     if (g.n_uavs,g.decision_tasks,g.max_vnf_len)!=(3,3,4): raise ValueError('tri_queue_v1 only')
-    po=predicted_observation(obs,motion,g); raw=placement_candidates(po,g)[0]
+    po=predicted_observation(obs,motion,g); raw=placement_candidates(po,g)[anchor]
     ctx=po['placement_context'].reshape(12,4); valid=ctx[:,3]>.5
     base=decode(raw[6:].reshape(1,12,3).argmax(-1),ctx)[0]
     options=[(j,u) for j in np.flatnonzero(valid) for u in range(3) if u!=base[j]]
