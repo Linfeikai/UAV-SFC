@@ -52,14 +52,18 @@ def fit(data,p,seed):
 
 
 class Selector:
-    def __init__(self,models,stats,mode,scorer,budget):
+    def __init__(self,models,stats,mode,scorer,budget,anchor=0):
+        self.anchor=anchor
         self.models,self.stats,self.mode,self.scorer,self.k=models,stats,mode,scorer,budget
         self.a=schedule();self.sizes=[]
 
     @torch.no_grad()
     def __call__(self,routes,x,ctx):
-        # Score each physical route once; always retain original track_sticky as candidate 0.
+        # Score each physical route once; keep the selected default as candidate 0.
         ids=np.sort(np.unique(routes,axis=0,return_index=True)[1])
+        if self.anchor:
+            keep=(routes[ids]!=routes[self.anchor]).any(1)
+            ids=np.r_[self.anchor,ids[keep]]
         if self.mode!='all' and len(ids)>1+self.k:
             c=normalize(ctx[None],self.stats['ctx']);net=self.models[self.mode]
             if self.mode=='mlp':
@@ -73,8 +77,8 @@ class Selector:
                         noise=(z-self.a[i].sqrt()*pred)/(1-self.a[i]).sqrt()
                         z=self.a[i-1].sqrt()*pred+(1-self.a[i-1]).sqrt()*noise
             dist=((2*routes[ids[1:],None,:]-1-pred.numpy()[None,:,:])**2).sum(2).min(1)
-            ids=np.r_[0,np.sort(ids[1:][np.argsort(dist,kind='stable')[:self.k]])]
+            ids=np.r_[self.anchor,np.sort(ids[1:][np.argsort(dist,kind='stable')[:self.k]])]
         self.sizes.append(len(ids))
         scores=self.models[self.scorer](normalize(x[ids],self.stats['x'])).flatten()
         j=int(scores.argmax())
-        return int(ids[j]) if scores[j]-scores[0]>.05 else 0
+        return int(ids[j]) if scores[j]-scores[0]>.05 else self.anchor
