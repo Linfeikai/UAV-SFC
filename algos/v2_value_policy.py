@@ -19,7 +19,7 @@ def networks(seed):
     return nets
 
 
-def fit(data,p,seed):
+def fit(data,p,seed,only=None):
     models=networks(seed);a=schedule()
     x,ctx,y,routes=[data[k] for k in ('x','ctx','y','routes')]
     stats={k:(v.mean(axis=0),v.std(axis=0).clip(.01)) for k,v in [('x',x.reshape(-1,44)),('ctx',ctx)]}
@@ -28,6 +28,7 @@ def fit(data,p,seed):
     left,right=torch.triu_indices(routes.shape[1],routes.shape[1],offset=1)
     losses={}
     for name,net in models.items():
+        if only is not None and name not in only:continue
         rng=np.random.default_rng(seed);opt=torch.optim.AdamW(net.parameters(),lr=.001)
         torch.manual_seed(seed);losses[name]=[]
         for step in range(p['updates']):
@@ -52,8 +53,9 @@ def fit(data,p,seed):
 
 
 class Selector:
-    def __init__(self,models,stats,mode,scorer,budget,anchor=0):
+    def __init__(self,models,stats,mode,scorer,budget,anchor=0,margin=.05):
         self.anchor=anchor
+        self.margin=margin;self.switches=0
         self.models,self.stats,self.mode,self.scorer,self.k=models,stats,mode,scorer,budget
         self.a=schedule();self.sizes=[]
 
@@ -81,4 +83,7 @@ class Selector:
         self.sizes.append(len(ids))
         scores=self.models[self.scorer](normalize(x[ids],self.stats['x'])).flatten()
         j=int(scores.argmax())
-        return int(ids[j]) if scores[j]-scores[0]>.05 else self.anchor
+        if scores[j]-scores[0]>self.margin:
+            self.switches+=1
+            return int(ids[j])
+        return self.anchor

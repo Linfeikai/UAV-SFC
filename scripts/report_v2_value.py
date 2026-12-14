@@ -4,7 +4,7 @@ from v2_value import OUT,setup,sha,atomic_json,json,np
 def read(f):return json.loads(f.read_text())
 
 
-def report(root=OUT):
+def report(root=OUT,comparisons=None):
     p=read(root/'protocol.json');assert not any(f.stat().st_size for f in root.glob('*.stderr'))
     rules={k:read(root/(k+'.json')) for k in p['baselines']}
     best=max(rules,key=lambda k:(rules[k]['rate'],rules[k]['reward']))
@@ -31,7 +31,7 @@ def report(root=OUT):
     fields=['rate','reward','energy','latency','steps','crash','mean_candidates']
     means={k:{f:float(np.mean([m[k][f] for m in results.values()])) for f in fields} for k in results['42']}
     pairs={}
-    for a,b in ([(k,best) for k in means]+[(m+'_six',m+'_now') for m in p['modes']]+[('diffusion_'+s,'mlp_'+s) for s in p['scorers']]+([('diffusion_six','all_six')] if 'all' in p['modes'] else [(m+'1_'+s,m+'_'+s) for m in ['mlp','diffusion'] for s in p['scorers']]+[('diffusion1_six','mlp1_six')])):
+    for a,b in [(k,best) for k in means]+(comparisons if comparisons is not None else [(m+'_six',m+'_now') for m in p['modes']]+[('diffusion_'+s,'mlp_'+s) for s in p['scorers']]+([('diffusion_six','all_six')] if 'all' in p['modes'] else [(m+'1_'+s,m+'_'+s) for m in ['mlp','diffusion'] for s in p['scorers']]+[('diffusion1_six','mlp1_six')])):
         delta=np.asarray(counts[a])-np.asarray(counts[b]);z=delta.mean(0)
         pairs[a+' vs '+b]=dict(tasks=delta.sum(1).tolist(),pp=float(100*z.sum()/den.sum()),ci=np.quantile(100*z[idx].sum(1)/den[idx].sum(1),[.025,.975]).tolist())
     atomic_json(root/'summary.json',dict(best=best,baseline=baseline,results=results,means=means,pairs=pairs,checks=True))

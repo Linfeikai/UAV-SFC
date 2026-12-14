@@ -19,17 +19,17 @@ def setup():
     return p,c,geometry_from_config(c)
 
 
-def collect(seed):
-    start=time.perf_counter();p,c,g=setup();env=DynamicSFC(c);dest=OUT/seed;dest.mkdir()
+def collect(seed, root=OUT, anchor=0):
+    start=time.perf_counter();p,c,g=setup();env=DynamicSFC(c);dest=root/seed;dest.mkdir()
     rows=[];branches=0
     try:
         for s in range(*p['training'][seed]):
             obs,_=env.reset(seed=s);f=HotspotFollower(g,speed_limit=6.)
             for t in range(c['MAX_STEPS']):
-                motion=f(obs);base=action(obs,g,'track_sticky',lambda _:motion)
+                motion=f(obs);routes,x,ctx=bundle(obs,g,motion)
+                base=np.r_[motion,routes[anchor]]
                 if t%4==s%4 and t+p['horizon']<=c['MAX_STEPS']:
-                    routes,x,ctx=bundle(obs,g,motion)
-                    assert np.array_equal(routes[0],base[10:])
+                    assert np.array_equal(routes[0],action(obs,g,'track_sticky',lambda _:motion)[10:])
                     unique,inv=np.unique(routes,axis=0,return_inverse=True)
                     values=[]
                     for route in unique:
@@ -43,7 +43,8 @@ def collect(seed):
                                     for i,m in enumerate(info['mappings'].values()):
                                         assert np.array_equal(route.reshape(5,5,5)[i,:len(m)].argmax(1),m)
                                 if term or trunc:break
-                                if h+1<p['horizon']:a=action(nxt,g,'track_sticky',follower)
+                                if h+1<p['horizon']:
+                                    m=follower(nxt);a=np.r_[m,bundle(nxt,g,m)[0][anchor]]
                         finally:b.close()
                         values.append([y[0],np.dot(y,p['gamma']**np.arange(len(y)))])
                     rows.append((routes,x,ctx,np.asarray(values)[inv.ravel()],s,t))
