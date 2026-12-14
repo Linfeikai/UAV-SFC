@@ -1,0 +1,633 @@
+{
+  "best": "w1",
+  "baseline": {
+    "nearest": {
+      "seconds": 6.166174999991199,
+      "completed": 5068,
+      "arrivals": 15824,
+      "rate": 32.0273003033367,
+      "reward": 208.72626432556487,
+      "energy": 494.4346120748182,
+      "latency": 5.511254333291496,
+      "steps": 80.0,
+      "crash": 0.0
+    },
+    "fast": {
+      "seconds": 5.893691500008572,
+      "completed": 4459,
+      "arrivals": 15824,
+      "rate": 28.178715874620828,
+      "reward": 168.1061606276246,
+      "energy": 449.175993978081,
+      "latency": 4.418952812684461,
+      "steps": 80.0,
+      "crash": 0.0
+    },
+    "balance": {
+      "seconds": 6.026297600008547,
+      "completed": 4743,
+      "arrivals": 15824,
+      "rate": 29.97345803842265,
+      "reward": 188.0116015787246,
+      "energy": 459.1739080724637,
+      "latency": 4.626930914786057,
+      "steps": 80.0,
+      "crash": 0.0
+    },
+    "sticky": {
+      "seconds": 6.547604599996703,
+      "completed": 8890,
+      "arrivals": 15824,
+      "rate": 56.18048533872599,
+      "reward": 484.1693124111134,
+      "energy": 497.8216222076435,
+      "latency": 5.042060633653674,
+      "steps": 80.0,
+      "crash": 0.0
+    },
+    "track_balance": {
+      "seconds": 7.324841500027105,
+      "completed": 6792,
+      "arrivals": 15824,
+      "rate": 42.922143579373106,
+      "reward": 334.739833035463,
+      "energy": 486.87311464545934,
+      "latency": 4.707544538916105,
+      "steps": 80.0,
+      "crash": 0.0
+    },
+    "track_sticky": {
+      "seconds": 7.718354300013743,
+      "completed": 10061,
+      "arrivals": 15824,
+      "rate": 63.580637007077854,
+      "reward": 567.3855182171468,
+      "energy": 519.129944564239,
+      "latency": 5.117672926952372,
+      "steps": 80.0,
+      "crash": 0.0
+    },
+    "w1": {
+      "seconds": 9.45484230000875,
+      "completed": 10381,
+      "arrivals": 15824,
+      "rate": 65.60288169868554,
+      "reward": 590.6911542089492,
+      "energy": 516.7266230190613,
+      "latency": 5.0559347247642,
+      "steps": 80.0,
+      "crash": 0.0
+    },
+    "w2": {
+      "seconds": 9.597620399988955,
+      "completed": 10154,
+      "arrivals": 15824,
+      "rate": 64.16835187057634,
+      "reward": 574.2931589269209,
+      "energy": 520.1000487292334,
+      "latency": 5.091302792349562,
+      "steps": 80.0,
+      "crash": 0.0
+    },
+    "w3": {
+      "seconds": 9.696816299983766,
+      "completed": 9964,
+      "arrivals": 15824,
+      "rate": 62.96764408493428,
+      "reward": 560.6238054346776,
+      "energy": 520.9190622359088,
+      "latency": 5.106676981282798,
+      "steps": 80.0,
+      "crash": 0.0
+    },
+    "w4": {
+      "seconds": 9.713193100003991,
+      "completed": 10222,
+      "arrivals": 15824,
+      "rate": 64.59807886754297,
+      "reward": 579.4220777659464,
+      "energy": 518.8496315384941,
+      "latency": 5.057182241486905,
+      "steps": 80.0,
+      "crash": 0.0
+    },
+    "w5": {
+      "seconds": 10.121938099997351,
+      "completed": 10041,
+      "arrivals": 15824,
+      "rate": 63.45424671385238,
+      "reward": 566.1300532802182,
+      "energy": 520.3948927119427,
+      "latency": 5.1089286938050495,
+      "steps": 80.0,
+      "crash": 0.0
+    },
+    "w6": {
+      "seconds": 10.064911499997834,
+      "completed": 9849,
+      "arrivals": 15824,
+      "rate": 62.24089989888777,
+      "reward": 552.2070473921278,
+      "energy": 520.925002254575,
+      "latency": 5.1266266873602,
+      "steps": 80.0,
+      "crash": 0.0
+    },
+    "w7": {
+      "seconds": 9.855700400017668,
+      "completed": 9750,
+      "arrivals": 15824,
+      "rate": 61.615267947421636,
+      "reward": 545.0084490796761,
+      "energy": 514.3581128768777,
+      "latency": 5.1373664268095585,
+      "steps": 80.0,
+      "crash": 0.0
+    },
+    "w8": {
+      "seconds": 9.884650000021793,
+      "completed": 8035,
+      "arrivals": 15824,
+      "rate": 50.7773003033367,
+      "reward": 421.09887568717056,
+      "energy": 506.16867612235967,
+      "latency": 5.36880492230547,
+      "steps": 80.0,
+      "crash": 0.0
+    },
+    "w9": {
+      "seconds": 8.981492700026138,
+      "completed": 10240,
+      "arrivals": 15824,
+      "rate": 64.71183013144591,
+      "reward": 580.4664777194312,
+      "energy": 519.4943614081998,
+      "latency": 5.088986271764746,
+      "steps": 80.0,
+      "crash": 0.0
+    }
+  },
+  "results": {
+    "42": {
+      "mlp_now": {
+        "seconds": 15.62306099999114,
+        "completed": 10206,
+        "arrivals": 15824,
+        "rate": 64.49696663296258,
+        "reward": 578.2650414055705,
+        "energy": 518.5207130720107,
+        "latency": 5.0569758859994565,
+        "steps": 80.0,
+        "crash": 0.0,
+        "mean_candidates": 3.912,
+        "model_sha256": "0824f9f3b0c284a342214cca75c879b528e89d6e1b7a0203f882ee8074a7c733",
+        "passed": false
+      },
+      "mlp_six": {
+        "seconds": 15.526802700012922,
+        "completed": 10259,
+        "arrivals": 15824,
+        "rate": 64.8319009100101,
+        "reward": 581.9311529817578,
+        "energy": 519.0381552932284,
+        "latency": 5.06918006179399,
+        "steps": 80.0,
+        "crash": 0.0,
+        "mean_candidates": 3.912,
+        "model_sha256": "0824f9f3b0c284a342214cca75c879b528e89d6e1b7a0203f882ee8074a7c733",
+        "passed": false
+      },
+      "diffusion_now": {
+        "seconds": 21.373586700006854,
+        "completed": 10218,
+        "arrivals": 15824,
+        "rate": 64.57280080889788,
+        "reward": 579.1036966873545,
+        "energy": 518.6972531646568,
+        "latency": 5.056408117429913,
+        "steps": 80.0,
+        "crash": 0.0,
+        "mean_candidates": 3.9075,
+        "model_sha256": "0824f9f3b0c284a342214cca75c879b528e89d6e1b7a0203f882ee8074a7c733",
+        "passed": false
+      },
+      "diffusion_six": {
+        "seconds": 21.01489489999949,
+        "completed": 10256,
+        "arrivals": 15824,
+        "rate": 64.81294236602629,
+        "reward": 581.5514727805347,
+        "energy": 519.2141775393143,
+        "latency": 5.09057434569142,
+        "steps": 80.0,
+        "crash": 0.0,
+        "mean_candidates": 3.91,
+        "model_sha256": "0824f9f3b0c284a342214cca75c879b528e89d6e1b7a0203f882ee8074a7c733",
+        "passed": false
+      },
+      "all_now": {
+        "seconds": 13.796931099990616,
+        "completed": 10169,
+        "arrivals": 15824,
+        "rate": 64.26314459049544,
+        "reward": 575.3786991982423,
+        "energy": 518.5666081812652,
+        "latency": 5.07873217590838,
+        "steps": 80.0,
+        "crash": 0.0,
+        "mean_candidates": 7.8575,
+        "model_sha256": "0824f9f3b0c284a342214cca75c879b528e89d6e1b7a0203f882ee8074a7c733",
+        "passed": false
+      },
+      "all_six": {
+        "seconds": 13.666291800007457,
+        "completed": 10278,
+        "arrivals": 15824,
+        "rate": 64.95197168857432,
+        "reward": 583.3003586546974,
+        "energy": 519.0521643668675,
+        "latency": 5.088108933637169,
+        "steps": 80.0,
+        "crash": 0.0,
+        "mean_candidates": 7.85425,
+        "model_sha256": "0824f9f3b0c284a342214cca75c879b528e89d6e1b7a0203f882ee8074a7c733",
+        "passed": false
+      }
+    },
+    "43": {
+      "mlp_now": {
+        "seconds": 15.302552200009814,
+        "completed": 10109,
+        "arrivals": 15824,
+        "rate": 63.883973710819006,
+        "reward": 571.1043189936273,
+        "energy": 518.4934585236442,
+        "latency": 5.077443479884391,
+        "steps": 80.0,
+        "crash": 0.0,
+        "mean_candidates": 3.9095,
+        "model_sha256": "a63b6f7d270489be39682dda32008d146d281d61fafe14b54322a141619fe4c8",
+        "passed": false
+      },
+      "mlp_six": {
+        "seconds": 15.804923899995629,
+        "completed": 10212,
+        "arrivals": 15824,
+        "rate": 64.53488372093024,
+        "reward": 578.8086518465359,
+        "energy": 517.8952247194316,
+        "latency": 5.0379529060398776,
+        "steps": 80.0,
+        "crash": 0.0,
+        "mean_candidates": 3.91475,
+        "model_sha256": "a63b6f7d270489be39682dda32008d146d281d61fafe14b54322a141619fe4c8",
+        "passed": false
+      },
+      "diffusion_now": {
+        "seconds": 21.335405499994522,
+        "completed": 10123,
+        "arrivals": 15824,
+        "rate": 63.97244691607685,
+        "reward": 572.1367910476894,
+        "energy": 518.6660765724492,
+        "latency": 5.074606820272474,
+        "steps": 80.0,
+        "crash": 0.0,
+        "mean_candidates": 3.91075,
+        "model_sha256": "a63b6f7d270489be39682dda32008d146d281d61fafe14b54322a141619fe4c8",
+        "passed": false
+      },
+      "diffusion_six": {
+        "seconds": 21.451007499999832,
+        "completed": 10184,
+        "arrivals": 15824,
+        "rate": 64.35793731041456,
+        "reward": 576.7223927369362,
+        "energy": 518.1028338301688,
+        "latency": 5.045395545629675,
+        "steps": 80.0,
+        "crash": 0.0,
+        "mean_candidates": 3.9165,
+        "model_sha256": "a63b6f7d270489be39682dda32008d146d281d61fafe14b54322a141619fe4c8",
+        "passed": false
+      },
+      "all_now": {
+        "seconds": 13.89258649997646,
+        "completed": 9969,
+        "arrivals": 15824,
+        "rate": 62.99924165824065,
+        "reward": 561.098042190476,
+        "energy": 518.4163319873152,
+        "latency": 5.083954706847792,
+        "steps": 80.0,
+        "crash": 0.0,
+        "mean_candidates": 7.83375,
+        "model_sha256": "a63b6f7d270489be39682dda32008d146d281d61fafe14b54322a141619fe4c8",
+        "passed": false
+      },
+      "all_six": {
+        "seconds": 14.013278099999297,
+        "completed": 10123,
+        "arrivals": 15824,
+        "rate": 63.97244691607685,
+        "reward": 572.3548856615315,
+        "energy": 516.8925798029472,
+        "latency": 5.0416283655989975,
+        "steps": 80.0,
+        "crash": 0.0,
+        "mean_candidates": 7.89575,
+        "model_sha256": "a63b6f7d270489be39682dda32008d146d281d61fafe14b54322a141619fe4c8",
+        "passed": false
+      }
+    },
+    "44": {
+      "mlp_now": {
+        "seconds": 15.7377964000043,
+        "completed": 10003,
+        "arrivals": 15824,
+        "rate": 63.21410515672397,
+        "reward": 563.693309548514,
+        "energy": 517.5281056484985,
+        "latency": 5.06234835229506,
+        "steps": 80.0,
+        "crash": 0.0,
+        "mean_candidates": 3.91175,
+        "model_sha256": "ca47f85bca4e465e99c8631b9f83eb4366b43310a85016f4fa10253526a16b1d",
+        "passed": false
+      },
+      "mlp_six": {
+        "seconds": 15.480246299994178,
+        "completed": 10166,
+        "arrivals": 15824,
+        "rate": 64.24418604651163,
+        "reward": 575.3692311227725,
+        "energy": 517.5390378378952,
+        "latency": 5.04776668999049,
+        "steps": 80.0,
+        "crash": 0.0,
+        "mean_candidates": 3.9065,
+        "model_sha256": "ca47f85bca4e465e99c8631b9f83eb4366b43310a85016f4fa10253526a16b1d",
+        "passed": false
+      },
+      "diffusion_now": {
+        "seconds": 21.174194799998077,
+        "completed": 10016,
+        "arrivals": 15824,
+        "rate": 63.29625884732052,
+        "reward": 564.5143890062647,
+        "energy": 517.8302613046909,
+        "latency": 5.077477649413229,
+        "steps": 80.0,
+        "crash": 0.0,
+        "mean_candidates": 3.911,
+        "model_sha256": "ca47f85bca4e465e99c8631b9f83eb4366b43310a85016f4fa10253526a16b1d",
+        "passed": false
+      },
+      "diffusion_six": {
+        "seconds": 21.320604700013064,
+        "completed": 10119,
+        "arrivals": 15824,
+        "rate": 63.94716885743175,
+        "reward": 571.8986057758875,
+        "energy": 517.4491060163726,
+        "latency": 5.071156808580056,
+        "steps": 80.0,
+        "crash": 0.0,
+        "mean_candidates": 3.91075,
+        "model_sha256": "ca47f85bca4e465e99c8631b9f83eb4366b43310a85016f4fa10253526a16b1d",
+        "passed": false
+      },
+      "all_now": {
+        "seconds": 13.752232200000435,
+        "completed": 9602,
+        "arrivals": 15824,
+        "rate": 60.679979777553086,
+        "reward": 534.6402299381539,
+        "energy": 515.5275596765647,
+        "latency": 5.120058300650686,
+        "steps": 80.0,
+        "crash": 0.0,
+        "mean_candidates": 7.7185,
+        "model_sha256": "ca47f85bca4e465e99c8631b9f83eb4366b43310a85016f4fa10253526a16b1d",
+        "passed": false
+      },
+      "all_six": {
+        "seconds": 13.765563000022667,
+        "completed": 10000,
+        "arrivals": 15824,
+        "rate": 63.19514661274014,
+        "reward": 563.3798767407177,
+        "energy": 516.6421392266063,
+        "latency": 5.06365236069503,
+        "steps": 80.0,
+        "crash": 0.0,
+        "mean_candidates": 7.834,
+        "model_sha256": "ca47f85bca4e465e99c8631b9f83eb4366b43310a85016f4fa10253526a16b1d",
+        "passed": false
+      }
+    }
+  },
+  "means": {
+    "mlp_now": {
+      "rate": 63.865015166835185,
+      "reward": 571.0208899825706,
+      "energy": 518.1807590813845,
+      "latency": 5.06558923939297,
+      "steps": 80.0,
+      "crash": 0.0,
+      "mean_candidates": 3.9110833333333335
+    },
+    "mlp_six": {
+      "rate": 64.53699022581732,
+      "reward": 578.7030119836887,
+      "energy": 518.1574726168518,
+      "latency": 5.051633219274785,
+      "steps": 80.0,
+      "crash": 0.0,
+      "mean_candidates": 3.9110833333333335
+    },
+    "diffusion_now": {
+      "rate": 63.947168857431755,
+      "reward": 571.9182922471028,
+      "energy": 518.397863680599,
+      "latency": 5.0694975290385385,
+      "steps": 80.0,
+      "crash": 0.0,
+      "mean_candidates": 3.9097500000000003
+    },
+    "diffusion_six": {
+      "rate": 64.3726828446242,
+      "reward": 576.7241570977861,
+      "energy": 518.255372461952,
+      "latency": 5.069042233300383,
+      "steps": 80.0,
+      "crash": 0.0,
+      "mean_candidates": 3.9124166666666667
+    },
+    "all_now": {
+      "rate": 62.647455342096386,
+      "reward": 557.0389904422908,
+      "energy": 517.5034999483818,
+      "latency": 5.094248394468953,
+      "steps": 80.0,
+      "crash": 0.0,
+      "mean_candidates": 7.803249999999999
+    },
+    "all_six": {
+      "rate": 64.03985507246377,
+      "reward": 573.0117070189823,
+      "energy": 517.5289611321404,
+      "latency": 5.064463219977065,
+      "steps": 80.0,
+      "crash": 0.0,
+      "mean_candidates": 7.8613333333333335
+    }
+  },
+  "pairs": {
+    "mlp_now vs w1": {
+      "tasks": [
+        -175,
+        -272,
+        -378
+      ],
+      "pp": -1.737866531850354,
+      "ci": [
+        -2.281941502905416,
+        -1.169729027542936
+      ]
+    },
+    "mlp_six vs w1": {
+      "tasks": [
+        -122,
+        -169,
+        -215
+      ],
+      "pp": -1.065891472868217,
+      "ci": [
+        -1.6114770147712405,
+        -0.5359731111753729
+      ]
+    },
+    "diffusion_now vs w1": {
+      "tasks": [
+        -163,
+        -258,
+        -365
+      ],
+      "pp": -1.6557128412537918,
+      "ci": [
+        -2.135193157725365,
+        -1.1599573659699267
+      ]
+    },
+    "diffusion_six vs w1": {
+      "tasks": [
+        -125,
+        -197,
+        -262
+      ],
+      "pp": -1.2301988540613413,
+      "ci": [
+        -1.6960851360737557,
+        -0.7540068049691131
+      ]
+    },
+    "all_now vs w1": {
+      "tasks": [
+        -212,
+        -412,
+        -779
+      ],
+      "pp": -2.9554263565891477,
+      "ci": [
+        -3.4679466961714187,
+        -2.420524822891866
+      ]
+    },
+    "all_six vs w1": {
+      "tasks": [
+        -103,
+        -258,
+        -381
+      ],
+      "pp": -1.563026626221773,
+      "ci": [
+        -2.090258113048004,
+        -1.0209811693798165
+      ]
+    },
+    "mlp_six vs mlp_now": {
+      "tasks": [
+        53,
+        103,
+        163
+      ],
+      "pp": 0.6719750589821367,
+      "ci": [
+        0.30902362759219326,
+        1.060839333614332
+      ]
+    },
+    "diffusion_six vs diffusion_now": {
+      "tasks": [
+        38,
+        61,
+        103
+      ],
+      "pp": 0.4255139871924503,
+      "ci": [
+        -0.0020946284860205657,
+        0.84954341904443
+      ]
+    },
+    "all_six vs all_now": {
+      "tasks": [
+        109,
+        154,
+        398
+      ],
+      "pp": 1.3923997303673745,
+      "ci": [
+        0.9179661381174395,
+        1.8337257271178806
+      ]
+    },
+    "diffusion_now vs mlp_now": {
+      "tasks": [
+        12,
+        14,
+        13
+      ],
+      "pp": 0.08215369059656219,
+      "ci": [
+        -0.2293316007572625,
+        0.40697562593577974
+      ]
+    },
+    "diffusion_six vs mlp_six": {
+      "tasks": [
+        -3,
+        -28,
+        -47
+      ],
+      "pp": -0.16430738119312432,
+      "ci": [
+        -0.45031348467461507,
+        0.11671437401580599
+      ]
+    },
+    "diffusion_six vs all_six": {
+      "tasks": [
+        -22,
+        61,
+        119
+      ],
+      "pp": 0.3328277721604314,
+      "ci": [
+        0.01039809465523787,
+        0.653650532608382
+      ]
+    }
+  },
+  "checks": true
+}
