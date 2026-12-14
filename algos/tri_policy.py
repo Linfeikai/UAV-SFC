@@ -23,6 +23,18 @@ def inputs(x,base):
 def normalize(x,stats):return torch.from_numpy(np.clip((x-stats[0])/stats[1],-8,8))
 
 
+def diverse_order(cost,edits,k):
+    cost=cost.copy()
+    used=np.zeros(edits.shape[1],dtype=bool)
+    selected=[]
+    for _ in range(k):
+        i=int(np.argmin(cost+2.0*edits[:,used].sum(1)))
+        selected.append(i)
+        used |= edits[i]>0
+        cost[i]=np.inf
+    return np.asarray(selected)
+
+
 @torch.no_grad()
 def choose(mode,e,c,models,k):
     if mode=='all_local' or len(e)<=k+1:return np.arange(len(e))
@@ -33,16 +45,21 @@ def choose(mode,e,c,models,k):
     else:
         if mode=='mlp':
             pred=models[mode](c,torch.zeros(1,36),torch.zeros(1,dtype=torch.long))
-        elif mode=='diffusion':
+        elif mode in ('diffusion','diverse'):
             z=torch.randn(k,36,generator=torch.Generator().manual_seed(seed));a=schedule()
             for i in reversed(range(len(a))):
-                pred=models[mode](c.expand(k,-1),z,torch.full((k,),i)).clamp(-1,1)
+                pred=models['diffusion'](c.expand(k,-1),z,torch.full((k,),i)).clamp(-1,1)
                 if i:
                     noise=(z-a[i].sqrt()*pred)/(1-a[i]).sqrt()
                     z=a[i-1].sqrt()*pred+(1-a[i-1]).sqrt()*noise
         else:raise ValueError(mode)
         dist=((2*e[1:,None,:]-1-pred.clamp(-1,1).numpy()[None,:,:])**2).sum(2)
-        order=np.argsort(dist.min(1),kind='stable')
+        cost=dist.min(1)
+        if mode=='diverse':
+            # Penalize reused function-to-aircraft edits. Never expand the scored budget.
+            order=diverse_order(cost,e[1:],k)
+        else:
+            order=np.argsort(cost,kind='stable')
     return np.r_[0,np.sort(1+order[:k])]
 
 
