@@ -1,0 +1,322 @@
+{
+  "run_id": "tri_queue_v1",
+  "source": "602cf1add75f6b39b92a3d20ff66f27f492abbd9",
+  "seconds": 87.84345710001071,
+  "paired_checks": true,
+  "pairs": {
+    "nearest": {
+      "baseline": "nearest",
+      "completion_gain_pp": 1.0004920452681674,
+      "paired_episode_bootstrap95_pp": [
+        -0.08100019289216287,
+        2.080197172097998
+      ],
+      "mean_episode_reward_gain": 4.334896591953623
+    },
+    "random": {
+      "baseline": "random",
+      "completion_gain_pp": 1.8533705100869327,
+      "paired_episode_bootstrap95_pp": [
+        0.8610596969003201,
+        2.9316211927748066
+      ],
+      "mean_episode_reward_gain": 6.538195891198825
+    },
+    "mlp": {
+      "baseline": "mlp",
+      "completion_gain_pp": 0.3116286698376314,
+      "paired_episode_bootstrap95_pp": [
+        -0.24579387993791313,
+        0.8577737782410697
+      ],
+      "mean_episode_reward_gain": 1.2855394725475264
+    }
+  },
+  "diffusion_advantage": false,
+  "results": {
+    "track6_r4": {
+      "name": "track6_r4",
+      "learned": false,
+      "online_simulator_diagnostic": false,
+      "success_rate_pct": 54.075774971297356,
+      "mean_episode_reward": 193.84527906763526,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 287.0051873343841,
+      "mean_completed_latency_s": 3.4989652105395543,
+      "mean_waiting_queue": 5.896,
+      "raw_offered_cycles_capacity_ratio": 0.5074554587777778,
+      "mean_selected_best_case_cpu_s": 0.7491615266400871,
+      "mean_selected_best_current_uplink_s": 0.9478517290641649,
+      "elapsed_seconds": 4.867534599994542,
+      "counterfactual_env_steps": 0,
+      "totals": {
+        "completed": 3297,
+        "timeout": 887,
+        "dropped": 1913,
+        "crash_failed": 0,
+        "expired_waiting": 382,
+        "overflow": 15,
+        "cutoff": 182,
+        "full_horizon_available": 6097,
+        "reward": 9692.263953381764,
+        "energy": 574010.3746687683,
+        "latency_sum": 11536.08829914891,
+        "steps": 2000,
+        "queue_sum": 11792,
+        "demand_cycles": 4567099129000.0,
+        "capacity_cycles": 9000000000000.0,
+        "selected_tasks": 5518,
+        "selected_best_case_cpu_s": 4133.873304000001,
+        "selected_uplink_s": 5230.245840976062
+      }
+    },
+    "track6_r0": {
+      "name": "track6_r0",
+      "learned": false,
+      "online_simulator_diagnostic": false,
+      "success_rate_pct": 50.582253567328195,
+      "mean_episode_reward": 173.97787569789958,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 289.44206090291675,
+      "mean_completed_latency_s": 3.4724814225535403,
+      "mean_waiting_queue": 5.896,
+      "raw_offered_cycles_capacity_ratio": 0.5074554587777778,
+      "mean_selected_best_case_cpu_s": 0.7491615266400871,
+      "mean_selected_best_current_uplink_s": 0.9478517290641649,
+      "elapsed_seconds": 5.261243600019952,
+      "counterfactual_env_steps": 0,
+      "totals": {
+        "completed": 3084,
+        "timeout": 1609,
+        "dropped": 1404,
+        "crash_failed": 0,
+        "expired_waiting": 382,
+        "overflow": 15,
+        "cutoff": 182,
+        "full_horizon_available": 6097,
+        "reward": 8698.893784894979,
+        "energy": 578884.1218058335,
+        "latency_sum": 10709.132707155119,
+        "steps": 2000,
+        "queue_sum": 11792,
+        "demand_cycles": 4567099129000.0,
+        "capacity_cycles": 9000000000000.0,
+        "selected_tasks": 5518,
+        "selected_best_case_cpu_s": 4133.873304000001,
+        "selected_uplink_s": 5230.245840976062
+      }
+    },
+    "nearest": {
+      "name": "nearest",
+      "learned": true,
+      "learned_mobility": false,
+      "online_simulator_diagnostic": false,
+      "inference_uses_simulator": false,
+      "success_rate_pct": 53.33770706905035,
+      "mean_episode_reward": 189.0583915596331,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 287.9794523770061,
+      "mean_completed_latency_s": 3.473831300814522,
+      "inference_ms_per_decision": 7.777309050041367,
+      "elapsed_seconds": 22.758233600005042,
+      "totals": {
+        "completed": 3252,
+        "timeout": 1111,
+        "dropped": 1734,
+        "crash_failed": 0,
+        "full_horizon_available": 6097,
+        "reward": 9452.919577981655,
+        "energy": 575958.9047540122,
+        "latency_sum": 11296.899390248826,
+        "steps": 2000
+      },
+      "edits": [
+        403,
+        1593,
+        4
+      ],
+      "mean_scored": 8.924,
+      "vs_best": {
+        "baseline": "track6_r4",
+        "completion_gain_pp": -0.7380679022470034,
+        "paired_episode_bootstrap95_pp": [
+          -2.047128737766431,
+          0.6199831885157427
+        ],
+        "mean_episode_reward_gain": -4.786887508002167
+      },
+      "gate": false
+    },
+    "random": {
+      "name": "random",
+      "learned": true,
+      "learned_mobility": false,
+      "online_simulator_diagnostic": false,
+      "inference_uses_simulator": false,
+      "success_rate_pct": 52.48482860423159,
+      "mean_episode_reward": 186.8550922603879,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 287.0108648954615,
+      "mean_completed_latency_s": 3.454348490365681,
+      "inference_ms_per_decision": 2.8600017997669056,
+      "elapsed_seconds": 8.353194900002563,
+      "totals": {
+        "completed": 3200,
+        "timeout": 997,
+        "dropped": 1900,
+        "crash_failed": 0,
+        "full_horizon_available": 6097,
+        "reward": 9342.754613019395,
+        "energy": 574021.7297909231,
+        "latency_sum": 11053.915169170179,
+        "steps": 2000
+      },
+      "edits": [
+        555,
+        138,
+        1307
+      ],
+      "mean_scored": 8.924,
+      "vs_best": {
+        "baseline": "track6_r4",
+        "completion_gain_pp": -1.5909463670657686,
+        "paired_episode_bootstrap95_pp": [
+          -2.815638248897263,
+          -0.31309293650315584
+        ],
+        "mean_episode_reward_gain": -6.990186807247369
+      },
+      "gate": false
+    },
+    "mlp": {
+      "name": "mlp",
+      "learned": true,
+      "learned_mobility": false,
+      "online_simulator_diagnostic": false,
+      "inference_uses_simulator": false,
+      "success_rate_pct": 54.02657044448089,
+      "mean_episode_reward": 192.1077486790392,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 287.97701287376606,
+      "mean_completed_latency_s": 3.4498091142966074,
+      "inference_ms_per_decision": 3.179338450252544,
+      "elapsed_seconds": 9.02384130001883,
+      "totals": {
+        "completed": 3294,
+        "timeout": 1074,
+        "dropped": 1729,
+        "crash_failed": 0,
+        "full_horizon_available": 6097,
+        "reward": 9605.387433951959,
+        "energy": 575954.0257475321,
+        "latency_sum": 11363.671222493025,
+        "steps": 2000
+      },
+      "edits": [
+        274,
+        1406,
+        320
+      ],
+      "mean_scored": 8.924,
+      "vs_best": {
+        "baseline": "track6_r4",
+        "completion_gain_pp": -0.049204526816467364,
+        "paired_episode_bootstrap95_pp": [
+          -1.2718478566254807,
+          1.1921696665293031
+        ],
+        "mean_episode_reward_gain": -1.7375303885960705
+      },
+      "gate": false
+    },
+    "diffusion": {
+      "name": "diffusion",
+      "learned": true,
+      "learned_mobility": false,
+      "online_simulator_diagnostic": false,
+      "inference_uses_simulator": false,
+      "success_rate_pct": 54.33819911431852,
+      "mean_episode_reward": 193.39328815158672,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 288.0092089976951,
+      "mean_completed_latency_s": 3.4479368925879763,
+      "inference_ms_per_decision": 5.141842749435455,
+      "elapsed_seconds": 13.428836400009459,
+      "totals": {
+        "completed": 3313,
+        "timeout": 1065,
+        "dropped": 1719,
+        "crash_failed": 0,
+        "full_horizon_available": 6097,
+        "reward": 9669.664407579336,
+        "energy": 576018.4179953902,
+        "latency_sum": 11423.014925143965,
+        "steps": 2000
+      },
+      "edits": [
+        263,
+        1224,
+        513
+      ],
+      "mean_scored": 8.924,
+      "vs_best": {
+        "baseline": "track6_r4",
+        "completion_gain_pp": 0.262424143021164,
+        "paired_episode_bootstrap95_pp": [
+          -0.9117572597411306,
+          1.426187022084857
+        ],
+        "mean_episode_reward_gain": -0.451990916048544
+      },
+      "gate": false
+    },
+    "all_local": {
+      "name": "all_local",
+      "learned": true,
+      "learned_mobility": false,
+      "online_simulator_diagnostic": false,
+      "inference_uses_simulator": false,
+      "success_rate_pct": 54.92865343611612,
+      "mean_episode_reward": 198.16602091139976,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 286.87415591571835,
+      "mean_completed_latency_s": 3.416433456477002,
+      "inference_ms_per_decision": 3.2153817999205785,
+      "elapsed_seconds": 9.317748499976005,
+      "totals": {
+        "completed": 3349,
+        "timeout": 797,
+        "dropped": 1951,
+        "crash_failed": 0,
+        "full_horizon_available": 6097,
+        "reward": 9908.301045569988,
+        "energy": 573748.3118314367,
+        "latency_sum": 11441.63564574148,
+        "steps": 2000
+      },
+      "edits": [
+        76,
+        33,
+        1891
+      ],
+      "mean_scored": 181.03,
+      "vs_best": {
+        "baseline": "track6_r4",
+        "completion_gain_pp": 0.8528784648187653,
+        "paired_episode_bootstrap95_pp": [
+          -0.26144967726818996,
+          2.048836815403038
+        ],
+        "mean_episode_reward_gain": 4.320741843764495
+      },
+      "gate": true
+    }
+  }
+}

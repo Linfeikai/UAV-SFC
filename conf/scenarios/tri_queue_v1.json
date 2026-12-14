@@ -1,6 +1,6 @@
 {
   "version": "tri_queue_v1",
-  "status": "open",
+  "status": "closed_not_met",
   "env_config": {
     "NUM_UAVS": 3,
     "NUM_UES": 12,
@@ -144,5 +144,10 @@
     "diffusion",
     "all_local"
   ],
-  "decision": "Fixed shared neural immediate reward estimator trained on R0-relative labels. 8 alternatives plus R0 except all_local. No tuning on evaluation. Require +0.5pp over strongest by completion then reward, reward >= rule and crashes <=5%. Diffusion-specific claim requires paired bootstrap lower bound >0 vs all three matched alternatives."
+  "decision": "Fixed shared neural immediate reward estimator trained on R0-relative labels. 8 alternatives plus R0 except all_local. No tuning on evaluation. Require +0.5pp over strongest by completion then reward, reward >= rule and crashes <=5%. Diffusion-specific claim requires paired bootstrap lower bound >0 vs all three matched alternatives.",
+  "consumed_confirmation": [
+    823000,
+    823099
+  ],
+  "archive_sha256": "19294d7de9b4ed1f81e9fb38fd7d26dda67f735a63e45896c3718f13d772a70e"
 }
