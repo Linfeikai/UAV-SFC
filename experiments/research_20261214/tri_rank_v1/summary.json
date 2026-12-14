@@ -1,0 +1,1656 @@
+{
+  "run": "tri_rank_v1",
+  "source": "eb4c22dc21602ff8ffaeb6e0aa277cf529ce8c8a",
+  "seconds": 81.84101199998986,
+  "checks": true,
+  "arrivals": 5984,
+  "best": "track6_r4",
+  "rules": {
+    "stationary_r0": {
+      "name": "stationary_r0",
+      "learned": false,
+      "online_simulator_diagnostic": false,
+      "success_rate_pct": 46.908422459893046,
+      "mean_episode_reward": 159.54551402682438,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 278.8020493855054,
+      "mean_completed_latency_s": 3.457441159205019,
+      "mean_waiting_queue": 5.691,
+      "raw_offered_cycles_capacity_ratio": 0.49618684522222223,
+      "mean_selected_best_case_cpu_s": 0.7464247932283179,
+      "mean_selected_best_current_uplink_s": 0.9592188798984651,
+      "elapsed_seconds": 6.895451499993214,
+      "counterfactual_env_steps": 0,
+      "totals": {
+        "completed": 2807,
+        "timeout": 1287,
+        "dropped": 1890,
+        "crash_failed": 0,
+        "expired_waiting": 301,
+        "overflow": 4,
+        "cutoff": 156,
+        "full_horizon_available": 5984,
+        "reward": 7977.275701341219,
+        "energy": 557604.0987710109,
+        "latency_sum": 9705.03733388849,
+        "steps": 2000,
+        "queue_sum": 11382,
+        "demand_cycles": 4465681607000.0,
+        "capacity_cycles": 9000000000000.0,
+        "selected_tasks": 5523,
+        "selected_best_case_cpu_s": 4122.5041329999995,
+        "selected_uplink_s": 5297.765873679223
+      }
+    },
+    "stationary_r1": {
+      "name": "stationary_r1",
+      "learned": false,
+      "online_simulator_diagnostic": false,
+      "success_rate_pct": 18.88368983957219,
+      "mean_episode_reward": 62.02881292702631,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 261.28531677088085,
+      "mean_completed_latency_s": 3.4334069893579446,
+      "mean_waiting_queue": 5.691,
+      "raw_offered_cycles_capacity_ratio": 0.49618684522222223,
+      "mean_selected_best_case_cpu_s": 0.7464247932283179,
+      "mean_selected_best_current_uplink_s": 0.9592188798984651,
+      "elapsed_seconds": 6.629919300001347,
+      "counterfactual_env_steps": 0,
+      "totals": {
+        "completed": 1130,
+        "timeout": 364,
+        "dropped": 4490,
+        "crash_failed": 0,
+        "expired_waiting": 301,
+        "overflow": 4,
+        "cutoff": 156,
+        "full_horizon_available": 5984,
+        "reward": 3101.4406463513155,
+        "energy": 522570.6335417617,
+        "latency_sum": 3879.7498979744773,
+        "steps": 2000,
+        "queue_sum": 11382,
+        "demand_cycles": 4465681607000.0,
+        "capacity_cycles": 9000000000000.0,
+        "selected_tasks": 5523,
+        "selected_best_case_cpu_s": 4122.5041329999995,
+        "selected_uplink_s": 5297.765873679223
+      }
+    },
+    "stationary_r2": {
+      "name": "stationary_r2",
+      "learned": false,
+      "online_simulator_diagnostic": false,
+      "success_rate_pct": 38.519385026737964,
+      "mean_episode_reward": 134.06138148630035,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 270.9828137347181,
+      "mean_completed_latency_s": 3.5752200980951554,
+      "mean_waiting_queue": 5.691,
+      "raw_offered_cycles_capacity_ratio": 0.49618684522222223,
+      "mean_selected_best_case_cpu_s": 0.7464247932283179,
+      "mean_selected_best_current_uplink_s": 0.9592188798984651,
+      "elapsed_seconds": 6.518971999990754,
+      "counterfactual_env_steps": 0,
+      "totals": {
+        "completed": 2305,
+        "timeout": 573,
+        "dropped": 3106,
+        "crash_failed": 0,
+        "expired_waiting": 301,
+        "overflow": 4,
+        "cutoff": 156,
+        "full_horizon_available": 5984,
+        "reward": 6703.069074315018,
+        "energy": 541965.6274694361,
+        "latency_sum": 8240.882326109333,
+        "steps": 2000,
+        "queue_sum": 11382,
+        "demand_cycles": 4465681607000.0,
+        "capacity_cycles": 9000000000000.0,
+        "selected_tasks": 5523,
+        "selected_best_case_cpu_s": 4122.5041329999995,
+        "selected_uplink_s": 5297.765873679223
+      }
+    },
+    "stationary_r3": {
+      "name": "stationary_r3",
+      "learned": false,
+      "online_simulator_diagnostic": false,
+      "success_rate_pct": 42.93114973262032,
+      "mean_episode_reward": 151.12075711863116,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 272.7713885582022,
+      "mean_completed_latency_s": 3.516681326257247,
+      "mean_waiting_queue": 5.691,
+      "raw_offered_cycles_capacity_ratio": 0.49618684522222223,
+      "mean_selected_best_case_cpu_s": 0.7464247932283179,
+      "mean_selected_best_current_uplink_s": 0.9592188798984651,
+      "elapsed_seconds": 6.420074099994963,
+      "counterfactual_env_steps": 0,
+      "totals": {
+        "completed": 2569,
+        "timeout": 540,
+        "dropped": 2875,
+        "crash_failed": 0,
+        "expired_waiting": 301,
+        "overflow": 4,
+        "cutoff": 156,
+        "full_horizon_available": 5984,
+        "reward": 7556.037855931558,
+        "energy": 545542.7771164044,
+        "latency_sum": 9034.354327154868,
+        "steps": 2000,
+        "queue_sum": 11382,
+        "demand_cycles": 4465681607000.0,
+        "capacity_cycles": 9000000000000.0,
+        "selected_tasks": 5523,
+        "selected_best_case_cpu_s": 4122.5041329999995,
+        "selected_uplink_s": 5297.765873679223
+      }
+    },
+    "stationary_r4": {
+      "name": "stationary_r4",
+      "learned": false,
+      "online_simulator_diagnostic": false,
+      "success_rate_pct": 49.214572192513366,
+      "mean_episode_reward": 173.75368798771873,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 276.34874742042575,
+      "mean_completed_latency_s": 3.472829691970888,
+      "mean_waiting_queue": 5.691,
+      "raw_offered_cycles_capacity_ratio": 0.49618684522222223,
+      "mean_selected_best_case_cpu_s": 0.7464247932283179,
+      "mean_selected_best_current_uplink_s": 0.9592188798984651,
+      "elapsed_seconds": 5.436280399997486,
+      "counterfactual_env_steps": 0,
+      "totals": {
+        "completed": 2945,
+        "timeout": 672,
+        "dropped": 2367,
+        "crash_failed": 0,
+        "expired_waiting": 301,
+        "overflow": 4,
+        "cutoff": 156,
+        "full_horizon_available": 5984,
+        "reward": 8687.684399385937,
+        "energy": 552697.4948408515,
+        "latency_sum": 10227.483442854265,
+        "steps": 2000,
+        "queue_sum": 11382,
+        "demand_cycles": 4465681607000.0,
+        "capacity_cycles": 9000000000000.0,
+        "selected_tasks": 5523,
+        "selected_best_case_cpu_s": 4122.5041329999995,
+        "selected_uplink_s": 5297.765873679223
+      }
+    },
+    "stationary_r5": {
+      "name": "stationary_r5",
+      "learned": false,
+      "online_simulator_diagnostic": false,
+      "success_rate_pct": 19.919786096256683,
+      "mean_episode_reward": 66.12499508911745,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 261.6573250929825,
+      "mean_completed_latency_s": 3.395496809933471,
+      "mean_waiting_queue": 5.691,
+      "raw_offered_cycles_capacity_ratio": 0.49618684522222223,
+      "mean_selected_best_case_cpu_s": 0.7464247932283179,
+      "mean_selected_best_current_uplink_s": 0.9592188798984651,
+      "elapsed_seconds": 5.518155800004024,
+      "counterfactual_env_steps": 0,
+      "totals": {
+        "completed": 1192,
+        "timeout": 348,
+        "dropped": 4444,
+        "crash_failed": 0,
+        "expired_waiting": 301,
+        "overflow": 4,
+        "cutoff": 156,
+        "full_horizon_available": 5984,
+        "reward": 3306.2497544558723,
+        "energy": 523314.650185965,
+        "latency_sum": 4047.4321974406976,
+        "steps": 2000,
+        "queue_sum": 11382,
+        "demand_cycles": 4465681607000.0,
+        "capacity_cycles": 9000000000000.0,
+        "selected_tasks": 5523,
+        "selected_best_case_cpu_s": 4122.5041329999995,
+        "selected_uplink_s": 5297.765873679223
+      }
+    },
+    "stationary_r6": {
+      "name": "stationary_r6",
+      "learned": false,
+      "online_simulator_diagnostic": false,
+      "success_rate_pct": 41.1764705882353,
+      "mean_episode_reward": 145.35164989450948,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 271.32935373283493,
+      "mean_completed_latency_s": 3.574702766783,
+      "mean_waiting_queue": 5.691,
+      "raw_offered_cycles_capacity_ratio": 0.49618684522222223,
+      "mean_selected_best_case_cpu_s": 0.7464247932283179,
+      "mean_selected_best_current_uplink_s": 0.9592188798984651,
+      "elapsed_seconds": 5.528956699999981,
+      "counterfactual_env_steps": 0,
+      "totals": {
+        "completed": 2464,
+        "timeout": 432,
+        "dropped": 3088,
+        "crash_failed": 0,
+        "expired_waiting": 301,
+        "overflow": 4,
+        "cutoff": 156,
+        "full_horizon_available": 5984,
+        "reward": 7267.582494725473,
+        "energy": 542658.7074656698,
+        "latency_sum": 8808.067617353312,
+        "steps": 2000,
+        "queue_sum": 11382,
+        "demand_cycles": 4465681607000.0,
+        "capacity_cycles": 9000000000000.0,
+        "selected_tasks": 5523,
+        "selected_best_case_cpu_s": 4122.5041329999995,
+        "selected_uplink_s": 5297.765873679223
+      }
+    },
+    "stationary_r7": {
+      "name": "stationary_r7",
+      "learned": false,
+      "online_simulator_diagnostic": false,
+      "success_rate_pct": 47.99465240641711,
+      "mean_episode_reward": 164.3634153504111,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 278.9296948343449,
+      "mean_completed_latency_s": 3.4105580393505113,
+      "mean_waiting_queue": 5.691,
+      "raw_offered_cycles_capacity_ratio": 0.49618684522222223,
+      "mean_selected_best_case_cpu_s": 0.7464247932283179,
+      "mean_selected_best_current_uplink_s": 0.9592188798984651,
+      "elapsed_seconds": 5.672256599995308,
+      "counterfactual_env_steps": 0,
+      "totals": {
+        "completed": 2872,
+        "timeout": 1220,
+        "dropped": 1892,
+        "crash_failed": 0,
+        "expired_waiting": 301,
+        "overflow": 4,
+        "cutoff": 156,
+        "full_horizon_available": 5984,
+        "reward": 8218.170767520554,
+        "energy": 557859.3896686898,
+        "latency_sum": 9795.122689014668,
+        "steps": 2000,
+        "queue_sum": 11382,
+        "demand_cycles": 4465681607000.0,
+        "capacity_cycles": 9000000000000.0,
+        "selected_tasks": 5523,
+        "selected_best_case_cpu_s": 4122.5041329999995,
+        "selected_uplink_s": 5297.765873679223
+      }
+    },
+    "track6_r0": {
+      "name": "track6_r0",
+      "learned": false,
+      "online_simulator_diagnostic": false,
+      "success_rate_pct": 52.80748663101604,
+      "mean_episode_reward": 179.42804243592724,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 289.9259708010273,
+      "mean_completed_latency_s": 3.451529526246308,
+      "mean_waiting_queue": 5.691,
+      "raw_offered_cycles_capacity_ratio": 0.49618684522222223,
+      "mean_selected_best_case_cpu_s": 0.7464247932283179,
+      "mean_selected_best_current_uplink_s": 0.6889151090937213,
+      "elapsed_seconds": 6.912504799984163,
+      "counterfactual_env_steps": 0,
+      "totals": {
+        "completed": 3160,
+        "timeout": 1555,
+        "dropped": 1269,
+        "crash_failed": 0,
+        "expired_waiting": 301,
+        "overflow": 4,
+        "cutoff": 156,
+        "full_horizon_available": 5984,
+        "reward": 8971.402121796362,
+        "energy": 579851.9416020546,
+        "latency_sum": 10906.833302938334,
+        "steps": 2000,
+        "queue_sum": 11382,
+        "demand_cycles": 4465681607000.0,
+        "capacity_cycles": 9000000000000.0,
+        "selected_tasks": 5523,
+        "selected_best_case_cpu_s": 4122.5041329999995,
+        "selected_uplink_s": 3804.878147524623
+      }
+    },
+    "track6_r1": {
+      "name": "track6_r1",
+      "learned": false,
+      "online_simulator_diagnostic": false,
+      "success_rate_pct": 26.236631016042782,
+      "mean_episode_reward": 89.08212700466962,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 271.6330978628466,
+      "mean_completed_latency_s": 3.451687620129015,
+      "mean_waiting_queue": 5.691,
+      "raw_offered_cycles_capacity_ratio": 0.49618684522222223,
+      "mean_selected_best_case_cpu_s": 0.7464247932283179,
+      "mean_selected_best_current_uplink_s": 0.6889151090937213,
+      "elapsed_seconds": 6.816667799983406,
+      "counterfactual_env_steps": 0,
+      "totals": {
+        "completed": 1570,
+        "timeout": 442,
+        "dropped": 3972,
+        "crash_failed": 0,
+        "expired_waiting": 301,
+        "overflow": 4,
+        "cutoff": 156,
+        "full_horizon_available": 5984,
+        "reward": 4454.106350233481,
+        "energy": 543266.1957256933,
+        "latency_sum": 5419.149563602554,
+        "steps": 2000,
+        "queue_sum": 11382,
+        "demand_cycles": 4465681607000.0,
+        "capacity_cycles": 9000000000000.0,
+        "selected_tasks": 5523,
+        "selected_best_case_cpu_s": 4122.5041329999995,
+        "selected_uplink_s": 3804.878147524623
+      }
+    },
+    "track6_r2": {
+      "name": "track6_r2",
+      "learned": false,
+      "online_simulator_diagnostic": false,
+      "success_rate_pct": 46.99197860962567,
+      "mean_episode_reward": 164.77292261883338,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 282.40384618775386,
+      "mean_completed_latency_s": 3.554252967969037,
+      "mean_waiting_queue": 5.691,
+      "raw_offered_cycles_capacity_ratio": 0.49618684522222223,
+      "mean_selected_best_case_cpu_s": 0.7464247932283179,
+      "mean_selected_best_current_uplink_s": 0.6889151090937213,
+      "elapsed_seconds": 6.543366199999582,
+      "counterfactual_env_steps": 0,
+      "totals": {
+        "completed": 2812,
+        "timeout": 716,
+        "dropped": 2456,
+        "crash_failed": 0,
+        "expired_waiting": 301,
+        "overflow": 4,
+        "cutoff": 156,
+        "full_horizon_available": 5984,
+        "reward": 8238.646130941668,
+        "energy": 564807.6923755077,
+        "latency_sum": 9994.559345928932,
+        "steps": 2000,
+        "queue_sum": 11382,
+        "demand_cycles": 4465681607000.0,
+        "capacity_cycles": 9000000000000.0,
+        "selected_tasks": 5523,
+        "selected_best_case_cpu_s": 4122.5041329999995,
+        "selected_uplink_s": 3804.878147524623
+      }
+    },
+    "track6_r3": {
+      "name": "track6_r3",
+      "learned": false,
+      "online_simulator_diagnostic": false,
+      "success_rate_pct": 51.37032085561497,
+      "mean_episode_reward": 181.84530510841358,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 284.10617298235087,
+      "mean_completed_latency_s": 3.512573395683613,
+      "mean_waiting_queue": 5.691,
+      "raw_offered_cycles_capacity_ratio": 0.49618684522222223,
+      "mean_selected_best_case_cpu_s": 0.7464247932283179,
+      "mean_selected_best_current_uplink_s": 0.6889151090937213,
+      "elapsed_seconds": 6.539013100002194,
+      "counterfactual_env_steps": 0,
+      "totals": {
+        "completed": 3074,
+        "timeout": 666,
+        "dropped": 2244,
+        "crash_failed": 0,
+        "expired_waiting": 301,
+        "overflow": 4,
+        "cutoff": 156,
+        "full_horizon_available": 5984,
+        "reward": 9092.26525542068,
+        "energy": 568212.3459647017,
+        "latency_sum": 10797.650618331427,
+        "steps": 2000,
+        "queue_sum": 11382,
+        "demand_cycles": 4465681607000.0,
+        "capacity_cycles": 9000000000000.0,
+        "selected_tasks": 5523,
+        "selected_best_case_cpu_s": 4122.5041329999995,
+        "selected_uplink_s": 3804.878147524623
+      }
+    },
+    "track6_r4": {
+      "name": "track6_r4",
+      "learned": false,
+      "online_simulator_diagnostic": false,
+      "success_rate_pct": 56.149732620320854,
+      "mean_episode_reward": 198.94819780654,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 286.9326899028849,
+      "mean_completed_latency_s": 3.4866172066382117,
+      "mean_waiting_queue": 5.691,
+      "raw_offered_cycles_capacity_ratio": 0.49618684522222223,
+      "mean_selected_best_case_cpu_s": 0.7464247932283179,
+      "mean_selected_best_current_uplink_s": 0.6889151090937213,
+      "elapsed_seconds": 7.456632099987473,
+      "counterfactual_env_steps": 0,
+      "totals": {
+        "completed": 3360,
+        "timeout": 778,
+        "dropped": 1846,
+        "crash_failed": 0,
+        "expired_waiting": 301,
+        "overflow": 4,
+        "cutoff": 156,
+        "full_horizon_available": 5984,
+        "reward": 9947.409890327,
+        "energy": 573865.3798057698,
+        "latency_sum": 11715.033814304392,
+        "steps": 2000,
+        "queue_sum": 11382,
+        "demand_cycles": 4465681607000.0,
+        "capacity_cycles": 9000000000000.0,
+        "selected_tasks": 5523,
+        "selected_best_case_cpu_s": 4122.5041329999995,
+        "selected_uplink_s": 3804.878147524623
+      }
+    },
+    "track6_r5": {
+      "name": "track6_r5",
+      "learned": false,
+      "online_simulator_diagnostic": false,
+      "success_rate_pct": 27.941176470588236,
+      "mean_episode_reward": 95.9262142568026,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 272.15102138651633,
+      "mean_completed_latency_s": 3.4254243324777325,
+      "mean_waiting_queue": 5.691,
+      "raw_offered_cycles_capacity_ratio": 0.49618684522222223,
+      "mean_selected_best_case_cpu_s": 0.7464247932283179,
+      "mean_selected_best_current_uplink_s": 0.6889151090937213,
+      "elapsed_seconds": 7.272360400005709,
+      "counterfactual_env_steps": 0,
+      "totals": {
+        "completed": 1672,
+        "timeout": 401,
+        "dropped": 3911,
+        "crash_failed": 0,
+        "expired_waiting": 301,
+        "overflow": 4,
+        "cutoff": 156,
+        "full_horizon_available": 5984,
+        "reward": 4796.31071284013,
+        "energy": 544302.0427730327,
+        "latency_sum": 5727.309483902769,
+        "steps": 2000,
+        "queue_sum": 11382,
+        "demand_cycles": 4465681607000.0,
+        "capacity_cycles": 9000000000000.0,
+        "selected_tasks": 5523,
+        "selected_best_case_cpu_s": 4122.5041329999995,
+        "selected_uplink_s": 3804.878147524623
+      }
+    },
+    "track6_r6": {
+      "name": "track6_r6",
+      "learned": false,
+      "online_simulator_diagnostic": false,
+      "success_rate_pct": 49.13101604278075,
+      "mean_episode_reward": 174.5394935223185,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 282.27248829366357,
+      "mean_completed_latency_s": 3.5556145824014487,
+      "mean_waiting_queue": 5.691,
+      "raw_offered_cycles_capacity_ratio": 0.49618684522222223,
+      "mean_selected_best_case_cpu_s": 0.7464247932283179,
+      "mean_selected_best_current_uplink_s": 0.6889151090937213,
+      "elapsed_seconds": 7.149305500002811,
+      "counterfactual_env_steps": 0,
+      "totals": {
+        "completed": 2940,
+        "timeout": 527,
+        "dropped": 2517,
+        "crash_failed": 0,
+        "expired_waiting": 301,
+        "overflow": 4,
+        "cutoff": 156,
+        "full_horizon_available": 5984,
+        "reward": 8726.974676115926,
+        "energy": 564544.9765873272,
+        "latency_sum": 10453.50687226026,
+        "steps": 2000,
+        "queue_sum": 11382,
+        "demand_cycles": 4465681607000.0,
+        "capacity_cycles": 9000000000000.0,
+        "selected_tasks": 5523,
+        "selected_best_case_cpu_s": 4122.5041329999995,
+        "selected_uplink_s": 3804.878147524623
+      }
+    },
+    "track6_r7": {
+      "name": "track6_r7",
+      "learned": false,
+      "online_simulator_diagnostic": false,
+      "success_rate_pct": 55.481283422459896,
+      "mean_episode_reward": 191.09868097731314,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 290.3874881540142,
+      "mean_completed_latency_s": 3.420465224502803,
+      "mean_waiting_queue": 5.691,
+      "raw_offered_cycles_capacity_ratio": 0.49618684522222223,
+      "mean_selected_best_case_cpu_s": 0.7464247932283179,
+      "mean_selected_best_current_uplink_s": 0.6889151090937213,
+      "elapsed_seconds": 7.180332699994324,
+      "counterfactual_env_steps": 0,
+      "totals": {
+        "completed": 3320,
+        "timeout": 1390,
+        "dropped": 1274,
+        "crash_failed": 0,
+        "expired_waiting": 301,
+        "overflow": 4,
+        "cutoff": 156,
+        "full_horizon_available": 5984,
+        "reward": 9554.934048865656,
+        "energy": 580774.9763080283,
+        "latency_sum": 11355.944545349306,
+        "steps": 2000,
+        "queue_sum": 11382,
+        "demand_cycles": 4465681607000.0,
+        "capacity_cycles": 9000000000000.0,
+        "selected_tasks": 5523,
+        "selected_best_case_cpu_s": 4122.5041329999995,
+        "selected_uplink_s": 3804.878147524623
+      }
+    },
+    "full_state": {
+      "name": "full_state",
+      "learned": false,
+      "online_simulator_diagnostic": false,
+      "success_rate_pct": 53.158422459893046,
+      "mean_episode_reward": 183.54921660512818,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 1005.6289757834794,
+      "mean_completed_latency_s": 3.404832336413178,
+      "mean_waiting_queue": 5.691,
+      "raw_offered_cycles_capacity_ratio": 0.49618684522222223,
+      "mean_selected_best_case_cpu_s": 0.7464247932283179,
+      "mean_selected_best_current_uplink_s": 1.6107701982334641,
+      "elapsed_seconds": 3.2890391999972053,
+      "counterfactual_env_steps": 0,
+      "totals": {
+        "completed": 3181,
+        "timeout": 1182,
+        "dropped": 1621,
+        "crash_failed": 0,
+        "expired_waiting": 301,
+        "overflow": 4,
+        "cutoff": 156,
+        "full_horizon_available": 5984,
+        "reward": 9177.460830256408,
+        "energy": 2011257.9515669588,
+        "latency_sum": 10830.771662130319,
+        "steps": 2000,
+        "queue_sum": 11382,
+        "demand_cycles": 4465681607000.0,
+        "capacity_cycles": 9000000000000.0,
+        "selected_tasks": 5523,
+        "selected_best_case_cpu_s": 4122.5041329999995,
+        "selected_uplink_s": 8896.283804843422
+      }
+    },
+    "observation_only": {
+      "name": "observation_only",
+      "learned": false,
+      "online_simulator_diagnostic": false,
+      "success_rate_pct": 54.79612299465241,
+      "mean_episode_reward": 190.75886962609582,
+      "crash_episode_rate_pct": 0.0,
+      "mean_episode_steps": 40.0,
+      "energy_j_per_executed_step": 1019.1536461561927,
+      "mean_completed_latency_s": 3.36321438555197,
+      "mean_waiting_queue": 5.691,
+      "raw_offered_cycles_capacity_ratio": 0.49618684522222223,
+      "mean_selected_best_case_cpu_s": 0.7464247932283179,
+      "mean_selected_best_current_uplink_s": 1.6010755758085253,
+      "elapsed_seconds": 3.259507400012808,
+      "counterfactual_env_steps": 0,
+      "totals": {
+        "completed": 3279,
+        "timeout": 1126,
+        "dropped": 1579,
+        "crash_failed": 0,
+        "expired_waiting": 301,
+        "overflow": 4,
+        "cutoff": 156,
+        "full_horizon_available": 5984,
+        "reward": 9537.94348130479,
+        "energy": 2038307.2923123855,
+        "latency_sum": 11027.97997022491,
+        "steps": 2000,
+        "queue_sum": 11382,
+        "demand_cycles": 4465681607000.0,
+        "capacity_cycles": 9000000000000.0,
+        "selected_tasks": 5523,
+        "selected_best_case_cpu_s": 4122.5041329999995,
+        "selected_uplink_s": 8842.740405190485
+      }
+    }
+  },
+  "fits": {
+    "42": {
+      "seed": 42,
+      "seconds": 4.198958099994343,
+      "sha256": "da6dd20546996b566a5e5c766b42b2aad7e36b7213b2e1c009cb41bcdd9ee088",
+      "loss": 2.3292734622955322
+    },
+    "43": {
+      "seed": 43,
+      "seconds": 4.132779399980791,
+      "sha256": "3520e44b2a5e287c7a29b5df0a903ae444039e111b1a1a1a6083eebe2443b180",
+      "loss": 2.1009480953216553
+    },
+    "44": {
+      "seed": 44,
+      "seconds": 4.197690600005444,
+      "sha256": "13efe42687b18e4e1ba3a56e2269a0cb4943398b3a38673e70951f1a4a8fbb8f",
+      "loss": 2.7968883514404297
+    }
+  },
+  "results": {
+    "42": {
+      "base_mlp": {
+        "name": "base_mlp",
+        "learned": true,
+        "learned_mobility": false,
+        "online_simulator_diagnostic": false,
+        "inference_uses_simulator": false,
+        "success_rate_pct": 62.466577540106954,
+        "mean_episode_reward": 223.67311371803538,
+        "crash_episode_rate_pct": 0.0,
+        "mean_episode_steps": 40.0,
+        "energy_j_per_executed_step": 289.1540827652375,
+        "mean_completed_latency_s": 3.45975117116455,
+        "inference_ms_per_decision": 3.464694100228371,
+        "elapsed_seconds": 9.679713899997296,
+        "totals": {
+          "completed": 3738,
+          "timeout": 690,
+          "dropped": 1556,
+          "crash_failed": 0,
+          "full_horizon_available": 5984,
+          "reward": 11183.65568590177,
+          "energy": 578308.165530475,
+          "latency_sum": 12932.549877813088,
+          "steps": 2000
+        },
+        "seed": 42,
+        "edits": [
+          212,
+          1230,
+          558
+        ],
+        "mean_scored": 8.916,
+        "vs_best": {
+          "baseline": "track6_r4",
+          "completion_gain_pp": 6.316844919786099,
+          "paired_episode_bootstrap95_pp": [
+            5.25064090525406,
+            7.434510405284696
+          ],
+          "mean_episode_reward_gain": 24.724915911495373
+        },
+        "passed": true
+      },
+      "base_diffusion": {
+        "name": "base_diffusion",
+        "learned": true,
+        "learned_mobility": false,
+        "online_simulator_diagnostic": false,
+        "inference_uses_simulator": false,
+        "success_rate_pct": 62.4331550802139,
+        "mean_episode_reward": 223.41037725130866,
+        "crash_episode_rate_pct": 0.0,
+        "mean_episode_steps": 40.0,
+        "energy_j_per_executed_step": 289.20253968703094,
+        "mean_completed_latency_s": 3.4544489173310384,
+        "inference_ms_per_decision": 5.0675147499277955,
+        "elapsed_seconds": 13.05895999999484,
+        "totals": {
+          "completed": 3736,
+          "timeout": 707,
+          "dropped": 1541,
+          "crash_failed": 0,
+          "full_horizon_available": 5984,
+          "reward": 11170.518862565434,
+          "energy": 578405.0793740619,
+          "latency_sum": 12905.82115514876,
+          "steps": 2000
+        },
+        "seed": 42,
+        "edits": [
+          193,
+          1018,
+          789
+        ],
+        "mean_scored": 8.916,
+        "vs_best": {
+          "baseline": "track6_r4",
+          "completion_gain_pp": 6.283422459893046,
+          "paired_episode_bootstrap95_pp": [
+            5.248272278065531,
+            7.373853702075661
+          ],
+          "mean_episode_reward_gain": 24.46217944476865
+        },
+        "passed": true
+      },
+      "base_diverse": {
+        "name": "base_diverse",
+        "learned": true,
+        "learned_mobility": false,
+        "online_simulator_diagnostic": false,
+        "inference_uses_simulator": false,
+        "success_rate_pct": 62.533422459893046,
+        "mean_episode_reward": 223.82790529884815,
+        "crash_episode_rate_pct": 0.0,
+        "mean_episode_steps": 40.0,
+        "energy_j_per_executed_step": 289.24318057516683,
+        "mean_completed_latency_s": 3.453547953990957,
+        "inference_ms_per_decision": 5.007500149848056,
+        "elapsed_seconds": 12.95296209998196,
+        "totals": {
+          "completed": 3742,
+          "timeout": 703,
+          "dropped": 1539,
+          "crash_failed": 0,
+          "full_horizon_available": 5984,
+          "reward": 11191.395264942408,
+          "energy": 578486.3611503337,
+          "latency_sum": 12923.17644383416,
+          "steps": 2000
+        },
+        "seed": 42,
+        "edits": [
+          199,
+          1619,
+          182
+        ],
+        "mean_scored": 8.916,
+        "vs_best": {
+          "baseline": "track6_r4",
+          "completion_gain_pp": 6.383689839572192,
+          "paired_episode_bootstrap95_pp": [
+            5.388473791085949,
+            7.375259274656184
+          ],
+          "mean_episode_reward_gain": 24.879707492308142
+        },
+        "passed": true
+      },
+      "rank_mlp": {
+        "name": "rank_mlp",
+        "learned": true,
+        "learned_mobility": false,
+        "online_simulator_diagnostic": false,
+        "inference_uses_simulator": false,
+        "success_rate_pct": 62.58355614973262,
+        "mean_episode_reward": 224.25374497283465,
+        "crash_episode_rate_pct": 0.0,
+        "mean_episode_steps": 40.0,
+        "energy_j_per_executed_step": 289.1482073663948,
+        "mean_completed_latency_s": 3.4614134360283324,
+        "inference_ms_per_decision": 3.425733450189,
+        "elapsed_seconds": 9.611015999980737,
+        "totals": {
+          "completed": 3745,
+          "timeout": 674,
+          "dropped": 1565,
+          "crash_failed": 0,
+          "full_horizon_available": 5984,
+          "reward": 11212.687248641732,
+          "energy": 578296.4147327896,
+          "latency_sum": 12962.993317926104,
+          "steps": 2000
+        },
+        "seed": 42,
+        "edits": [
+          273,
+          1299,
+          428
+        ],
+        "mean_scored": 8.916,
+        "vs_best": {
+          "baseline": "track6_r4",
+          "completion_gain_pp": 6.433823529411768,
+          "paired_episode_bootstrap95_pp": [
+            5.3839531729143495,
+            7.551070105760222
+          ],
+          "mean_episode_reward_gain": 25.305547166294645
+        },
+        "passed": true
+      },
+      "rank_diffusion": {
+        "name": "rank_diffusion",
+        "learned": true,
+        "learned_mobility": false,
+        "online_simulator_diagnostic": false,
+        "inference_uses_simulator": false,
+        "success_rate_pct": 63.3355614973262,
+        "mean_episode_reward": 227.18491395342244,
+        "crash_episode_rate_pct": 0.0,
+        "mean_episode_steps": 40.0,
+        "energy_j_per_executed_step": 289.3901454657363,
+        "mean_completed_latency_s": 3.452540075547569,
+        "inference_ms_per_decision": 4.331158950153622,
+        "elapsed_seconds": 11.316371099994285,
+        "totals": {
+          "completed": 3790,
+          "timeout": 667,
+          "dropped": 1527,
+          "crash_failed": 0,
+          "full_horizon_available": 5984,
+          "reward": 11359.245697671122,
+          "energy": 578780.2909314726,
+          "latency_sum": 13085.126886325286,
+          "steps": 2000
+        },
+        "seed": 42,
+        "edits": [
+          271,
+          1107,
+          622
+        ],
+        "mean_scored": 8.916,
+        "vs_best": {
+          "baseline": "track6_r4",
+          "completion_gain_pp": 7.185828877005349,
+          "paired_episode_bootstrap95_pp": [
+            6.1251493168168585,
+            8.349938619179197
+          ],
+          "mean_episode_reward_gain": 28.23671614688243
+        },
+        "passed": true
+      },
+      "rank_diverse": {
+        "name": "rank_diverse",
+        "learned": true,
+        "learned_mobility": false,
+        "online_simulator_diagnostic": false,
+        "inference_uses_simulator": false,
+        "success_rate_pct": 63.13502673796791,
+        "mean_episode_reward": 226.36745619746708,
+        "crash_episode_rate_pct": 0.0,
+        "mean_episode_steps": 40.0,
+        "energy_j_per_executed_step": 289.3439013778401,
+        "mean_completed_latency_s": 3.4573025130142025,
+        "inference_ms_per_decision": 4.560941050120164,
+        "elapsed_seconds": 11.804094099992653,
+        "totals": {
+          "completed": 3778,
+          "timeout": 672,
+          "dropped": 1534,
+          "crash_failed": 0,
+          "full_horizon_available": 5984,
+          "reward": 11318.372809873354,
+          "energy": 578687.8027556802,
+          "latency_sum": 13061.688894167657,
+          "steps": 2000
+        },
+        "seed": 42,
+        "edits": [
+          254,
+          1605,
+          141
+        ],
+        "mean_scored": 8.916,
+        "vs_best": {
+          "baseline": "track6_r4",
+          "completion_gain_pp": 6.985294117647058,
+          "paired_episode_bootstrap95_pp": [
+            5.958379919537172,
+            8.019357538561309
+          ],
+          "mean_episode_reward_gain": 27.41925839092707
+        },
+        "passed": true
+      }
+    },
+    "43": {
+      "base_mlp": {
+        "name": "base_mlp",
+        "learned": true,
+        "learned_mobility": false,
+        "online_simulator_diagnostic": false,
+        "inference_uses_simulator": false,
+        "success_rate_pct": 62.13235294117647,
+        "mean_episode_reward": 221.82588154640757,
+        "crash_episode_rate_pct": 0.0,
+        "mean_episode_steps": 40.0,
+        "energy_j_per_executed_step": 289.57021019000985,
+        "mean_completed_latency_s": 3.459687418306184,
+        "inference_ms_per_decision": 3.448478749851347,
+        "elapsed_seconds": 9.66441830000258,
+        "totals": {
+          "completed": 3718,
+          "timeout": 755,
+          "dropped": 1511,
+          "crash_failed": 0,
+          "full_horizon_available": 5984,
+          "reward": 11091.294077320379,
+          "energy": 579140.4203800197,
+          "latency_sum": 12863.117821262393,
+          "steps": 2000
+        },
+        "seed": 43,
+        "edits": [
+          271,
+          1296,
+          433
+        ],
+        "mean_scored": 8.916,
+        "vs_best": {
+          "baseline": "track6_r4",
+          "completion_gain_pp": 5.982620320855617,
+          "paired_episode_bootstrap95_pp": [
+            4.811163043772414,
+            7.099816371786634
+          ],
+          "mean_episode_reward_gain": 22.877683739867564
+        },
+        "passed": true
+      },
+      "base_diffusion": {
+        "name": "base_diffusion",
+        "learned": true,
+        "learned_mobility": false,
+        "online_simulator_diagnostic": false,
+        "inference_uses_simulator": false,
+        "success_rate_pct": 62.149064171122994,
+        "mean_episode_reward": 222.02849871700684,
+        "crash_episode_rate_pct": 0.0,
+        "mean_episode_steps": 40.0,
+        "energy_j_per_executed_step": 289.4026351820302,
+        "mean_completed_latency_s": 3.4727672036742008,
+        "inference_ms_per_decision": 4.945971649591229,
+        "elapsed_seconds": 12.788294199999655,
+        "totals": {
+          "completed": 3719,
+          "timeout": 735,
+          "dropped": 1530,
+          "crash_failed": 0,
+          "full_horizon_available": 5984,
+          "reward": 11101.424935850342,
+          "energy": 578805.2703640604,
+          "latency_sum": 12915.221230464353,
+          "steps": 2000
+        },
+        "seed": 43,
+        "edits": [
+          262,
+          1200,
+          538
+        ],
+        "mean_scored": 8.916,
+        "vs_best": {
+          "baseline": "track6_r4",
+          "completion_gain_pp": 5.99933155080214,
+          "paired_episode_bootstrap95_pp": [
+            4.911873577840589,
+            7.052976370876095
+          ],
+          "mean_episode_reward_gain": 23.080300910466832
+        },
+        "passed": true
+      },
+      "base_diverse": {
+        "name": "base_diverse",
+        "learned": true,
+        "learned_mobility": false,
+        "online_simulator_diagnostic": false,
+        "inference_uses_simulator": false,
+        "success_rate_pct": 62.31617647058823,
+        "mean_episode_reward": 222.84918734063984,
+        "crash_episode_rate_pct": 0.0,
+        "mean_episode_steps": 40.0,
+        "energy_j_per_executed_step": 289.330881778142,
+        "mean_completed_latency_s": 3.469673896012503,
+        "inference_ms_per_decision": 5.051882149855373,
+        "elapsed_seconds": 13.030968999984907,
+        "totals": {
+          "completed": 3729,
+          "timeout": 715,
+          "dropped": 1540,
+          "crash_failed": 0,
+          "full_horizon_available": 5984,
+          "reward": 11142.459367031992,
+          "energy": 578661.763556284,
+          "latency_sum": 12938.413958230623,
+          "steps": 2000
+        },
+        "seed": 43,
+        "edits": [
+          239,
+          1631,
+          130
+        ],
+        "mean_scored": 8.916,
+        "vs_best": {
+          "baseline": "track6_r4",
+          "completion_gain_pp": 6.1664438502673775,
+          "paired_episode_bootstrap95_pp": [
+            5.209423474419366,
+            7.124986333450975
+          ],
+          "mean_episode_reward_gain": 23.900989534099836
+        },
+        "passed": true
+      },
+      "rank_mlp": {
+        "name": "rank_mlp",
+        "learned": true,
+        "learned_mobility": false,
+        "online_simulator_diagnostic": false,
+        "inference_uses_simulator": false,
+        "success_rate_pct": 62.24933155080214,
+        "mean_episode_reward": 222.72523659632833,
+        "crash_episode_rate_pct": 0.0,
+        "mean_episode_steps": 40.0,
+        "energy_j_per_executed_step": 289.4174131314709,
+        "mean_completed_latency_s": 3.4485724419000374,
+        "inference_ms_per_decision": 3.4375865000474732,
+        "elapsed_seconds": 9.69329419999849,
+        "totals": {
+          "completed": 3725,
+          "timeout": 708,
+          "dropped": 1551,
+          "crash_failed": 0,
+          "full_horizon_available": 5984,
+          "reward": 11136.261829816416,
+          "energy": 578834.8262629418,
+          "latency_sum": 12845.93234607764,
+          "steps": 2000
+        },
+        "seed": 43,
+        "edits": [
+          279,
+          1322,
+          399
+        ],
+        "mean_scored": 8.916,
+        "vs_best": {
+          "baseline": "track6_r4",
+          "completion_gain_pp": 6.099598930481285,
+          "paired_episode_bootstrap95_pp": [
+            4.990052223139927,
+            7.185889256259337
+          ],
+          "mean_episode_reward_gain": 23.77703878978832
+        },
+        "passed": true
+      },
+      "rank_diffusion": {
+        "name": "rank_diffusion",
+        "learned": true,
+        "learned_mobility": false,
+        "online_simulator_diagnostic": false,
+        "inference_uses_simulator": false,
+        "success_rate_pct": 62.21590909090909,
+        "mean_episode_reward": 222.48585799968703,
+        "crash_episode_rate_pct": 0.0,
+        "mean_episode_steps": 40.0,
+        "energy_j_per_executed_step": 289.4149017976845,
+        "mean_completed_latency_s": 3.464729355944147,
+        "inference_ms_per_decision": 4.35508165009378,
+        "elapsed_seconds": 11.354824600013671,
+        "totals": {
+          "completed": 3723,
+          "timeout": 715,
+          "dropped": 1546,
+          "crash_failed": 0,
+          "full_horizon_available": 5984,
+          "reward": 11124.292899984352,
+          "energy": 578829.803595369,
+          "latency_sum": 12899.18739218006,
+          "steps": 2000
+        },
+        "seed": 43,
+        "edits": [
+          261,
+          1233,
+          506
+        ],
+        "mean_scored": 8.916,
+        "vs_best": {
+          "baseline": "track6_r4",
+          "completion_gain_pp": 6.066176470588239,
+          "paired_episode_bootstrap95_pp": [
+            5.005759435531192,
+            7.125183468122231
+          ],
+          "mean_episode_reward_gain": 23.53766019314702
+        },
+        "passed": true
+      },
+      "rank_diverse": {
+        "name": "rank_diverse",
+        "learned": true,
+        "learned_mobility": false,
+        "online_simulator_diagnostic": false,
+        "inference_uses_simulator": false,
+        "success_rate_pct": 61.9485294117647,
+        "mean_episode_reward": 221.60548681479224,
+        "crash_episode_rate_pct": 0.0,
+        "mean_episode_steps": 40.0,
+        "energy_j_per_executed_step": 289.26656612872745,
+        "mean_completed_latency_s": 3.4636287311467533,
+        "inference_ms_per_decision": 4.646752749817097,
+        "elapsed_seconds": 11.973214500001632,
+        "totals": {
+          "completed": 3707,
+          "timeout": 701,
+          "dropped": 1576,
+          "crash_failed": 0,
+          "full_horizon_available": 5984,
+          "reward": 11080.274340739612,
+          "energy": 578533.1322574549,
+          "latency_sum": 12839.671706361014,
+          "steps": 2000
+        },
+        "seed": 43,
+        "edits": [
+          237,
+          1649,
+          114
+        ],
+        "mean_scored": 8.916,
+        "vs_best": {
+          "baseline": "track6_r4",
+          "completion_gain_pp": 5.7987967914438485,
+          "paired_episode_bootstrap95_pp": [
+            4.75474889200543,
+            6.846587978555813
+          ],
+          "mean_episode_reward_gain": 22.657289008252235
+        },
+        "passed": true
+      }
+    },
+    "44": {
+      "base_mlp": {
+        "name": "base_mlp",
+        "learned": true,
+        "learned_mobility": false,
+        "online_simulator_diagnostic": false,
+        "inference_uses_simulator": false,
+        "success_rate_pct": 61.44719251336898,
+        "mean_episode_reward": 219.53631072174173,
+        "crash_episode_rate_pct": 0.0,
+        "mean_episode_steps": 40.0,
+        "energy_j_per_executed_step": 289.0701014030705,
+        "mean_completed_latency_s": 3.4505129068652756,
+        "inference_ms_per_decision": 3.463880300099845,
+        "elapsed_seconds": 9.68407039999147,
+        "totals": {
+          "completed": 3677,
+          "timeout": 725,
+          "dropped": 1582,
+          "crash_failed": 0,
+          "full_horizon_available": 5984,
+          "reward": 10976.815536087086,
+          "energy": 578140.202806141,
+          "latency_sum": 12687.535958543618,
+          "steps": 2000
+        },
+        "seed": 44,
+        "edits": [
+          252,
+          1368,
+          380
+        ],
+        "mean_scored": 8.916,
+        "vs_best": {
+          "baseline": "track6_r4",
+          "completion_gain_pp": 5.297459893048128,
+          "paired_episode_bootstrap95_pp": [
+            4.322151020312379,
+            6.323628169337918
+          ],
+          "mean_episode_reward_gain": 20.58811291520172
+        },
+        "passed": true
+      },
+      "base_diffusion": {
+        "name": "base_diffusion",
+        "learned": true,
+        "learned_mobility": false,
+        "online_simulator_diagnostic": false,
+        "inference_uses_simulator": false,
+        "success_rate_pct": 61.6644385026738,
+        "mean_episode_reward": 220.3630742337271,
+        "crash_episode_rate_pct": 0.0,
+        "mean_episode_steps": 40.0,
+        "energy_j_per_executed_step": 289.1313006401403,
+        "mean_completed_latency_s": 3.463144942040525,
+        "inference_ms_per_decision": 4.979267249524128,
+        "elapsed_seconds": 12.842548399989028,
+        "totals": {
+          "completed": 3690,
+          "timeout": 720,
+          "dropped": 1574,
+          "crash_failed": 0,
+          "full_horizon_available": 5984,
+          "reward": 11018.153711686355,
+          "energy": 578262.6012802806,
+          "latency_sum": 12779.004836129538,
+          "steps": 2000
+        },
+        "seed": 44,
+        "edits": [
+          229,
+          1288,
+          483
+        ],
+        "mean_scored": 8.916,
+        "vs_best": {
+          "baseline": "track6_r4",
+          "completion_gain_pp": 5.514705882352942,
+          "paired_episode_bootstrap95_pp": [
+            4.549266698367818,
+            6.5253859448042455
+          ],
+          "mean_episode_reward_gain": 21.414876427187096
+        },
+        "passed": true
+      },
+      "base_diverse": {
+        "name": "base_diverse",
+        "learned": true,
+        "learned_mobility": false,
+        "online_simulator_diagnostic": false,
+        "inference_uses_simulator": false,
+        "success_rate_pct": 61.93181818181818,
+        "mean_episode_reward": 221.6138612480325,
+        "crash_episode_rate_pct": 0.0,
+        "mean_episode_steps": 40.0,
+        "energy_j_per_executed_step": 289.0162376186405,
+        "mean_completed_latency_s": 3.460898435402029,
+        "inference_ms_per_decision": 5.000864049608936,
+        "elapsed_seconds": 12.927178400015691,
+        "totals": {
+          "completed": 3706,
+          "timeout": 694,
+          "dropped": 1584,
+          "crash_failed": 0,
+          "full_horizon_available": 5984,
+          "reward": 11080.693062401624,
+          "energy": 578032.4752372811,
+          "latency_sum": 12826.089601599919,
+          "steps": 2000
+        },
+        "seed": 44,
+        "edits": [
+          226,
+          1649,
+          125
+        ],
+        "mean_scored": 8.916,
+        "vs_best": {
+          "baseline": "track6_r4",
+          "completion_gain_pp": 5.782085561497325,
+          "paired_episode_bootstrap95_pp": [
+            4.851248968872887,
+            6.773647786000575
+          ],
+          "mean_episode_reward_gain": 22.665663441492484
+        },
+        "passed": true
+      },
+      "rank_mlp": {
+        "name": "rank_mlp",
+        "learned": true,
+        "learned_mobility": false,
+        "online_simulator_diagnostic": false,
+        "inference_uses_simulator": false,
+        "success_rate_pct": 61.9485294117647,
+        "mean_episode_reward": 221.44003090303852,
+        "crash_episode_rate_pct": 0.0,
+        "mean_episode_steps": 40.0,
+        "energy_j_per_executed_step": 289.26523867328325,
+        "mean_completed_latency_s": 3.4560073024341733,
+        "inference_ms_per_decision": 3.448733849960263,
+        "elapsed_seconds": 9.682426500017755,
+        "totals": {
+          "completed": 3707,
+          "timeout": 722,
+          "dropped": 1555,
+          "crash_failed": 0,
+          "full_horizon_available": 5984,
+          "reward": 11072.001545151927,
+          "energy": 578530.4773465665,
+          "latency_sum": 12811.41907012348,
+          "steps": 2000
+        },
+        "seed": 44,
+        "edits": [
+          235,
+          1382,
+          383
+        ],
+        "mean_scored": 8.916,
+        "vs_best": {
+          "baseline": "track6_r4",
+          "completion_gain_pp": 5.7987967914438485,
+          "paired_episode_bootstrap95_pp": [
+            4.926654038609967,
+            6.717872789762315
+          ],
+          "mean_episode_reward_gain": 22.49183309649851
+        },
+        "passed": true
+      },
+      "rank_diffusion": {
+        "name": "rank_diffusion",
+        "learned": true,
+        "learned_mobility": false,
+        "online_simulator_diagnostic": false,
+        "inference_uses_simulator": false,
+        "success_rate_pct": 61.981951871657756,
+        "mean_episode_reward": 221.60966534484965,
+        "crash_episode_rate_pct": 0.0,
+        "mean_episode_steps": 40.0,
+        "energy_j_per_executed_step": 289.24260320758333,
+        "mean_completed_latency_s": 3.4565285276748203,
+        "inference_ms_per_decision": 4.336054800063721,
+        "elapsed_seconds": 11.314203999994788,
+        "totals": {
+          "completed": 3709,
+          "timeout": 717,
+          "dropped": 1558,
+          "crash_failed": 0,
+          "full_horizon_available": 5984,
+          "reward": 11080.483267242482,
+          "energy": 578485.2064151666,
+          "latency_sum": 12820.264309145909,
+          "steps": 2000
+        },
+        "seed": 44,
+        "edits": [
+          215,
+          1306,
+          479
+        ],
+        "mean_scored": 8.916,
+        "vs_best": {
+          "baseline": "track6_r4",
+          "completion_gain_pp": 5.832219251336902,
+          "paired_episode_bootstrap95_pp": [
+            4.958807008341052,
+            6.712105321751804
+          ],
+          "mean_episode_reward_gain": 22.661467538309637
+        },
+        "passed": true
+      },
+      "rank_diverse": {
+        "name": "rank_diverse",
+        "learned": true,
+        "learned_mobility": false,
+        "online_simulator_diagnostic": false,
+        "inference_uses_simulator": false,
+        "success_rate_pct": 62.48328877005348,
+        "mean_episode_reward": 223.78365290942074,
+        "crash_episode_rate_pct": 0.0,
+        "mean_episode_steps": 40.0,
+        "energy_j_per_executed_step": 289.1983184493181,
+        "mean_completed_latency_s": 3.4676360559895736,
+        "inference_ms_per_decision": 4.62263999984134,
+        "elapsed_seconds": 11.918357599992305,
+        "totals": {
+          "completed": 3739,
+          "timeout": 682,
+          "dropped": 1563,
+          "crash_failed": 0,
+          "full_horizon_available": 5984,
+          "reward": 11189.182645471037,
+          "energy": 578396.6368986362,
+          "latency_sum": 12965.491213345016,
+          "steps": 2000
+        },
+        "seed": 44,
+        "edits": [
+          200,
+          1676,
+          124
+        ],
+        "mean_scored": 8.916,
+        "vs_best": {
+          "baseline": "track6_r4",
+          "completion_gain_pp": 6.3335561497326225,
+          "paired_episode_bootstrap95_pp": [
+            5.466567743928769,
+            7.224241113274209
+          ],
+          "mean_episode_reward_gain": 24.83545510288073
+        },
+        "passed": true
+      }
+    }
+  },
+  "means": {
+    "base_mlp": {
+      "success_rate_pct": 62.015374331550795,
+      "mean_episode_reward": 221.67843532872823,
+      "crash_episode_rate_pct": 0.0,
+      "energy_j_per_executed_step": 289.2647981194393,
+      "mean_episode_steps": 40.0,
+      "mean_completed_latency_s": 3.4566504987786697,
+      "mean_scored": 8.916
+    },
+    "base_diffusion": {
+      "success_rate_pct": 62.0822192513369,
+      "mean_episode_reward": 221.9339834006809,
+      "crash_episode_rate_pct": 0.0,
+      "energy_j_per_executed_step": 289.2454918364005,
+      "mean_episode_steps": 40.0,
+      "mean_completed_latency_s": 3.4634536876819215,
+      "mean_scored": 8.916
+    },
+    "base_diverse": {
+      "success_rate_pct": 62.260472370766486,
+      "mean_episode_reward": 222.7636512958402,
+      "crash_episode_rate_pct": 0.0,
+      "energy_j_per_executed_step": 289.19676665731646,
+      "mean_episode_steps": 40.0,
+      "mean_completed_latency_s": 3.4613734284684963,
+      "mean_scored": 8.916
+    },
+    "rank_mlp": {
+      "success_rate_pct": 62.260472370766486,
+      "mean_episode_reward": 222.80633749073385,
+      "crash_episode_rate_pct": 0.0,
+      "energy_j_per_executed_step": 289.27695305704964,
+      "mean_episode_steps": 40.0,
+      "mean_completed_latency_s": 3.455331060120848,
+      "mean_scored": 8.916
+    },
+    "rank_diffusion": {
+      "success_rate_pct": 62.51114081996436,
+      "mean_episode_reward": 223.76014576598638,
+      "crash_episode_rate_pct": 0.0,
+      "energy_j_per_executed_step": 289.34921682366803,
+      "mean_episode_steps": 40.0,
+      "mean_completed_latency_s": 3.457932653055512,
+      "mean_scored": 8.916
+    },
+    "rank_diverse": {
+      "success_rate_pct": 62.5222816399287,
+      "mean_episode_reward": 223.9188653072267,
+      "crash_episode_rate_pct": 0.0,
+      "energy_j_per_executed_step": 289.26959531862855,
+      "mean_episode_steps": 40.0,
+      "mean_completed_latency_s": 3.4628557667168436,
+      "mean_scored": 8.916
+    }
+  },
+  "contrasts": {
+    "rank_mlp vs base_mlp": {
+      "by_seed_pp": [
+        0.11697860962566844,
+        0.11697860962566844,
+        0.5013368983957219
+      ],
+      "mean_pp": 0.2450980392156863,
+      "ci95": [
+        -0.055400898460595115,
+        0.5312239491427675
+      ]
+    },
+    "rank_diffusion vs base_diffusion": {
+      "by_seed_pp": [
+        0.9024064171122995,
+        0.06684491978609626,
+        0.3175133689839572
+      ],
+      "mean_pp": 0.42892156862745096,
+      "ci95": [
+        0.12844365671619573,
+        0.7269563184447176
+      ]
+    },
+    "rank_diverse vs base_diverse": {
+      "by_seed_pp": [
+        0.6016042780748663,
+        -0.36764705882352944,
+        0.5514705882352942
+      ],
+      "mean_pp": 0.26180926916221037,
+      "ci95": [
+        -0.027519522010722306,
+        0.5311830041281064
+      ]
+    },
+    "base_diverse vs base_diffusion": {
+      "by_seed_pp": [
+        0.10026737967914438,
+        0.16711229946524064,
+        0.26737967914438504
+      ],
+      "mean_pp": 0.17825311942959002,
+      "ci95": [
+        -0.06166974449070631,
+        0.40590676838441364
+      ]
+    },
+    "base_diffusion vs base_mlp": {
+      "by_seed_pp": [
+        -0.03342245989304813,
+        0.016711229946524065,
+        0.21724598930481284
+      ],
+      "mean_pp": 0.06684491978609625,
+      "ci95": [
+        -0.13334448160535117,
+        0.26094694631342985
+      ]
+    },
+    "base_diverse vs base_mlp": {
+      "by_seed_pp": [
+        0.06684491978609626,
+        0.18382352941176472,
+        0.48462566844919786
+      ],
+      "mean_pp": 0.24509803921568624,
+      "ci95": [
+        0.016599029238886877,
+        0.4800923935641645
+      ]
+    },
+    "rank_diverse vs rank_diffusion": {
+      "by_seed_pp": [
+        -0.20053475935828877,
+        -0.26737967914438504,
+        0.5013368983957219
+      ],
+      "mean_pp": 0.011140819964349395,
+      "ci95": [
+        -0.21740497102664091,
+        0.23442765003317592
+      ]
+    },
+    "rank_diffusion vs rank_mlp": {
+      "by_seed_pp": [
+        0.7520053475935828,
+        -0.03342245989304813,
+        0.03342245989304813
+      ],
+      "mean_pp": 0.25066844919786097,
+      "ci95": [
+        1.1799303502841413e-17,
+        0.48422958618484424
+      ]
+    },
+    "rank_diverse vs rank_mlp": {
+      "by_seed_pp": [
+        0.5514705882352942,
+        -0.30080213903743314,
+        0.5347593582887701
+      ],
+      "mean_pp": 0.2618092691622103,
+      "ci95": [
+        -0.061305244384996925,
+        0.573467937746792
+      ]
+    },
+    "rank_diverse vs base_diffusion": {
+      "by_seed_pp": [
+        0.7018716577540107,
+        -0.20053475935828877,
+        0.8188502673796791
+      ],
+      "mean_pp": 0.44006238859180036,
+      "ci95": [
+        0.06222548655646071,
+        0.7958285941585016
+      ]
+    }
+  }
+}

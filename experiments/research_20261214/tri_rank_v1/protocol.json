@@ -1,0 +1,175 @@
+{
+  "version": "tri_rank_v1",
+  "status": "open",
+  "env_config": {
+    "NUM_UAVS": 3,
+    "NUM_UES": 12,
+    "MAX_STEPS": 40,
+    "GROUND_WIDTH": 500,
+    "GROUND_HEIGHT": 500,
+    "TIME_SLOT_DURATION": 2,
+    "DT_FLY": 0.5,
+    "SECTOR_CENTER": [
+      [
+        125,
+        150
+      ],
+      [
+        375,
+        150
+      ],
+      [
+        250,
+        365
+      ]
+    ],
+    "ARRIVAL_PROB": 0.25,
+    "BATTERY_CAPACITY": 30000,
+    "DEADLINE_FACTOR": 1.2,
+    "NODE_TYPE_DISTRIBUTION": {
+      "Video": 0.4,
+      "Security": 0.4,
+      "IoT": 0.2
+    },
+    "DATA_SIZE_RANGES": {
+      "Video": [
+        500000,
+        4000000
+      ],
+      "Security": [
+        200000,
+        1000000
+      ],
+      "IoT": [
+        40000,
+        400000
+      ]
+    },
+    "M": 12,
+    "K": 3,
+    "GRID_RES": 3,
+    "MAX_VNF_LEN": 4,
+    "RECORD_DEPLOYMENT": false,
+    "APPLY_MOBILITY_MASK_IN_ENV": false,
+    "USE_HARD_CAP": false,
+    "UAV_TYPES": [
+      "gpu",
+      "general",
+      "gpu"
+    ],
+    "GPU_VNFS": [
+      "FeatureExtraction",
+      "Encryption",
+      "AnomalyDetection",
+      "ObjectDetection",
+      "IntrusionDetection",
+      "Encoder"
+    ],
+    "NON_GPU_SLOWDOWN": 4,
+    "PLACEMENT_AFFINITY_BIAS": 0,
+    "PLACEMENT_LOAD_BIAS": 0,
+    "PLACEMENT_DISTANCE_BIAS": 0,
+    "EXPOSE_PLACEMENT_CONTEXT": true,
+    "BANDWIDTH_HZ": 2000000,
+    "P_UPLINK": 0.2,
+    "NOISE_POWER": 1e-13,
+    "ALPHA0": 1e-05,
+    "UAV_CPU_FREQ": 1000000000,
+    "UAV_MAX_SPEED": 20,
+    "UAV_HEIGHT": 60,
+    "UAV_MIN_SAFE_DISTANCE": 10,
+    "UAV_CHARGING_POWER": 1000,
+    "UAV_P_TX_CROSS": 0.5,
+    "UAV_FULL_LOAD_POWER": 20,
+    "CHG_RADIUS": 150,
+    "CHG_K_SCALE": 0.5,
+    "RWD_TIMEOUT": -0.5,
+    "RWD_DROP": -0.05,
+    "RWD_COLLISION": -0.25,
+    "RWD_SUCCESS": 3,
+    "RWD_LINK_BROKEN": -0.5,
+    "RWD_LATENCY_BONUS": 0.25,
+    "RWD_LOW_BATTERY_DISTANCE": 0,
+    "LOW_BATTERY_SHAPING_THRESHOLD": 0.3,
+    "RWD_CRASH": -50,
+    "W_ENERGY": 0.5,
+    "W_CHARGE": 0.1,
+    "QUEUE_CAPACITY_PER_UE": 4,
+    "PERSIST_WAITING": true,
+    "TASK_PROFILE": {
+      "data_bits_min": 500000,
+      "data_bits_max": 1000000,
+      "cycles_per_initial_bit": 1000,
+      "deadline_s": 6
+    },
+    "SCENARIO_VERSION": "tri_queue_v1"
+  },
+  "baselines": [
+    "stationary_r0",
+    "stationary_r1",
+    "stationary_r2",
+    "stationary_r3",
+    "stationary_r4",
+    "stationary_r5",
+    "stationary_r6",
+    "stationary_r7",
+    "track6_r0",
+    "track6_r1",
+    "track6_r2",
+    "track6_r3",
+    "track6_r4",
+    "track6_r5",
+    "track6_r6",
+    "track6_r7",
+    "full_state",
+    "observation_only"
+  ],
+  "test": [
+    839000,
+    839049
+  ],
+  "budget": 8,
+  "labels_per_state": 16,
+  "updates": 1000,
+  "margin": 0.2,
+  "methods": [
+    "base_mlp",
+    "base_diffusion",
+    "base_diverse",
+    "rank_mlp",
+    "rank_diffusion",
+    "rank_diverse"
+  ],
+  "decision": "Compare rank vs base for each generator; diverse vs diffusion under each scorer; matched MLP. Report every seed. Rule gate +0.5 pp, reward no lower, crashes <=5%. Exploratory; no retuning.",
+  "anchor": 4,
+  "training": {
+    "42": [
+      831000,
+      831015
+    ],
+    "43": [
+      835000,
+      835015
+    ],
+    "44": [
+      836000,
+      836015
+    ]
+  },
+  "frozen42": "528615d55bab586f76f2127806dfdf0c2a68c11721fd011ea8b40675502b166f",
+  "source": "eb4c22dc21602ff8ffaeb6e0aa277cf529ce8c8a",
+  "sources": {
+    "42": {
+      "model_sha256": "528615d55bab586f76f2127806dfdf0c2a68c11721fd011ea8b40675502b166f",
+      "labels_sha256": "c3d9db409f601fb92bc7cf208669f097f9ae9bfd13215a2a8f1246278924e7ec"
+    },
+    "43": {
+      "model_sha256": "0e47997fcc1072014682409e3201754b51af72e2781797329d77e6283f072081",
+      "labels_sha256": "90a05ae1247032c5bddaa1e0e711fb5f40f8d6e7de8f2e5219eabbe0c29fcac3"
+    },
+    "44": {
+      "model_sha256": "42e1e9ad81e726b888f30917869c99445702dc8d687f7b5fcc51e95d36ba1801",
+      "labels_sha256": "a6f016b24995095c1dba53f500c47947fad47ed4a5941470701f7f6d0c446785"
+    }
+  }
+}
