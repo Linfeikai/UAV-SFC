@@ -38,7 +38,7 @@
   "teacher_model": "experiments/research_20261212/whole_tree_v2_seed42/selected_model.joblib",
   "teacher_sha256": "4ebaa34614a2eb3325440e302f717f66155d18045a0069500222970963c34d92",
   "version": "residual_cpu_v1",
-  "status": "open",
+  "status": "completed_pilot_no_unique_diffusion_advantage",
   "episodes": [
     810000,
     810049
@@ -57,5 +57,7 @@
     "full_tree"
   ],
   "objective": "Train on within-0.01-best local edits excluding R0. Favor states with >0.2 reward improvement 4:1 by weight. Fixed updates, no tuning. Same frozen tree scorer with 0.2 margin and R0 in every shortlist. No online simulation or RL.",
-  "decision": "Single paired pilot. Compare each against strongest of 18 by completion then reward; require +0.5pp, reward >= rule and crashes <=5%. Claim diffusion advantage only if paired 95% lower bound exceeds 0 vs each budget-matched alternative. All_local and full_tree are uncapped diagnostics."
+  "decision": "Single paired pilot. Compare each against strongest of 18 by completion then reward; require +0.5pp, reward >= rule and crashes <=5%. Claim diffusion advantage only if paired 95% lower bound exceeds 0 vs each budget-matched alternative. All_local and full_tree are uncapped diagnostics.",
+  "consumed": "810000-810049",
+  "results": "experiments/research_20261214/residual_cpu_v1/trial/summary.json"
 }
