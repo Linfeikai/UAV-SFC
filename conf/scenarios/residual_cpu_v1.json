@@ -1,0 +1,61 @@
+{
+  "scenario_protocol": "conf/scenarios/small_queued_sfc_v1.json",
+  "env_overrides": {
+    "UAV_CPU_FREQ": 1000000000,
+    "BANDWIDTH_HZ": 2000000
+  },
+  "training_seed": 42,
+  "training_data": [
+    "experiments/research_20261212/whole_v1_seed42/training_data.npz",
+    "experiments/research_20261212/whole_tree_v2_seed43_data/training_data.npz",
+    "experiments/research_20261212/whole_tree_v2_seed44_data/training_data.npz"
+  ],
+  "holdout_data": [
+    "experiments/research_20261212/whole_v1_seed42/holdout_data.npz",
+    "experiments/research_20261212/whole_tree_v2_seed43_data/holdout_data.npz",
+    "experiments/research_20261212/whole_tree_v2_seed44_data/holdout_data.npz"
+  ],
+  "baselines": [
+    "stationary_r0",
+    "stationary_r1",
+    "stationary_r2",
+    "stationary_r3",
+    "stationary_r4",
+    "stationary_r5",
+    "stationary_r6",
+    "stationary_r7",
+    "track6_r0",
+    "track6_r1",
+    "track6_r2",
+    "track6_r3",
+    "track6_r4",
+    "track6_r5",
+    "track6_r6",
+    "track6_r7",
+    "full_state",
+    "observation_only"
+  ],
+  "teacher_model": "experiments/research_20261212/whole_tree_v2_seed42/selected_model.joblib",
+  "teacher_sha256": "4ebaa34614a2eb3325440e302f717f66155d18045a0069500222970963c34d92",
+  "version": "residual_cpu_v1",
+  "status": "open",
+  "episodes": [
+    810000,
+    810049
+  ],
+  "budget": 8,
+  "steps": 5,
+  "updates": 1200,
+  "batch": 128,
+  "hidden": 96,
+  "methods": [
+    "nearest",
+    "random",
+    "mlp",
+    "diffusion",
+    "all_local",
+    "full_tree"
+  ],
+  "objective": "Train on within-0.01-best local edits excluding R0. Favor states with >0.2 reward improvement 4:1 by weight. Fixed updates, no tuning. Same frozen tree scorer with 0.2 margin and R0 in every shortlist. No online simulation or RL.",
+  "decision": "Single paired pilot. Compare each against strongest of 18 by completion then reward; require +0.5pp, reward >= rule and crashes <=5%. Claim diffusion advantage only if paired 95% lower bound exceeds 0 vs each budget-matched alternative. All_local and full_tree are uncapped diagnostics."
+}
