@@ -35,10 +35,10 @@ def collect(seed, root=OUT, anchor=0):
                     for route in unique:
                         b=copy.deepcopy(env,{id(env.config):env.config,id(env.observation_space):env.observation_space,
                             id(env.action_space):env.action_space,id(env.episode_arrivals):[]})
-                        follower=copy.deepcopy(f);a=np.r_[motion,route];y=[]
+                        follower=copy.deepcopy(f);a=np.r_[motion,route];y=[];completed=0
                         try:
                             for h in range(p['horizon']):
-                                nxt,r,term,trunc,info=b.step(a);branches+=1;y.append(r)
+                                nxt,r,term,trunc,info=b.step(a);branches+=1;y.append(r);completed+=info['completed']
                                 if not h:
                                     for i,m in enumerate(info['mappings'].values()):
                                         assert np.array_equal(route.reshape(5,5,5)[i,:len(m)].argmax(1),m)
@@ -46,7 +46,7 @@ def collect(seed, root=OUT, anchor=0):
                                 if h+1<p['horizon']:
                                     m=follower(nxt);a=np.r_[m,bundle(nxt,g,m)[0][anchor]]
                         finally:b.close()
-                        values.append([y[0],np.dot(y,p['gamma']**np.arange(len(y)))])
+                        values.append([y[0],np.dot(y,p['gamma']**np.arange(len(y))),completed])
                     rows.append((routes,x,ctx,np.asarray(values)[inv.ravel()],s,t))
                 obs,_,term,trunc,_=env.step(base)
                 if term or trunc:break

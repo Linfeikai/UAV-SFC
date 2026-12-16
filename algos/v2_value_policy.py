@@ -19,7 +19,7 @@ def networks(seed):
     return nets
 
 
-def fit(data,p,seed,only=None):
+def fit(data,p,seed,only=None,six_target=1):
     models=networks(seed);a=schedule()
     x,ctx,y,routes=[data[k] for k in ('x','ctx','y','routes')]
     stats={k:(v.mean(axis=0),v.std(axis=0).clip(.01)) for k,v in [('x',x.reshape(-1,44)),('ctx',ctx)]}
@@ -34,7 +34,7 @@ def fit(data,p,seed,only=None):
         for step in range(p['updates']):
             ids=rng.integers(len(y),size=32)
             if name in ('now','six'):
-                rewards=values[ids,:,int(name=='six')]
+                rewards=values[ids,:,six_target if name=='six' else 0]
                 delta=rewards[:,left]-rewards[:,right]
                 score=net(x[ids]).squeeze(-1);diff=score[:,left]-score[:,right]
                 loss=(diff-delta).square().mean()+((delta.abs()>.2)*nn.functional.softplus(-delta.sign()*diff)).mean()
@@ -83,6 +83,7 @@ class Selector:
         self.sizes.append(len(ids))
         scores=self.models[self.scorer](normalize(x[ids],self.stats['x'])).flatten()
         j=int(scores.argmax())
+        self.advantage=float(scores[j]-scores[0])
         if scores[j]-scores[0]>self.margin:
             self.switches+=1
             return int(ids[j])
