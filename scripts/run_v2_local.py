@@ -37,8 +37,13 @@ def generator(s,p):
     net.load_state_dict(data['weights']['diffusion']);return net.eval(),data['stats']['ctx']
 
 
-def collect(s,p,c,g,model):
-    start=time.perf_counter();env=DynamicSFC(c);rows=[];X=[];Y=[];d=DEST/s
+def collect(s,p,c,g,model,root=DEST,prior=None):
+    start=time.perf_counter();env=DynamicSFC(c);rows=[];X=[];Y=[];d=root/s
+    if prior is not None:
+        path=prior/s/'labels.npz'
+        assert sha(path)==read(prior/s/'fit.json')['labels']
+        with np.load(path) as data:
+            rows.extend(data['rows'].tolist());X.extend(data['x']);Y.extend(data['y'])
     try:
         for seed in range(*p['sample'][s]):
             obs,_=env.reset(seed=seed);f=HotspotFollower(g,speed_limit=6.);rng=np.random.default_rng([int(s),seed])
@@ -70,9 +75,9 @@ def network(dim):return nn.Sequential(nn.Linear(dim,32),nn.SiLU(),nn.Linear(32,1
 
 
 class Gate:
-    def __init__(self,s,mode,model,p):
+    def __init__(self,s,mode,model,p,root=None):
         self.s,self.mode,self.model,self.margin=int(s),mode,model,p['margin'];self.sizes=[]
-        d=DEST/s;self.h=sha(d/'gate.pt');assert self.h==read(d/'fit.json')['gate']
+        d=(root or DEST)/s;self.h=sha(d/'gate.pt');assert self.h==read(d/'fit.json')['gate']
         a=torch.load(d/'gate.pt',map_location='cpu',weights_only=False);self.mu,self.std=a['mu'],a['std']
         self.net=network(len(self.mu));self.net.load_state_dict(a['weights']);self.net.eval()
 
