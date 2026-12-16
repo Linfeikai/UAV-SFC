@@ -1,0 +1,329 @@
+{
+  "env_config": {
+    "NUM_UAVS": 5,
+    "NUM_UES": 20,
+    "MAX_STEPS": 80,
+    "GROUND_WIDTH": 500,
+    "GROUND_HEIGHT": 500,
+    "TIME_SLOT_DURATION": 2,
+    "DT_FLY": 0.5,
+    "SECTOR_CENTER": [
+      [
+        125,
+        125
+      ],
+      [
+        375,
+        125
+      ],
+      [
+        250,
+        250
+      ],
+      [
+        125,
+        375
+      ],
+      [
+        375,
+        375
+      ]
+    ],
+    "ARRIVAL_PROB": 0.2,
+    "BATTERY_CAPACITY": 30000,
+    "DEADLINE_FACTOR": 1.6,
+    "NODE_TYPE_DISTRIBUTION": {
+      "0": 0.4,
+      "1": 0.4,
+      "2": 0.2
+    },
+    "DATA_SIZE_RANGES": {
+      "0": [
+        500000,
+        4000000
+      ],
+      "1": [
+        200000,
+        1000000
+      ],
+      "2": [
+        40000,
+        400000
+      ]
+    },
+    "M": 20,
+    "K": 5,
+    "GRID_RES": 3,
+    "MAX_VNF_LEN": 5,
+    "RECORD_DEPLOYMENT": false,
+    "APPLY_MOBILITY_MASK_IN_ENV": false,
+    "USE_HARD_CAP": false,
+    "UAV_TYPES": [
+      "gpu",
+      "general",
+      "gpu",
+      "general",
+      "gpu"
+    ],
+    "GPU_VNFS": [
+      "FeatureExtraction",
+      "Encryption",
+      "AnomalyDetection",
+      "ObjectDetection",
+      "IntrusionDetection",
+      "Encoder"
+    ],
+    "NON_GPU_SLOWDOWN": 4,
+    "PLACEMENT_AFFINITY_BIAS": 0,
+    "PLACEMENT_LOAD_BIAS": 0,
+    "PLACEMENT_DISTANCE_BIAS": 0,
+    "EXPOSE_PLACEMENT_CONTEXT": true,
+    "BANDWIDTH_HZ": 2000000,
+    "P_UPLINK": 0.2,
+    "NOISE_POWER": 1e-13,
+    "ALPHA0": 1e-05,
+    "UAV_CPU_FREQ": 1000000000,
+    "UAV_MAX_SPEED": 20,
+    "UAV_HEIGHT": 60,
+    "UAV_MIN_SAFE_DISTANCE": 10,
+    "UAV_CHARGING_POWER": 1000,
+    "UAV_P_TX_CROSS": 0.5,
+    "UAV_FULL_LOAD_POWER": 20,
+    "CHG_RADIUS": 150,
+    "CHG_K_SCALE": 0.5,
+    "RWD_TIMEOUT": -0.5,
+    "RWD_DROP": -0.05,
+    "RWD_COLLISION": -0.25,
+    "RWD_SUCCESS": 3,
+    "RWD_LINK_BROKEN": -0.5,
+    "RWD_LATENCY_BONUS": 0.25,
+    "RWD_LOW_BATTERY_DISTANCE": 0,
+    "LOW_BATTERY_SHAPING_THRESHOLD": 0.3,
+    "RWD_CRASH": -50,
+    "W_ENERGY": 0.5,
+    "W_CHARGE": 0.1,
+    "QUEUE_CAPACITY_PER_UE": 4,
+    "PERSIST_WAITING": true,
+    "TASK_PROFILE": {
+      "data_bits_min": 500000,
+      "data_bits_max": 1500000,
+      "cycles_per_initial_bit": 3000,
+      "deadline_s": 8
+    },
+    "SCENARIO_VERSION": "dynamic_sfc_v2",
+    "UAV_CPU_FREQS": [
+      2000000000.0,
+      1000000000.0,
+      3000000000.0,
+      1500000000.0,
+      2500000000.0
+    ],
+    "HOTSPOT_SPEED": 2.0,
+    "CARRY": true,
+    "HARD_SUPPORT": true,
+    "CHAINS": {
+      "Video": [
+        "Decoder",
+        "ObjectDetection",
+        "Encoder",
+        "Encryption",
+        "LogAnalyzer"
+      ],
+      "Security": [
+        "Firewall",
+        "Encryption",
+        "IntrusionDetection",
+        "LogAnalyzer"
+      ],
+      "IoT": [
+        "DataFilter",
+        "FeatureExtraction",
+        "AnomalyDetection"
+      ]
+    },
+    "SUPPORT": [
+      [
+        "Decoder",
+        "ObjectDetection",
+        "Encoder",
+        "Firewall",
+        "Encryption"
+      ],
+      [
+        "Firewall",
+        "LogAnalyzer",
+        "DataFilter",
+        "Decoder",
+        "IntrusionDetection"
+      ],
+      [
+        "ObjectDetection",
+        "FeatureExtraction",
+        "AnomalyDetection",
+        "IntrusionDetection",
+        "Encryption"
+      ],
+      [
+        "DataFilter",
+        "LogAnalyzer",
+        "Encoder",
+        "FeatureExtraction",
+        "Firewall"
+      ],
+      [
+        "Decoder",
+        "Encoder",
+        "IntrusionDetection",
+        "AnomalyDetection",
+        "LogAnalyzer"
+      ]
+    ]
+  },
+  "rules": [
+    "nearest",
+    "fast",
+    "balance",
+    "sticky",
+    "track_balance",
+    "track_sticky"
+  ],
+  "version": "v2_updates_confirm_v1",
+  "config_hash": "bb9c6a0b96971fedcbeb19eb1b2533ae0b469ff5588d3b9e899ad58c179bc42c",
+  "weights": [
+    [
+      0.35,
+      4.0,
+      1.0
+    ],
+    [
+      0.1,
+      4.0,
+      0.1
+    ],
+    [
+      0.25,
+      8.0,
+      0.1
+    ],
+    [
+      0.5,
+      12.0,
+      0.1
+    ],
+    [
+      0.15,
+      16.0,
+      0.0
+    ],
+    [
+      0.5,
+      5.0,
+      0.0
+    ],
+    [
+      0.8,
+      10.0,
+      0.2
+    ],
+    [
+      0.05,
+      10.0,
+      0.5
+    ],
+    [
+      0.0,
+      30.0,
+      0.0
+    ],
+    [
+      0.25,
+      5.0,
+      0.5
+    ]
+  ],
+  "test": [
+    862000,
+    862100
+  ],
+  "intervals": "half-open",
+  "horizon": 6,
+  "gamma": 0.95,
+  "budget": 3,
+  "updates": 900,
+  "baselines": [
+    "nearest",
+    "fast",
+    "balance",
+    "sticky",
+    "track_balance",
+    "track_sticky",
+    "w1",
+    "w2",
+    "w3",
+    "w4",
+    "w5",
+    "w6",
+    "w7",
+    "w8",
+    "w9"
+  ],
+  "modes": [
+    "diffusion",
+    "random"
+  ],
+  "scorers": [
+    "old",
+    "900"
+  ],
+  "decision": "All weights frozen. Fixed margin .2. Each fit >= strongest rule +0.5pp, reward >= rule, crash <=5%.",
+  "source": "5c7f851fd0f5fd20eedac5adb0628a7f75d99986",
+  "generator_training": {
+    "42": [
+      844000,
+      844012
+    ],
+    "43": [
+      844100,
+      844112
+    ],
+    "44": [
+      844200,
+      844212
+    ]
+  },
+  "training": {
+    "42": [
+      854000,
+      854048
+    ],
+    "43": [
+      854100,
+      854148
+    ],
+    "44": [
+      854200,
+      854248
+    ]
+  },
+  "sample": {
+    "42": [
+      854016,
+      854048
+    ],
+    "43": [
+      854116,
+      854148
+    ],
+    "44": [
+      854216,
+      854248
+    ]
+  },
+  "margin": 0.2,
+  "models": {
+    "42": "0824f9f3b0c284a342214cca75c879b528e89d6e1b7a0203f882ee8074a7c733",
+    "43": "a63b6f7d270489be39682dda32008d146d281d61fafe14b54322a141619fe4c8",
+    "44": "ca47f85bca4e465e99c8631b9f83eb4366b43310a85016f4fa10253526a16b1d"
+  },
+  "frozen_source": "b573d9ef0ee116b31ecd478634a25d1443360325"
+}
