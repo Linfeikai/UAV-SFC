@@ -68,9 +68,13 @@ def evaluate(name,p,c,g,policy=None):
             row=dict(seed=s,steps=0,reward=0.,energy=0.,latency=0.,completed=0,timeout=0,dropped=0,crash_failed=0,changed=0)
             while True:
                 motion=f(obs);routes,x,ctx=bundle(obs,g,motion)
-                i=policy(routes,x,ctx) if policy else int(name[1:])
-                row['changed']+=int(not np.array_equal(routes[i],routes[0]))
-                obs,r,term,trunc,m=env.step(np.r_[motion,routes[i]])
+                if hasattr(policy,'route'):
+                    chosen=policy.route(obs,g,motion,routes[1],ctx)
+                else:
+                    i=policy(routes,x,ctx) if policy else int(name[1:])
+                    chosen=routes[i]
+                row['changed']+=int(not np.array_equal(chosen,routes[0]))
+                obs,r,term,trunc,m=env.step(np.r_[motion,chosen])
                 row['steps']+=1;row['reward']+=r
                 for k in ('energy','latency','completed','timeout','dropped','crash_failed'):row[k]+=m[k]
                 if term or trunc:break
