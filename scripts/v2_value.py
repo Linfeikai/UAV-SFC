@@ -64,6 +64,7 @@ def evaluate(name,p,c,g,policy=None):
             if policy is None and name in p['rules']:
                 rows.append(episode(env,g,name,s));continue
             obs,_=env.reset(seed=s);f=HotspotFollower(g,speed_limit=6.)
+            if hasattr(policy,'reset'):policy.reset(s)
             row=dict(seed=s,steps=0,reward=0.,energy=0.,latency=0.,completed=0,timeout=0,dropped=0,crash_failed=0,changed=0)
             while True:
                 motion=f(obs);routes,x,ctx=bundle(obs,g,motion)
@@ -73,6 +74,7 @@ def evaluate(name,p,c,g,policy=None):
                 row['steps']+=1;row['reward']+=r
                 for k in ('energy','latency','completed','timeout','dropped','crash_failed'):row[k]+=m[k]
                 if term or trunc:break
+            if hasattr(policy,'changes'):row['changes_vs_w1']=policy.changes
             row.update(crash=bool(term),arrivals=len(env.episode_arrivals),sha=ledger_hash(env.episode_arrivals));rows.append(row)
     finally:env.close()
     def total(k):return sum(r[k] for r in rows)
