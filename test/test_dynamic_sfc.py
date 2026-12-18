@@ -46,6 +46,21 @@ class TestDynamic(unittest.TestCase):
         self.assertEqual(a.bits,35);done,_,_,tx=advance(e,2.5,4)
         self.assertAlmostEqual(tx[0],e.config['UAV_P_TX_CROSS']);self.assertAlmostEqual(done[0].finished_time,3.6)
 
+
+    def test_symmetric_hotspot_config_is_reproducible(self):
+        _, cfg = load_protocol(Path(__file__).resolve().parents[1]/'conf/scenarios/dual_hotspot_symmetric_v1.json')
+        a=DynamicSFC(cfg); b=DynamicSFC(cfg)
+        try:
+            oa,_=a.reset(seed=9137); ob,_=b.reset(seed=9137)
+            self.assertTrue(np.array_equal(oa['state'],ob['state']))
+            self.assertEqual([tuple(np.round(u.loc,3)) for u in a.ues], [tuple(np.round(u.loc,3)) for u in b.ues])
+            left=sum(float(u.loc[0])<250 for u in a.ues); right=sum(float(u.loc[0])>=250 for u in a.ues)
+            self.assertEqual((left,right),(10,10))
+            self.assertTrue(np.allclose([u.cpu_freq for u in a.uavs],2.0e9))
+            self.assertTrue(all(set(row)==set(cfg['CHAINS']['Video']+cfg['CHAINS']['Security']+cfg['CHAINS']['IoT']) for row in cfg['SUPPORT']))
+        finally:
+            a.close(); b.close()
+
     def test_conservation_and_masks(self):
         e=self.env;obs,_=e.reset(seed=112);settled=0;seen=set()
         for step in range(80):

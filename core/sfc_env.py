@@ -1271,7 +1271,10 @@ class SFCEnv(gym.Env):
         for i, uav in enumerate(self.uavs):
             base_loc = np.array(self.config["SECTOR_CENTER"][i], dtype=np.float32)
             if not is_overfit:
-                jitter = self.np_random.uniform(-20, 20, size=2)
+                jitter_bound = float(self.config.get("UAV_START_JITTER", 20.0))
+                if jitter_bound < 0:
+                    raise ValueError("UAV_START_JITTER must be nonnegative")
+                jitter = self.np_random.uniform(-jitter_bound, jitter_bound, size=2)
             else:
                 jitter = np.zeros(2)  # 过拟合测试取消抖动
             map_upper = np.array(
@@ -1286,8 +1289,16 @@ class SFCEnv(gym.Env):
 
         # --- 【创新点：生成任务热点中心】 ---
         num_clusters = 2  # 设置 2 个热点区域
-        cluster_centers = self.np_random.uniform(100, 400, size=(num_clusters, 2))
-        cluster_std = 60.0  # 簇的松散程度 (60米标准差)
+        configured_centers = self.config.get("HOTSPOT_CENTERS")
+        if configured_centers is None:
+            cluster_centers = self.np_random.uniform(100, 400, size=(num_clusters, 2))
+        else:
+            cluster_centers = np.asarray(configured_centers, dtype=np.float32)
+            if cluster_centers.shape != (num_clusters, 2):
+                raise ValueError("HOTSPOT_CENTERS must contain exactly two [x, y] pairs")
+        cluster_std = float(self.config.get("HOTSPOT_CLUSTER_STD", 60.0))
+        if cluster_std <= 0:
+            raise ValueError("HOTSPOT_CLUSTER_STD must be positive")
 
         for i, ue in enumerate(self.ues):
             assigned_type = current_type_list[i]
@@ -1301,8 +1312,21 @@ class SFCEnv(gym.Env):
                 # 过拟合测试：固定 UE 在地图中心偏右上一点
                 loc = np.array([300.0, 300.0])
             else:
-                # 原有的随机逻辑保持不变
-                if self.np_random.random() < 0.8:
+                # Preserve the historical random path unless a research scenario explicitly
+                # requests balanced hotspot membership.
+                if self.config.get("HOTSPOT_ASSIGNMENT_MODE") == "balanced":
+                    uniform_fraction = float(self.config.get("HOTSPOT_UNIFORM_FRACTION", 0.0))
+                    if not 0.0 <= uniform_fraction <= 1.0:
+                        raise ValueError("HOTSPOT_UNIFORM_FRACTION must be in [0, 1]")
+                    if self.np_random.random() < uniform_fraction:
+                        loc = self.np_random.uniform(
+                            [20.0, 20.0],
+                            [self.config["GROUND_WIDTH"] - 20,
+                             self.config["GROUND_HEIGHT"] - 20], size=2)
+                    else:
+                        center = cluster_centers[i % num_clusters]
+                        loc = center + self.np_random.normal(0, cluster_std, size=2)
+                elif self.np_random.random() < 0.8:
                     center = cluster_centers[self.np_random.integers(0, num_clusters)]
                     loc = center + self.np_random.normal(0, cluster_std, size=2)
                 else:
