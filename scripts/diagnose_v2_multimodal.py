@@ -26,8 +26,11 @@ def rollout_chunk(env,g,seq):
     routes=[]
     try:
         for idx in seq:
-            obs=b._get_obs();motion=f(obs);route_set,_,_=bundle(obs,g,motion,WEIGHTS);route=route_set[int(idx)%len(WEIGHTS)].copy()
-            if idx>=len(WEIGHTS):route=route.reshape(g.decision_tasks,g.max_vnf_len,g.n_uavs)[:,:,MIRROR].reshape(-1)
+            obs=b._get_obs();motion=f(obs)
+            route=bundle(obs,g,motion,VOCAB)[0][int(idx)].copy()
+            if len(VOCAB)==2*len(WEIGHTS) and idx>=len(WEIGHTS):
+                route=route.reshape(g.decision_tasks,g.max_vnf_len,g.n_uavs)[:,:,MIRROR].reshape(-1)
+                assert not np.any(route.reshape(obs['support'].shape)>obs['support'])
             a=np.r_[motion,route]
             routes.append(a[2*g.n_uavs:])
             obs,r,term,trunc,m=b.step(a);tot['completed']+=int(m['completed']);tot['reward']+=float(r);tot['energy']+=float(m['energy']);tot['crash']+=int(term)
@@ -44,7 +47,7 @@ def main():
     global VOCAB
     if args.vocab=='symmetric':
         VOCAB=np.vstack([WEIGHTS,WEIGHTS])
-    elif args.vocab in ('grid','symmetric'):
+    elif args.vocab=='grid':
         from itertools import product
         grid=np.array(list(product([0.0,0.1,0.35,0.8],[2.0,4.0,8.0,16.0],[0.0,0.1,0.5])),dtype=np.float64)
         allw=np.vstack([WEIGHTS,grid]);VOCAB=np.unique(allw,axis=0)
@@ -95,7 +98,7 @@ def main():
                         mode_data[str(reward_gap)]=[dict(index=i,sequence=list(cand[i]),completed=int(completions[i]),
                             reward=float(rewards[i]),min_distance_to_previous=min([hd(i,j) for j in reps[:reps.index(i)]] or [1.])) for i in reps]
                     pair=[hd(int(i),int(j)) for ai,i in enumerate(top) for j in top[ai+1:]]
-                    w1_idx=1
+                    w1_idx=int(np.flatnonzero((VOCAB==WEIGHTS[1]).all(1))[0])
                     w1=next(i for i,q in enumerate(cand) if q==(w1_idx,)*H)
                     rows.append(dict(seed=seed,step=step,candidates=len(cand),best=best,best_seq=list(cand[best]),
                         best_completed=max_completed,best_reward=max_completion_reward,
@@ -109,11 +112,11 @@ def main():
                 obs,*_=env.step(action(obs,g,'track_sticky',f))
     finally:env.close()
     out={'version':dest.name,'source':__import__('subprocess').check_output(['git','rev-parse','HEAD'],text=True).strip(),
-         'scenario':config_path.name+'; six-step feasible deployment policy chunks; scenario only changes explicit symmetric hotspot centers and cluster spread',
+         'scenario':config_path.name+'; six-step policy chunks',
          'config_path':str(config_path.relative_to(ROOT)) if config_path.is_relative_to(ROOT) else str(config_path),'config_sha256':conf_hash,'seeds':[SEEDS.start,SEEDS.stop],'candidate_sequences_per_state':NSEQ,'horizon':H,
          'candidate_vocabulary':args.vocab+'; sequence = 6 policy IDs; symmetric mode includes mirrored feasible route permutations; all variants use 96 candidates with constant anchors and random full sequences','policy_count':len(VOCAB),'weights':VOCAB.tolist(),
          'high_quality':'within one completion of max; mode counts also require reward within 0/1/2/4 reward units of best reward among max-completion candidates; separated by route Hamming >= 0.10','mirror_permutation':MIRROR.tolist() if args.vocab=='symmetric' else None,
-         'rollin':'W1 track_sticky', 'rows':rows,
+         'rollin':'W0 track_sticky', 'rows':rows,
          'seconds':time.perf_counter()-start}
     dest.mkdir(parents=True,exist_ok=False);atomic_json(dest/'pilot.json',out)
     vals=[r['mode_counts_by_reward_gap']['2.0'] for r in rows]
